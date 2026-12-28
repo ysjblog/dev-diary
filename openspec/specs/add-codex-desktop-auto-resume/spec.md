@@ -2,7 +2,7 @@
 
 ## 中文摘要
 
-使用者可在「額度恢復續跑」頁從下拉清單挑選（或貼上 `codex://threads/<UUID>`）註冊多個 Codex Desktop 任務；名稱只供顯示，定位一律用 UUID 與本機 session metadata。只有註冊後出現結構化額度用完事件、合法恢復時間已到，且來源仍唯一完整時，背景 runner 才以本機 Codex CLI `queue` 對該 UUID 排入固定「繼續」，精確回條吻合後再開啟該任務。送出成功只代表已排入 Codex 佇列，不保證 Codex 何時開始；另有只觀察、不改變派送結果的本機診斷紀錄。
+使用者可在「額度恢復續跑」頁從下拉清單挑選（或貼上 `codex://threads/<UUID>`）註冊多個 Codex Desktop 任務；名稱只供顯示，定位一律用 UUID 與本機 session metadata。註冊後出現結構化額度用完事件（或註冊前已發生、仍未處理且能證明沒送過的那一次）、合法恢復時間已到，且來源仍唯一完整時，背景 runner 才以本機 Codex CLI `queue` 對該 UUID 排入固定「繼續」，精確回條吻合後再開啟該任務。送出成功只代表已排入 Codex 佇列，不保證 Codex 何時開始；另有只觀察、不改變派送結果的本機診斷紀錄。
 
 ## Purpose
 
@@ -64,7 +64,9 @@ The system SHALL accept only canonical `codex://threads/<lowercase UUID>` links 
 
 ### Requirement: Only post-registration quota exhaustion may trigger continuation
 
-The runner SHALL consider only complete JSONL lines after the registration checkpoint that exactly identify an `event_msg` / `task_complete` error with `codex_error_info=usage_limit_exceeded`, the accepted fixed message prefix, one parseable reset clause and the registered timezone authority. It SHALL wait until reset time, ignore ordinary text and incomplete/old lines, and MUST re-prove cross-root uniqueness, file identity and prefix integrity before claim. Session reads SHALL use a stable read: the segment is re-read up to three times while its size or mtime changes during the read; if it is still unstable the target is skipped for that tick without an evidence-read state write, evidence claim, dispatch or quarantine, while a file identity change during the read, a real truncation or a rewrite still stops the target.
+The runner SHALL accept only complete strict structured quota evidence with valid reset and timezone. It MAY accept a pre-registration event only when the exact session identity and prefix are stable, the event remains the latest unresolved interruption, no later activity supersedes it, and the durable ledger proves this application has not consumed it. An event included in the activation inventory checkpoint, or whose relationship to that checkpoint is unproven, SHALL NOT trigger automatic dispatch. The runner MUST re-prove identity, unresolved status, history and prefix integrity immediately before claiming. The post-registration and stable-read safeguards below apply.
+
+For post-registration evidence the runner SHALL consider only complete JSONL lines after the registration checkpoint that exactly identify an `event_msg` / `task_complete` error with `codex_error_info=usage_limit_exceeded`, the accepted fixed message prefix, one parseable reset clause and the registered timezone authority. It SHALL wait until reset time, ignore ordinary text and incomplete/old lines, and MUST re-prove cross-root uniqueness, file identity and prefix integrity before claim. Session reads SHALL use a stable read: the segment is re-read up to three times while its size or mtime changes during the read; if it is still unstable the target is skipped for that tick without an evidence-read state write, evidence claim, dispatch or quarantine, while a file identity change during the read, a real truncation or a rewrite still stops the target.
 
 #### Scenario: A conversation merely mentions quota text
 
@@ -77,9 +79,28 @@ The runner SHALL consider only complete JSONL lines after the registration check
 - **THEN** the target reports waiting with that time and sends nothing.
 
 #### Scenario: Codex appends while the session is being read
-
 - **WHEN** the registered segment changes during each of three read attempts in one tick
 - **THEN** the tick skips that target without writing state, claiming evidence or quarantining it, and the next tick reads again.
+
+#### Scenario: Registration follows an unresolved quota failure
+- **WHEN** the target has a strict, stable, unresolved quota failure with provably unconsumed history
+- **THEN** the runner waits for reset and may enqueue the fixed continuation once.
+
+#### Scenario: Later task activity supersedes the failure
+- **WHEN** later session activity proves that the task continued
+- **THEN** the earlier quota failure does not trigger a continuation.
+
+#### Scenario: Delivery history cannot be established
+- **WHEN** the event predates the durable-history boundary or its prior outcome is ambiguous
+- **THEN** no continuation is sent automatically and the status explains that confirmation is needed.
+
+#### Scenario: Incomplete or unknown activity follows the error
+- **WHEN** the stable session has an incomplete trailing record, later user input, another completion, or an unrecognized potentially substantive record
+- **THEN** the earlier quota error is ineligible and nothing is sent.
+
+#### Scenario: Source changes after claim
+- **WHEN** the final pre-dispatch stable read differs from the claimed evidence or contains later activity
+- **THEN** no dispatch occurs and the consumed claim requires attention.
 
 ### Requirement: Continuation uses fixed exact UUID CLI dispatch
 
@@ -223,6 +244,102 @@ The system SHALL offer a read-only list of Codex Desktop tasks read from `state_
 - **WHEN** no configured root holds a readable `state_5.sqlite` with the required columns
 - **THEN** the response says the list is unavailable, the panel says so, and deep-link registration still works.
 
+### Requirement: Consumed quota evidence survives target removal
+The system SHALL durably record consumed evidence independently of the target row before any queue attempt. Unregistering or re-registering MUST NOT remove that record or permit the same event to be sent again. The claim and consumption MUST be atomic with the global lease; uncertain outcomes MUST remain consumed.
+
+#### Scenario: Unregister and register the same task
+- **WHEN** a consumed quota event remains in the session and the task is unregistered and registered again
+- **THEN** the event is not sent again.
+
+#### Scenario: Worker exits during dispatch
+- **WHEN** delivery outcome is unknown after a claim
+- **THEN** the event remains consumed and quarantined without automatic replay.
+
+### Requirement: Activation excludes old worker dispatch
+Before enabling pre-registration evidence the system SHALL fence dispatch, prove old workers stopped and durably inventory canonical session file identities, EOF checkpoints and SHA-256 digests of every captured prefix. Before eligibility a stable read MUST verify the same identity and prefix digest; rewrite, truncation or mismatch makes the source unknown. The inventory SHALL also retain digests of session UUIDs, segment start times and activation time. A new canonical source absent from the inventory MAY be evaluated only if its validated session start is after activation and not in the future; if its UUID appears in the inventory, every prior segment MUST have a valid earlier start, belong to the same root and active/archive store, and have its saved file identity and prefix reverified at registration and immediately before dispatch. Ambiguous roots, metadata, identity, segment order or clock remain unknown. A copied external session with a forged later timestamp and undetected clock jumps remain deferred risks. Each file checkpoint is its own boundary; an append after that file checkpoint but before the final marker may be considered only while the dispatch fence remains continuously held and old workers are proven stopped. A new or moved file while inventory is incomplete remains unknown until a complete inventory is committed; once complete, only the explicit new-session rule may authorize an unlisted source. If inventory or worker drain is incomplete the new feature SHALL remain unavailable and existing evidence MUST NOT be replayed.
+
+#### Scenario: A new session starts after activation
+- **WHEN** a unique canonical session UUID was absent from the complete inventory, its validated start is after activation and it later has unresolved quota evidence
+- **THEN** registration may use that event after all other integrity and no-replay checks.
+
+#### Scenario: A newer segment belongs to an existing thread
+- **WHEN** all inventoried segments of the same UUID have valid earlier starts in the same canonical store and the new start is after activation
+- **THEN** the new segment may be evaluated after all other checks.
+
+#### Scenario: The prior segment changes after registration
+- **WHEN** an inventoried predecessor is missing, replaced, truncated or rewritten before dispatch
+- **THEN** the new segment requires attention and no continuation is sent.
+
+#### Scenario: Old session is copied to a new path
+- **WHEN** the new source retains an old or overlapping start time, or the segment store is ambiguous
+- **THEN** pre-registration history remains unknown and is not dispatched.
+
+#### Scenario: Append during inventory
+- **WHEN** Codex appends an event after an inventoried file checkpoint but before the marker while the dispatch fence remains held
+- **THEN** that event is classified relative to its own file checkpoint, not falsely described as occurring after the marker; files outside the completed inventory remain unknown.
+
+#### Scenario: A captured prefix is rewritten
+- **WHEN** the same file identity has its checkpoint prefix changed or truncated after inventory
+- **THEN** the source is unknown and no pre-registration event is dispatched.
+
+#### Scenario: Inventory exceeds its limit
+- **WHEN** the separate inventory walker exceeds 30 seconds, 100,000 files, depth 12, 1 GiB per file or encounters an unreadable or unstable source
+- **THEN** activation remains unavailable and previously supported post-registration monitoring continues.
+
+#### Scenario: An old runner remains active
+- **WHEN** any old runner cannot be proved stopped during activation
+- **THEN** the activation marker is not established and historical evidence is ineligible.
+
+### Requirement: Cross-application uncertainty is disclosed
+The quota-resume section of the automation screen SHALL display beside registration that only DevDiary attempts are deduplicated, manually queued Codex messages may be invisible, and activity after the last file check may still cause a duplicate. It MUST NOT present those unknowns as proven absent.
+
+#### Scenario: Manual queue state is not available
+- **WHEN** a user has queued a message outside this application but the external queue is not observable
+- **THEN** the interface discloses that limitation and the system does not claim it verified an empty external queue.
+
+### Requirement: Display pre-registration recovery readiness
+The local Core SHALL advertise `codex.desktop-resume.pre-registration-v1` and report whether a compatible inventory exists for the current canonical roots. The automation screen SHALL distinguish an older Core, inventory unavailable, and inventory ready; ready MUST NOT claim that every individual source is eligible.
+
+#### Scenario: The screen connects to an older Core
+- **WHEN** runtime capabilities do not include `codex.desktop-resume.pre-registration-v1`
+- **THEN** the screen says the current Core cannot support pre-registration recovery.
+
+#### Scenario: Inventory is unavailable
+- **WHEN** the capability is present but no valid inventory matches the current roots
+- **THEN** the screen says pre-registration recovery is not ready while existing post-registration monitoring remains available.
+
+#### Scenario: Inventory is ready
+- **WHEN** the capability is present and a valid inventory matches the current roots
+- **THEN** the screen says pre-registration recognition is ready while explaining that individual sources still require confirmation.
+
+### Requirement: Per-target background monitoring is honestly reported
+
+The foreground SHALL report a target as recently monitored only after the background worker successfully checks the exact current enabled registration, with a recent observation from the live worker using the active database. Registration success, an unrelated target observation, a stale or missing heartbeat, and an outdated registration revision MUST NOT be displayed as successful monitoring. Pending, paused, failed and unknown states SHALL be distinguishable. Observations SHALL NOT authorize a queue dispatch.
+
+#### Scenario: Target registered while service is offline
+- **WHEN** a target is registered while the background worker is absent
+- **THEN** it is shown as unconfirmed and not as monitoring.
+
+#### Scenario: Background confirms the exact registration
+- **WHEN** a live worker checks the current registration successfully
+- **THEN** the target may show a recent monitoring confirmation while that proof remains current.
+
+#### Scenario: Observation becomes stale or registration changes
+- **WHEN** the worker stops, the observation expires, or the registration changes
+- **THEN** the previous observation cannot show the target as currently monitored.
+
+### Requirement: Ordinary background availability is restored safely
+
+The application SHALL use its existing managed background service and attempt safe ordinary recovery when needed. It SHALL preserve registered targets and dispatch history, SHALL NOT remove other background services automatically, and MUST NOT start a replacement while the previous worker or an in-flight dispatch is not safely drained. Failure or unverified recovery SHALL be visible instead of reported as success. Existing evidence consumption, lease and unknown-outcome protections remain in force.
+
+#### Scenario: Managed worker exits normally or crashes
+- **WHEN** the managed service is loaded and its worker exits
+- **THEN** the existing service manager may restart it and the foreground reports pending until a fresh target check occurs.
+
+#### Scenario: Service replacement cannot establish drain
+- **WHEN** a prior worker or dispatch cannot be confirmed stopped
+- **THEN** replacement stops visibly without an additional dispatch or deletion of other services.
+
 ## Data Contracts
 
 - **API:** `GET/PATCH /api/codex/desktop-resume`, `POST /api/codex/desktop-resume/targets`, `PATCH`/`DELETE /api/codex/desktop-resume/targets/:threadId`. Mutations are bound to the verified runtime snapshot; target drift is rejected before body parsing with zero mutation.
@@ -260,6 +377,8 @@ The system SHALL offer a read-only list of Codex Desktop tasks read from `state_
 | Registrable Codex tasks can be picked from a list | `core/test/codexDesktopThreadList.test.ts`, `src/api/codexResumeCandidates.test.js` | isolated black-box QA `doc/test/resume-task-picker-qa-report.md` |
 | Background rescans are throttled only while nothing is actionable | `core/test/codexDesktopResumeRescanCadence.test.ts` | installed runner CPU sampling |
 | Resume diagnostics observe without changing dispatch outcome | `core/test/codexResumeObservation.test.ts` | bounded diagnostics file checks |
+| Pre-registration evidence, activation and no-replay (incl. removal, disclosure and readiness display) | `core/test/codexPreRegistrationEvidence.test.ts`, `core/test/codexPreRegistrationPlan.test.ts`, `core/test/codexPreRegistrationEndToEnd.test.ts`, `src/api/codexTargetStatus.test.js` | **not** independently reviewed or QA'd; no acceptance record from a real quota event |
+| Per-target background monitoring and safe availability recovery | `core/test/codexTargetMonitoring.test.ts`, `core/test/codexMonitorWatchdog.test.ts`, `core/test/codexMonitorWatchdogIntegration.test.ts`, `core/test/codexMonitorDrain.test.ts`, `src/api/codexTargetStatus.test.js` | installed background-service handover and recovery not verified |
 
 ## Open Questions
 

@@ -229,6 +229,7 @@ npm run typecheck
 - [`docs/specs/MASTER.md`](docs/specs/MASTER.md)
 - [`openspec/specs/dev-diary-macos-app/spec.md`](openspec/specs/dev-diary-macos-app/spec.md)
 - [`openspec/specs/add-codex-desktop-auto-resume/spec.md`](openspec/specs/add-codex-desktop-auto-resume/spec.md)
+- [`openspec/specs/project-progress/spec.md`](openspec/specs/project-progress/spec.md)
 - [`openspec/specs/look-back-stalled-progress/spec.md`](openspec/specs/look-back-stalled-progress/spec.md)
 - [`openspec/specs/reconcile-progress-evidence/spec.md`](openspec/specs/reconcile-progress-evidence/spec.md)
 

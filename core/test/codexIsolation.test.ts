@@ -65,7 +65,7 @@ describe('native Codex resolution', () => {
 describe('sandbox profile', () => {
   it('matches the prototype after substitution, ignoring comments', () => {
     const f = fixture();
-    const prototype = readFileSync(resolve(process.cwd(), '../openspec/changes/unify-project-progress-tab/codex-isolation-prototype.sb'), 'utf8');
+    const prototype = readFileSync(resolve(process.cwd(), '../openspec/changes/archive/2026-12-28-unify-project-progress-tab/codex-isolation-prototype.sb'), 'utf8');
     const values: Record<string, string> = { CODEX_BINARY: f.binary, CODEX_PACKAGE: f.packageDir, CODEX_HOME: f.codexHome, HOME: f.homeDir, TEMP_DIR: f.tempDir, CODEX_HOME_REGEX: f.codexHome.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') };
     const expected = prototype.replace(/@([A-Z_]+)@/g, (_, key: string) => values[key] ?? '');
     expect(uncomment(buildIsolationProfile(f))).toBe(uncomment(expected));

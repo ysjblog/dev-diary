@@ -24,7 +24,7 @@ This capability gives a local developer one auditable view of coding-agent activ
 - The system does not synchronize private data to a cloud service or provide a production OAuth/account boundary.
 - The system does not let React mutate project files, run mutating Git commands, or bypass Core settings and persistence.
 - Developer ID notarization, fully native sidecar replacement, and long-duration packaged-app or sleep soak are deferred hardening, not current acceptance claims.
-- AI wording never decides a progress status; Core decides it from recorded evidence or the user's decision (see change `unify-project-progress-tab`, which replaces the Kanban behaviors in this spec when it is archived).
+- AI wording never decides a progress status; Core decides it from recorded evidence or the user's decision (see the `project-progress` specification).
 
 ## Actors and Permissions
 
@@ -304,7 +304,7 @@ The system SHALL capture one immutable `Asia/Taipei` target-date instant for eac
 
 ### Requirement: New local-provider UI rejects an old Core runtime
 
-The system SHALL advertise Core API contract version at least 8 and the complete UI-required capability set, which includes at least `agents.custom.ollama-settings`, `projects.reconciliation`, `scheduler.daily.telemetry-v2` and `codex.desktop-resume.multi-target-v2`. The UI SHALL require version 8 or later and every required capability before enabling or submitting provider, reconciliation or resume controls. A version below 8, any missing required capability, or a stale runtime manifest MUST be classified as stale, and the UI SHALL send no provider, reconciliation or resume settings write. Health and the sole-writer manifest SHALL carry matching runtime identity, version and capabilities. Resume controls and mutations SHALL require a `verified_manifest` snapshot with exact current manifest/health parity. Vite/Tauri transport and Core pre-parser SHALL freshly compare that snapshot before forwarding, body parsing or mutation; drift SHALL return `409 runtime_target_changed` with zero mutation. General settings SHALL reject `codex_desktop_resume`; only dedicated routes may mutate dedicated resume tables. Existing non-resume reads remain available under their existing compatibility gates.
+The system SHALL advertise Core API contract version at least 9 and the complete UI-required capability set, which includes at least `agents.custom.ollama-settings`, `projects.reconciliation`, `scheduler.daily.telemetry-v2`, `projects.progress-v1` and `codex.desktop-resume.multi-target-v2`. The UI SHALL require version 9 or later and every required capability before enabling or submitting provider, reconciliation or resume controls. A version below 9, any missing required capability, or a stale runtime manifest MUST be classified as stale, and the UI SHALL send no provider, reconciliation or resume settings write. Health and the sole-writer manifest SHALL carry matching runtime identity, version and capabilities. Resume controls and mutations SHALL require a `verified_manifest` snapshot with exact current manifest/health parity. Vite/Tauri transport and Core pre-parser SHALL freshly compare that snapshot before forwarding, body parsing or mutation; drift SHALL return `409 runtime_target_changed` with zero mutation. General settings SHALL reject `codex_desktop_resume` and `progress_ai`; only dedicated routes may mutate dedicated resume tables. Existing non-resume reads remain available under their existing compatibility gates.
 
 #### Scenario: UI reaches version 7 Core
 
@@ -616,7 +616,7 @@ The system SHALL persist every linked worktree path it observes for a tracked re
 
 ### Requirement: Existing worktree records are consolidated
 
-When a previously tracked linked-worktree project row resolves to a tracked main project, the system SHALL in one transaction move its sessions, comments and Kanban cards, add its token usage to the main project's matching date, agent and model rows, and move its daily diaries and project summary only where the main project has none. A Kanban card whose title already exists on the main project, a conflicting diary or summary, and project documents SHALL remain unchanged on the hidden row. Consolidation SHALL be idempotent and SHALL NOT delete project rows. A row whose main project cannot be resolved SHALL remain unchanged.
+When a previously tracked linked-worktree project row resolves to a tracked main project, the system SHALL in one transaction move its sessions, comments and progress items, add its token usage to the main project's matching date, agent and model rows, and move its daily diaries and project summary only where the main project has none. Work turns follow their sessions, and stored commit records move once to the main project. When both rows have an item for the same OpenSpec change, the two items SHALL be merged and the main project's user decision kept; if only the worktree item has a user decision, that decision SHALL be kept. Legacy Kanban cards, a conflicting diary or summary, and project documents SHALL remain unchanged on the hidden row. Consolidation SHALL be idempotent and SHALL NOT delete project rows. A row whose main project cannot be resolved SHALL remain unchanged.
 
 #### Scenario: History moves once
 
@@ -734,10 +734,45 @@ The system SHALL NOT show, generate, edit or export per-project summaries or dat
 - **WHEN** the user requests the redacted backup
 - **THEN** previously stored summaries and diaries are included with the same redaction as before.
 
+### Requirement: Antigravity authentication failure suppresses repeated CLI calls
+
+The system SHALL classify Antigravity authentication failures consistently in the generic failure classifier and the Antigravity CLI error constructor, including the existing `not logged in` wording and explicit Antigravity authentication markers. Quota markers MUST retain precedence. A classified failure from either the scheduler preflight or any provider invocation is a per-run circuit break: the system MUST suppress every later Antigravity CLI invocation in that scheduler run and place the shared session gate into its configured authentication cooldown. Daily highlights SHALL retain their existing safe fallback behavior. The system MUST NOT persist or log raw provider output or credentials as part of this decision.
+
+#### Scenario: Authentication fails after a healthy preflight
+
+- **WHEN** an Antigravity generation call returns a classified authentication failure after the preflight succeeded
+- **THEN** later scheduler surfaces use safe fallback without starting another `agy` process, and the session gate suppresses probes during cooldown
+
+#### Scenario: Generic not-logged-in wording is classified consistently
+
+- **WHEN** Antigravity output contains the existing `not logged in` wording, regardless of case or whether it appears in stdout or stderr
+- **THEN** both failure classification paths return the authentication category, and any surfaced diagnostic contains only fixed safe text
+
+#### Scenario: Quota or timeout is not an authentication failure
+
+- **WHEN** an Antigravity call reports quota exhaustion, a timeout without a recognized captured authentication diagnostic, empty output, or an unrelated provider error
+- **THEN** the auth circuit is not opened, and the existing category-specific handling remains in effect
+
+#### Scenario: A captured authentication diagnostic takes precedence over a process timeout
+
+- **WHEN** the Antigravity child process times out after a recognized authentication diagnostic has been captured from stdout or stderr
+- **THEN** the failure is classified as authentication, the per-run latch and shared cooldown are updated exactly once, and the surfaced error contains only fixed safe text
+- **AND** when no recognized authentication diagnostic was captured, the failure remains a timeout; a captured quota diagnostic retains quota precedence
+
+#### Scenario: Caller cancellation does not open the authentication circuit
+
+- **WHEN** the scheduler aborts an Antigravity child process while stopping or cancelling the current operation
+- **THEN** the auth circuit is not opened, even if earlier captured output contains a login message
+
+#### Scenario: A separate gate remains isolated
+
+- **WHEN** one `AntigravitySessionGate` records an authentication failure
+- **THEN** another independently constructed gate does not inherit that state
+
 ## Data Contracts
 
 - **Settings source of truth:** Core settings snapshot returned by `GET /api/settings`; updates use structured `PATCH /api/settings`, with targeted canonical executable/activity-root writes where required by the probe contract.
-- **Project and activity entities:** app-owned `projects`, `sessions`, `token_usage`, `daily_logs`, `comments`, `kanban_cards`, `project_docs`, and `log_file_scan_cache` records. Project `tracking_status` is `active`, `idle`, or `paused`; Kanban `status` is `todo`, `in_progress`, or `done`.
+- **Project and activity entities:** app-owned `projects`, `sessions`, `token_usage`, `daily_logs`, `comments`, `progress_*` tables, legacy `kanban_cards` (kept, not shown), `project_docs`, and `log_file_scan_cache` records. Project `tracking_status` is `active`, `idle`, or `paused`; legacy Kanban `status` is `todo`, `in_progress`, or `done`.
 - **Snapshots:** `/api/dashboard` and `/api/projects/:id` are the read models consumed by React. Git snapshots contain branch, worktree, upstream, commit, and diff summaries and are read-only.
 - **Runtime contract:** `/api/health` exposes contract version, capabilities, loopback runtime identity, and stale/unreachable state. The runtime manifest contains only the information needed to resolve a loopback port and process ownership.
 - **Exports:** there is no daily Markdown export; `/api/exports/backup` returns a redacted structured bundle with `kind: devdiary-redacted-backup`.
@@ -746,7 +781,7 @@ The system SHALL NOT show, generate, edit or export per-project summaries or dat
 ## Error and Recovery Behavior
 
 - Empty configured roots, missing providers, malformed JSONL, unreadable files, symlink escape/cycle, missing runtime manifests, dead owner PIDs, unavailable Core, stale route versions, provider timeout, and SQLite busy conditions are represented as warnings, failed checks, or deterministic user-facing errors.
-- Scan identity and cache operations are idempotent. A repeated scan does not duplicate stable sessions or unlock manually locked Kanban cards.
+- Scan identity and cache operations are idempotent. A repeated scan does not duplicate stable sessions or overwrite a user decision on a progress item.
 - UI startup retries transient Core-load failures but does not retry validation failures indefinitely. Stored comments and progress remain readable when an AI provider fails.
 - Scheduler preflight separates Core health, scheduler settings, agent detection, and scan-provider readiness; Run now reports the layered outcome.
 - Cancellation and explicit user rejection do not overwrite an existing saved draft. The background runner delays its first scan to avoid startup SQLite contention and follows persisted settings thereafter.
@@ -775,6 +810,7 @@ The system SHALL NOT show, generate, edit or export per-project summaries or dat
 | Packaging and desktop startup boundary | `core/test/runtimeHealth.test.ts`, `src/api/coreFetch.test.js` | macOS package/Finder/manual-approval evidence is historical release evidence; long-duration soak remains deferred |
 | Claude Desktop relaunch after a resume round | `core/test/claudeDesktopRelaunch.test.ts`, `core/test/claudeSessionResume.test.ts`, `core/test/claudeSessionResumeApi.test.ts`, `src/api/claudeResume.test.js` | read-only detector check and isolated panel rendering (`doc/test/claude-desktop-auto-relaunch.md`); no real relaunch yet |
 | Linked worktree attribution, record consolidation and Git snapshot | `core/test/gitWorktreeProjects.test.ts`, `core/test/gitStatus.test.ts` | database-copy reconciliation (totals unchanged, repeat run identical) and isolated Git tab preview, 2026-12-13 |
+| Antigravity authentication failure suppresses repeated CLI calls | `core/test/antigravitySession.test.ts`, `core/test/diaryAgent.test.ts`, `core/test/dailyScheduler.test.ts` | isolated fake-CLI black-box QA; not verified on the installed app, a real login or a natural schedule |
 
 ## Open Questions
 
