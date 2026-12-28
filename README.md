@@ -7,11 +7,11 @@ DevDiary 是一個 local-first 的 macOS 開發紀錄 App。它會整理你用 C
 
 - **自動整理每日重點**：掃描本機專案與 CLI coding agent 紀錄，在首頁整理跨專案的每日 AI 撮要。
 - **看跨專案 Dashboard**：查看最近的 session、token 使用量、主要 agent、專案活躍度和每日 highlight。
-- **追蹤單一專案狀態**：在 Workspace 看到 session、token detail、Git 狀態、comments、project docs 和「專案進度」。
+- **追蹤單一專案狀態**：在 Workspace 看到專案進度、session、token 用量與趨勢、Git 狀態（linked worktree 併回主專案）、project docs，以及可用 Markdown 寫、可編輯和複製的備忘。
 - **指定 AI Agent**：可以指定預設用哪個 AI Agent 整理首頁撮要和專案進度。
-- **專案進度**：每個專案的第一個分頁，上面是白話摘要，下面是四欄看板（還沒開始、進行中、說做完待確認、已完成），每張卡代表你要求過的一件事，並連回相關的 session。詳見下方「專案進度分頁」。
+- **專案進度**：每個專案的第一個分頁，先用白話說目前到哪、還差什麼，下面是工作看板；卡片只供閱讀，不需要您逐張確認。詳見下方「專案進度分頁」。
 - **本機背景排程**：可設定每日時間自動跑 Daily Scheduler；macOS App 打包版也會安裝 LaunchAgent，讓 App 關閉時仍可定期掃描。
-- **Codex Desktop 額度恢復續跑**：可在 `Settings > Automation` 用 deep link 註冊多個 Codex Desktop 任務；只有精確額度中斷且恢復時間已到時，背景 runner 才會按任務 UUID 送出固定的「繼續」。
+- **額度恢復續跑**：左側「額度恢復續跑」頁可分別註冊 Codex Desktop 與 Claude Code Desktop 的任務；確認是額度用完、且恢復時間已到，背景服務才會送出固定的「繼續」。
 - **匯出資料**：支援匯出 redacted JSON backup。匯出會盡量遮蔽 secret-like 內容。
 
 ## 下載 Mac App
@@ -65,17 +65,40 @@ DevDiary 只會透過 Core API 讀取你設定的本機資料夾；不會直接�
 
 實測限制：安裝版三次真實觸發中，兩次在 10 秒內開始，一次因 Codex Desktop 自己延後處理，約 8 小時後才開始；送出成功只代表已排入 Codex 佇列（送出失敗會顯示「需要人工檢查」），無法保證 Codex 何時開始。
 
+### Claude Code Desktop 額度恢復續跑
+
+同一頁的 Claude 欄，做法和 Codex 欄相似：
+
+1. 背景續跑用的是 `claude` 指令，它的登入和 Claude Desktop App 是分開的。第一次使用請先在終端機執行 `claude auth login`。
+2. 從下拉選單挑一個 Claude Code 任務，按「註冊任務」。
+3. 只有當「額度訊息是對話的最後一筆」時才會送出一次「繼續」；您已經手動接續的任務不會重送，情況不明時會停下來，不自動重試。
+4. 恢復時間到後多等 90 秒才送。若 Claude 沒有記下恢復時間，會用最晚的預估時間；額度提早恢復時可以按「現在續跑」。
+5. 續跑以 `claude -p --resume` 在背景執行，沿用該任務的權限模式，結果寫進同一份對話紀錄。Desktop 畫面不會自己更新。
+6. 可選開「完成後重開 Desktop」：本輪續跑全部跑完、Desktop 沒有工作且電腦閒置 2 分鐘後，正常關閉並重開一次。重開後手機的 Remote Control 要自己重新連接，Desktop 啟動的預覽伺服器會停止，訊息框裡還沒送出的文字可能不會保留。
+
+需要 DevDiary 背景服務在執行、Mac 保持開機且已登入；無法保證 Claude 何時開始處理，或一次就做完。
+
 ## 專案進度分頁
 
-它取代舊版的「自動日記摘要」和「Kanban 看板」兩個分頁。舊 Kanban 卡片仍保留在資料庫裡，但不再顯示、也不再新增。
+它取代舊版的「自動日記摘要」和「Kanban 看板」兩個分頁。舊 Kanban 卡片與舊日記仍保留在資料庫裡，但不再顯示、也不再產生。
 
-- **怎樣才算「已完成」**：需要有對得上的 commit 加上通過的測試（而且之後沒有再改檔、失敗過的測試已重跑通過），或是你自己按下「確認完成」。AI 只負責分組和用白話寫說明，不能決定狀態。對不上的就停在「進行中」或「說做完，待確認」，卡片會寫出還缺什麼。
-- **讀哪些紀錄**：目前只讀 Claude Code 和 Codex 的對話，第一次從最近 30 天開始。
-- **AI 整理要先同意**：預設關閉。到 `Settings > Automation` 的「使用 AI 整理專案進度」打開後，DevDiary 才會把你的要求和 AI 的最後回覆（先遮蔽密碼、token、路徑和 email）送給你設定的 AI。換一個 AI 或改了連線位置，要重新同意。遮蔽無法保證移除所有敏感內容。
-- **哪些 AI 可以用**：要能完全不帶任何工具執行（Claude Code、Ollama），或能關在 macOS 沙盒裡執行（Codex CLI，不能讀寫你的檔案、不能啟動其他程式，也不能連本機服務或代理）。Antigravity CLI 目前不支援這項功能。
-- **沒開啟時**：仍會列出每個 session 的暫時項目，但不送任何對話文字。
-- **什麼時候更新**：掃描只更新紀錄和狀態，不呼叫 AI；按「重新整理進度」或每日排程才會請 AI 整理。
-- **不是 git 專案**：可以看到項目，但沒有 commit 可以佐證，狀態也不會自動重新計算。
+畫面由上到下：
+
+- 一句專案用途、一句整體結論（共幾項、各在哪一欄）。
+- **最近進度**：最近一件工作做到哪、還差什麼、下一步。
+- **工作看板**：分欄為「尚未開始」「正在做」「停住了」（超過 7 天沒動）「只剩收尾」「做完等驗證」「驗收完成」；沒有項目的欄位大多會收起。超過 30 天沒動的卡片會折起來。
+
+判斷方式：
+
+- **完成要有紀錄佐證**：一般是最後一次改程式之後有對得上的 commit。失敗過的測試還沒重跑通過，仍然不算完成；沒有測試結果、結果不明或部分改檔紀錄讀不到，只會在卡片上提醒。只做查詢、或不留程式紀錄的工作，會依對話結果判斷，卡片上會註明。
+- **AI 只負責分組和寫白話說明**，不能單憑自己的說法把工作改成完成。
+- **回頭查證**：停住超過 7 天的卡片，每日整理後會再比對之後的對話，看那件事是否其實已經處理掉。
+- **讀哪些紀錄**：目前只讀 Claude Code 和 Codex 的對話，範圍是最近 90 天。
+- **AI 整理要先同意**：預設關閉。到 `Settings > Automation` 的「使用 AI 整理專案進度」打開後，DevDiary 才會把您的要求和 AI 的最後回覆（先遮蔽密碼、token、路徑和 email）送給您設定的 AI。換一個 AI 或改了連線位置，要重新同意。遮蔽無法保證移除所有敏感內容。
+- **哪些 AI 可以用**：要能完全不帶任何工具執行（Claude Code、Ollama），或能關在 macOS 沙盒裡執行（Codex CLI，不能讀寫您的檔案、不能啟動其他程式，也不能連本機服務或代理）。Antigravity CLI 目前不支援這項功能。
+- **沒開啟時**：仍會列出暫時項目，但不送任何對話文字。
+- **什麼時候更新**：掃描只更新紀錄，不呼叫 AI；AI 整理跟著每日排程執行（也可以手動按排程的 `Run now`）。
+- **不是 git 專案**：可以看到項目，但沒有 commit 可以佐證。
 
 ## 怎麼串 AI
 
@@ -179,7 +202,7 @@ Tauri 會先完成 DMG 的所有 resources，再在 staging image 對完整 app 
 src-tauri/target/release/bundle/dmg/DevDiary_0.1.6_aarch64.dmg
 ```
 
-這個 package 目前需要本機有 Homebrew `node@22`，因為 Core 會使用 bundled `core/node_modules` 裡的 native module。
+打包好的 App 內含自己的 Node runtime，使用安裝版不需要另外安裝 Node。從原始碼打包或開發時需要 Node 22。
 
 ## 驗證指令
 
@@ -206,5 +229,7 @@ npm run typecheck
 - [`docs/specs/MASTER.md`](docs/specs/MASTER.md)
 - [`openspec/specs/dev-diary-macos-app/spec.md`](openspec/specs/dev-diary-macos-app/spec.md)
 - [`openspec/specs/add-codex-desktop-auto-resume/spec.md`](openspec/specs/add-codex-desktop-auto-resume/spec.md)
+- [`openspec/specs/look-back-stalled-progress/spec.md`](openspec/specs/look-back-stalled-progress/spec.md)
+- [`openspec/specs/reconcile-progress-evidence/spec.md`](openspec/specs/reconcile-progress-evidence/spec.md)
 
 背景服務使用 macOS `Standard` 資源分類，保留系統的輕量CPU／I/O限制，避免 `Background` 的較嚴格限制使掃描超過既有120秒截止。此調整不提供防休眠，也不改動Codex續跑判定。

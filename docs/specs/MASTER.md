@@ -1,6 +1,6 @@
 # DevDiary — 專案規格總覽
 
-> Last updated: 2026-12-27
+> Last updated: 2026-12-28
 > Source of truth: `openspec/specs/`；`openspec/changes/` 只放尚未封存的工作。
 > Legacy 文件位於 `docs/specs/legacy/`，僅供 provenance 查閱，不是 active contract。
 
@@ -15,20 +15,20 @@ DevDiary 是 local-first 的 macOS desktop app，將使用者明確設定的 Cla
 | DevDiary macOS development diary | [`openspec/specs/dev-diary-macos-app/spec.md`](../../openspec/specs/dev-diary-macos-app/spec.md) | current / migrated | 已實作的 desktop-only app、Core API、掃描、Dashboard、Workspace、每日撮要、scheduler、export 與隱私邊界的完整 current truth；窄於 768 CSS px 的 viewport 不在支援範圍。Workspace 備忘錄支援 Markdown、格式化複製與編輯；遠端 Markdown 圖片會自動載入並可能洩漏連線資訊。 |
 | Codex Desktop multi-target quota auto-resume | [`openspec/specs/add-codex-desktop-auto-resume/spec.md`](../../openspec/specs/add-codex-desktop-auto-resume/spec.md) | current（2026-12-25 archive；同日合併 main 並安裝） | 從依專案分組的下拉清單（或貼 deep link）註冊多個 Codex Desktop 任務；只在註冊後的結構化額度事件且恢復時間已到時，背景以 `codex queue` 送固定「繼續」並開啟該任務；不確定一律停下待人工檢查；送出不保證 Codex 何時開始。 |
 | Claude Code Desktop quota auto-resume | [`openspec/specs/dev-diary-macos-app/spec.md`](../../openspec/specs/dev-diary-macos-app/spec.md)（Requirement: Claude Code session auto-resume） | current（2026-11-09 archive） | 註冊 Claude Code Desktop 任務；額度用完停住且恢復時間（加 90 秒）已到，先以一次性小請求試探額度，確認恢復才用背景 `claude -p --resume` 送一次「繼續」；送出前會重查開關、任務與對話尾端；不確定一律停下待人工檢查，不自動重試。額度用盡時 CLI 輸出格式尚未實測，退回舊行為。 |
-| Claude Desktop relaunch after resume | [`openspec/specs/dev-diary-macos-app/spec.md`](../../openspec/specs/dev-diary-macos-app/spec.md)（Requirement: Claude Desktop relaunch after a resume round） | current（2026-12-13 archive；尚未安裝、未做真實重開） | 一輪續跑全部跑完、Desktop 沒有工作且電腦閒置 2 分鐘後，正常關閉並重開 Claude Desktop 一次，讓畫面顯示新內容；不強制關閉、不重複要求、看不清楚就不動，可在面板關閉。Remote Control 需使用者自己重新連接。 |
+| Claude Desktop relaunch after resume | [`openspec/specs/dev-diary-macos-app/spec.md`](../../openspec/specs/dev-diary-macos-app/spec.md)（Requirement: Claude Desktop relaunch after a resume round） | current（2026-12-13 archive；程式已在安裝版內，未做真實重開驗證） | 一輪續跑全部跑完、Desktop 沒有工作且電腦閒置 2 分鐘後，正常關閉並重開 Claude Desktop 一次，讓畫面顯示新內容；不強制關閉、不重複要求、看不清楚就不動，可在面板關閉。Remote Control 需使用者自己重新連接。 |
 | Project progress evidence | [`openspec/specs/reconcile-progress-evidence/spec.md`](../../openspec/specs/reconcile-progress-evidence/spec.md) | current（2026-12-22 archive；2026-12-23 合併 main 並安裝） | 進度卡片把「已驗證完成」和「只是回報完成、還沒核實」分開；回報完成但缺證據的卡片標成「回報完成，待核實」並列出缺什麼。同一件工作跨 session 延續時合併成同一張卡，衝突時整批不寫入。 |
-| Look back on stalled progress | [`openspec/specs/look-back-stalled-progress/spec.md`](../../openspec/specs/look-back-stalled-progress/spec.md) | current（2026-12-25 archive；同日合併 main 並安裝，首次每日檢查尚未執行） | 每天首頁撮要成功寫完後，拿停住 7 天以上的卡片對照之後的對話；有原文為證才顯示完成，不需使用者操作。 |
+| Look back on stalled progress | [`openspec/specs/look-back-stalled-progress/spec.md`](../../openspec/specs/look-back-stalled-progress/spec.md) | current（2026-12-25 archive；同日合併 main 並安裝；正式資料庫已有檢查紀錄） | 每天首頁撮要成功寫完後，拿停住 7 天以上的卡片對照之後的對話；有原文為證才顯示完成，不需使用者操作。 |
 
 ## 進行中變更
 
 | Change | 目的 | 狀態 |
 |---|---|---|
 | antigravity-auth-failure-latch | 既有 provider 認證失敗處理；保留為尚未封存工作，本次不代為結案。 | [Change](../../openspec/changes/antigravity-auth-failure-latch/proposal.md) |
-| repair-daily-summary-output-stability | 既有摘要輸出穩定性工作；本次不代為結案。 | [Change](../../openspec/changes/repair-daily-summary-output-stability/proposal.md) |
-| release-v0-1-5 | 發布新版、去識別化、安裝驗證與已合併分支清理。 | [Change](../../openspec/changes/release-v0-1-5/proposal.md) |
-| focused-codex-monitor-reliability | 逐任務監看狀態要說實話（背景服務沒在跑或還沒處理就不顯示「監看中」），並讓一般服務故障能自動恢復；額度到期後的註冊另案處理。tasks 3/7 完成。 | [Change](../../openspec/changes/focused-codex-monitor-reliability/proposal.md) |
-| resume-after-quota-registration | 額度用完後才註冊的任務也能接續：註冊時辨識仍未處理的額度錯誤，處理紀錄跨註銷保存以免重送。tasks 0/5，尚未實作。 | [Change](../../openspec/changes/resume-after-quota-registration/proposal.md) |
-| unify-project-progress-tab | 唯讀進度摘要及自動更新工作看板，日記獨立分頁；含分組失敗處理、待確認原因、以 commit 為主的完成判斷。2026-12-23 已合併 main 並安裝。tasks 38/41；測試結果不明與修改紀錄不全改為提醒、不再擋完成（2026-12-24 已合併 main 並安裝）；看板改為一句結論加「正在做／停住了／只剩收尾」分欄、每張寫明還差什麼、超過 30 天沒動的收合，進度改為每天讀取一次（2026-12-24 已合併 main，未安裝）；剩文件更新與封存。 | [Change](../../openspec/changes/unify-project-progress-tab/proposal.md) |
+| repair-daily-summary-output-stability | 摘要輸出穩定性。部分曾實作（2026-10-15）並以略過剩餘驗證方式收尾（2026-10-18）；其中日記與 Kanban AI 部分已隨 2026-12-27 移除而過時。tasks 未打勾，建議取消封存，待使用者決定。 | [Change](../../openspec/changes/repair-daily-summary-output-stability/proposal.md) |
+| release-v0-1-5 | 舊版發布工作，已被 2026-12-28 的 v0.1.6 公開發布取代；原訂驗收步驟未全部執行，tasks 3/13。建議取消封存，待使用者決定。 | [Change](../../openspec/changes/release-v0-1-5/proposal.md) |
+| focused-codex-monitor-reliability | 逐任務監看狀態要說實話（背景服務沒在跑或還沒處理就不顯示「監看中」），並讓一般服務故障能自動恢復；額度到期後的註冊另案處理。tasks 3/7 完成；剩安裝版服務交接與失聯恢復的驗證。 | [Change](../../openspec/changes/focused-codex-monitor-reliability/proposal.md) |
+| resume-after-quota-registration | 額度用完後才註冊的任務也能接續。程式與測試已完成（2026-11-03）且在安裝版內；tasks 仍是 0/5，缺審查、獨立 QA 與真實額度事件的驗收紀錄，故不代為打勾。 | [Change](../../openspec/changes/resume-after-quota-registration/proposal.md) |
+| unify-project-progress-tab | 唯讀進度摘要與工作看板（一句結論、最近進度、分欄、超過 30 天收合、每天讀取一次），以 commit 為主判斷完成，已安裝。日記部分其後由 `remove-dev-diary` 移除。tasks 39/42；剩使用者驗收、文件併回現行 spec 與封存。 | [Change](../../openspec/changes/unify-project-progress-tab/proposal.md) |
 
 舊 Delta 的「後續」段落已由後續 commit 覆蓋，或是明確 deferred/non-goal；它們不會被假裝成 active work。
 
@@ -45,8 +45,8 @@ DevDiary 是 local-first 的 macOS desktop app，將使用者明確設定的 Cla
 - **設定與 Agent**：Settings API/UI 持久化 roots、排除路徑、docs 規則、scan policy、scheduler、privacy、prompt 與 appearance；CLI Agents 支援 canonical source path、safe detection、custom-agent probe、enable/disable、model/reasoning 與預設 AI Agent；local Ollama 另支援由使用者設定 private host、model、thinking、timeout、context/output 與完整有界 sampling/runtime 選項。
 - **掃描與資料**：global/project scan 經有總時限的隔離 worker 執行，單一 root traversal 與單檔讀取也各自有界；Claude/Codex JSONL 與 Antigravity glog/transcript metadata parser、stable source identity、SQLite mtime cache、project root discovery 與 sanitized scan warnings 已接入。packaged UI 不重複觸發 startup scan，Scan Now 只做本機匯入，不暗中串接逐專案 AI；每七日的 soft reconciliation 以兩次完整 root observation 標記 missing，保留所有歷史資料並在同路徑重現時自動恢復。
 - **Dashboard**：range metrics、agent mix、project concentration、24 小時 hourly trend（超過 31 天的區間每 7 天合成一點，最右標籤為該週結束日）、latest-26-week heatmap、daily highlights 由 Core snapshot 提供。
-- **Projects Workspace**：project detail、active/idle tracking、「專案進度」分頁（待驗收、尚未安裝；取代自動日記摘要與 Kanban：唯讀摘要與工作看板（前景每分鐘及視窗回到前景時讀取本機進度，按變更識別碼合併，卡片列工作、日期及模型）、依既有證據判斷完成、對話遮蔽並經同意後才送 AI）、comments；備忘錄可寫/讀 Markdown、同時複製原始 Markdown 與排版 HTML、編輯/取消/儲存並顯示更新時間。含遠端圖片的留言在顯示時會連線到圖片主機，可能揭露讀取者 IP 與時間；只使用可信圖片來源。另有 Project Docs 與 read-only Git Status。git worktree 不列為獨立專案：其 session、token、進度項目歸屬主專案（含已刪除但掃描過的 worktree），Git Status 顯示各 worktree 的未提交狀態與 commit。
-- **每日撮要與排程**：Claude/Codex/Antigravity/local Ollama providers、deterministic fallback；目標日固定、租約時鐘持續前進，長任務失去 owner/generation 時會 abort 並在交易內阻止後續 Progress/Highlight 寫入；每種輸出另有 provider success、fallback、failed、skipped 的可稽核 telemetry。另有 scheduler preflight/Run now、sleep-like recovery tick 與關閉 app 後的 LaunchAgent background gate。專案摘要與日期日記功能已移除（待安裝）：不再顯示、產生、編輯或匯出，舊資料列保留並仍在 redacted backup 內。
+- **Projects Workspace**：project detail、active/idle tracking、「專案進度」分頁（已安裝，驗收工作尚未封存；取代自動日記摘要與 Kanban：唯讀摘要與工作看板（前景每分鐘及視窗回到前景時讀取本機進度，按變更識別碼合併，卡片列工作、日期及模型）、依既有證據判斷完成、對話遮蔽並經同意後才送 AI）、comments；備忘錄可寫/讀 Markdown、同時複製原始 Markdown 與排版 HTML、編輯/取消/儲存並顯示更新時間。含遠端圖片的留言在顯示時會連線到圖片主機，可能揭露讀取者 IP 與時間；只使用可信圖片來源。另有 Project Docs 與 read-only Git Status。git worktree 不列為獨立專案：其 session、token、進度項目歸屬主專案（含已刪除但掃描過的 worktree），Git Status 顯示各 worktree 的未提交狀態與 commit。
+- **每日撮要與排程**：Claude/Codex/Antigravity/local Ollama providers、deterministic fallback；目標日固定、租約時鐘持續前進，長任務失去 owner/generation 時會 abort 並在交易內阻止後續 Progress/Highlight 寫入；每種輸出另有 provider success、fallback、failed、skipped 的可稽核 telemetry。另有 scheduler preflight/Run now、sleep-like recovery tick 與關閉 app 後的 LaunchAgent background gate。專案摘要與日期日記功能已移除（2026-12-27 安裝）：不再顯示、產生、編輯或匯出，舊資料列保留並仍在 redacted backup 內。
 - **Export 與 runtime**：redacted structured backup、dynamic Core-port manifest、Core在open DB前拒絕live/unknown舊owner且不得覆寫live manifest、只信任具有存活 owner PID 的 canonical runtime identity、startup retry；Codex resume old-schema migration須先證明舊Core與LaunchAgent/runner停止，Tauri取得exact migration-ready acknowledgement後才bootstrap新版runner。packaged LaunchAgent 可執行支援檔固定在 `.app` 同層的 `/Applications/.DevDiaryLaunchAgents`，development 仍使用 Application Support，SQLite 與 logs 一律留在 app-data boundary。
 
 ## 資料與 API 契約
@@ -65,10 +65,9 @@ DevDiary 是 local-first 的 macOS desktop app，將使用者明確設定的 Cla
 
 - Core automated tests 位於 `core/test/*.test.ts`，涵蓋 scan/parser/cache/discovery、dashboard/projects/writes/Git、diary、scheduler、runtime、settings、exports、custom agents、台北日界線與瀏覽器 Origin 授權。
 - UI/API tests 位於 `src/api/*.test.js`，涵蓋 Core target、manifest owner PID、health retry、dashboard、projects、settings、shell/RWD contract 與 startup scan policy；Rust tests 另涵蓋 manifest 與 LaunchAgent 路徑／ownership。
-- 本輪 fresh checks 包含 OpenSpec strict/preflight、Core 282 項、UI 80 項、Rust 21 項、Node 22 typecheck、production build、安裝版真實 `qwen3:8b` loopback provider、desktop-only 1280x820 UI、21 秒 29-project packaged scan、掃描中毫秒級 Core health、唯讀 SQLite integrity/counts、實際 LaunchAgent/Ollama 服務、App/DMG 簽章與獨立黑箱 QA。
-- v0.1.3 已完成 local／remote `main`、immutable tag、GitHub Release 與 fresh-downloaded asset checksum readback；發布後只有純文件 closeout 可前進 `main`，不得移動已測試的 tag。
-- 2026-09-25 Codex 續跑收尾：OpenSpec strict、Core 440 項、UI 83 項、Rust 24 項、typecheck、production build，隔離 Core 4417／Vite 5184 冷啟動獨立黑箱 QA 11/11 PASS（`doc/test/codex-desktop-auto-resume-closeout-qa-20260925.md`），以及安裝版 v0.1.4 三次真實額度恢復觸發（`doc/test/codex-desktop-unattended-start-closeout-20260925.md`）。目前公開 Release 只保留 v0.1.4。
-- 這次已在授權的本機環境驗證 runtime DB、真實 Ollama provider、實際 launchctl/install 與可回復備份；仍不宣稱 Finder、OAuth、重開機恢復、Developer ID/notarization 或長時間 packaged soak。
+- 最近一次完整測試（2026-12-28，v0.1.6 打包前）：UI 177 項、Core 1303 項通過（6 略過）、Rust 45 項，打包成功。
+- 目前公開 Release 為 [v0.1.6](https://github.com/ysjblog/dev-diary/releases/tag/v0.1.6)（ad-hoc 簽章的 Apple Silicon DMG）；新安裝檔尚未實際安裝開啟驗證。較早版本的逐版驗證紀錄見變更紀錄與 `doc/test/`。
+- 不宣稱 Finder、OAuth、重開機恢復、Developer ID/notarization 或長時間 packaged soak。
 
 ## 營運與安全
 
@@ -97,6 +96,7 @@ DevDiary 是 local-first 的 macOS desktop app，將使用者明確設定的 Cla
 
 ## 變更紀錄
 
+- 2026-12-28：發布 v0.1.6。公開 repo 以單一乾淨 commit 重建，移除本機路徑與私人紀錄；安裝檔內含移除日記後的版本。同日更新 README、本總覽與現行 spec 中過期的內容（僅文件）。
 - 2026-12-27：封存 `remove-dev-diary`；移除專案摘要與開發日記的畫面、排程工作、設定與 Markdown 匯出，保留首頁 AI 撮要與專案進度，舊資料列保留並仍在 redacted backup。「專案進度」分頁點開時上方統計列保持顯示。Core 1303 項（6 略過）、UI 177 項、型別與建置通過，暫時資料庫的獨立黑箱 7/7 通過（`doc/test/remove-dev-diary-qa-report.md`）。已合併 main（`9371568`）並於同日安裝；安裝版檔案與安裝檔一致、簽章通過、舊匯出路徑回 404。
 - 2026-12-26：進度卡片兩項修正。重讀對話時保留「不是工作」的判定；已被合併卡片藏住的工作對話，下次讀取自動回到看得見的卡片。整理卡片時要求寫出尚缺項目、不寫已解決的阻礙，並移除文字中的內部回合編號。正式資料庫副本核對：藏住的 8 段全部恢復。已合併 main（`f27cf64`）並於同日安裝；安裝後掃描，正式資料藏住的 8 段全部恢復。新提示尚未用真實 AI 驗證。
 - 2026-12-26：專案「最近活動」改用對話最晚的使用時間（原本用開始時間，跨日續用的專案會停在舊日期），並忽略 Codex 事後補寫的設定紀錄；既有日期於下次掃描自動更正，不需升級資料庫。Core 1333 項、UI 178 項、型別檢查通過，並在正式資料庫的副本上以真實紀錄核對。已合併 main（`9e23968`）並於同日安裝到 `/Applications/DevDiary.app`；安裝後掃描，有對話紀錄的專案日期全部等於最後使用時間。升級後第一次掃描會重讀 Codex 紀錄（實測約 2 分 30 秒）。

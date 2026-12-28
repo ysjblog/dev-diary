@@ -10,6 +10,10 @@ reasons: credentials_secrets
 
 新增「專案進度」的行為規則：讀取對話、先遮蔽再儲存、同意後才送出、把 Codex 關進沙盒、依證據決定狀態、您的決定優先、卡片要顯示哪些資訊、舊看板只隱藏不刪除。並修改「專案頁讀寫」「每日日記」「worktree 合併」「排程流程」「排程統計」「失敗補跑」「版本相容」七條現有規則。
 
+## 封存前注意（2026-12-28）
+
+本文件部分內容已被後續的 `remove-dev-diary`（2026-12-27 封存）取代：所有「日記／專案摘要」相關要求（含 `Date-scoped diary and AI draft recovery` 與「Project progress tab shows the diary and board together」的日記部分）不得併回現行 spec。目前畫面也沒有「重新整理進度」按鈕，AI 分組由每日排程（含 `Run now`）觸發，API 端點仍存在。封存時須先依此改寫再併回。
+
 ## Baseline
 
 Capability: `dev-diary-macos-app`

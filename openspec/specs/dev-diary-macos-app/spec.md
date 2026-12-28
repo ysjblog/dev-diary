@@ -6,16 +6,16 @@ DevDiary 是 local-first 的 macOS 開發紀錄工具：它透過 Core Engine �
 
 ## Purpose
 
-This capability gives a local developer one auditable view of coding-agent activity across projects. It turns configured Claude Code, Codex CLI, and Antigravity CLI records into persisted sessions, token summaries, project documents, daily highlights, comments, Kanban cards, and read-only Git snapshots. The behavior is intentionally local-first: the Core Engine owns filesystem and SQLite access, while the desktop UI consumes a versioned loopback HTTP contract. The capability is current only where the repository source and automated tests or recorded release evidence support the behavior; deferred hardening remains explicitly outside the current contract.
+This capability gives a local developer one auditable view of coding-agent activity across projects. It turns configured Claude Code, Codex CLI, and Antigravity CLI records into persisted sessions, token summaries, project documents, daily highlights, project progress, comments, and read-only Git snapshots. The behavior is intentionally local-first: the Core Engine owns filesystem and SQLite access, while the desktop UI consumes a versioned loopback HTTP contract. The capability is current only where the repository source and automated tests or recorded release evidence support the behavior; deferred hardening remains explicitly outside the current contract.
 
 ## Scope
 
 - Tauri desktop shell, React UI, Node.js/TypeScript Core Engine, loopback HTTP API, and local SQLite persistence.
 - First-launch settings and safe agent detection, configured project roots, CLI log scanning, project discovery, and persisted scan cache.
 - Dashboard range metrics, agent mix, heatmap, trend, project concentration, and real daily highlights.
-- Projects Workspace read paths plus app-owned comments, Kanban status, project summaries, and date-scoped daily diary writes.
-- AI diary drafts with deterministic fallback, in-app daily scheduler, recovery tick, and optional macOS LaunchAgent background runner.
-- Markdown daily export and redacted structured backup, with local runtime health and dynamic Core-port discovery.
+- Projects Workspace read paths plus app-owned comments, progress item actions and progress-AI consent. Project summaries and date diaries are not shown, generated, edited or exported.
+- AI daily highlights and consented progress grouping, in-app daily scheduler, recovery tick, and optional macOS LaunchAgent background runner.
+- Redacted structured backup, with local runtime health and dynamic Core-port discovery.
 
 ## Non-Goals
 
@@ -28,7 +28,7 @@ This capability gives a local developer one auditable view of coding-agent activ
 
 ## Actors and Permissions
 
-- The local desktop user owns app settings and app-owned SQLite records. The user may edit comments, Kanban status, summaries, diary entries, and settings through Core-backed UI actions.
+- The local desktop user owns app settings and app-owned SQLite records. The user may edit comments, progress items, and settings through Core-backed UI actions.
 - React UI is an unprivileged client. It may call loopback Core endpoints and render returned snapshots, but SHALL NOT read project folders, SQLite, agent logs, or execute shell/Git commands directly.
 - Core Engine is the trusted local boundary for configured read-only filesystem scans, parser execution, SQLite writes, agent probes, exports, scheduler work, and Git read-only snapshots.
 - CLI agents and custom agents are external local providers. They are probed with safe, bounded, non-mutating commands; a disabled, unavailable, failing, or timed-out provider must not destroy the user's manually saved content.
@@ -96,7 +96,7 @@ The system SHALL expose a range-based Dashboard snapshot containing metric total
 #### Scenario: A UTC timestamp crosses Taipei midnight
 
 - **WHEN** sessions occur at `D-1T16:30:00Z` and `D T15:59:59Z`
-- **THEN** both are attributed to Taipei calendar date `D` across Dashboard, Workspace, export and diary evidence, while a session at `D T16:00:00Z` belongs to Taipei date `D+1`.
+- **THEN** both are attributed to Taipei calendar date `D` across Dashboard, Workspace, export and progress evidence, while a session at `D T16:00:00Z` belongs to Taipei date `D+1`.
 
 ### Requirement: Workspace read and app-owned write paths
 
@@ -171,7 +171,7 @@ The system SHALL present the existing desktop workspace as the only supported UI
 #### Scenario: Removing RWD rules does not change Core-backed behavior
 
 - **WHEN** the user uses the supported desktop viewport after the CSS change
-- **THEN** existing Core-backed scan, scheduler status, project, diary, settings, export, and read-only Git interactions retain their current routes and data boundary.
+- **THEN** existing Core-backed scan, scheduler status, project, progress, settings, export, and read-only Git interactions retain their current routes and data boundary.
 
 ### Requirement: Loopback browser-origin authorization is fail-closed
 
@@ -271,7 +271,7 @@ The system MUST keep current tracked production source, active specifications, r
 
 ### Requirement: Configurable local Ollama generation is bounded and explicit
 
-The system SHALL let the local user configure a custom Ollama Diary Agent's origin-only local/private endpoint, model, thinking mode, request timeout, context window, maximum predicted tokens, temperature, top-k, top-p, min-p, repeat window/penalty, optional seed, optional CPU/GPU hints, keep-alive value, and bounded stop sequences through the Core-backed Settings UI/API. Core MUST normalize the complete object against the typed defaults/bounds in Design before persistence and MUST pass only that documented allowlist to `/api/generate`; it MUST NOT accept credentials, a public host, a path other than `/`, query, fragment, control characters, redirects, arbitrary request JSON, a custom template, or a prompt override through provider options. Provider fetch MUST use `redirect: 'error'`. Missing fields on a legacy Ollama custom agent SHALL receive finite safe defaults. Provider configuration MUST persist outside the legacy `core.custom_agents` JSON shape in `custom_agent_providers_v1`, so a 0.1.3 reader can still load upgraded settings. Provider absence, non-2xx/3xx, malformed output, timeout, abort, or lease loss SHALL return a deterministic fallback or terminal lease-loss result with a non-empty sanitized reason and SHALL preserve confirmed/manual content.
+The system SHALL let the local user configure a custom Ollama AI Agent's origin-only local/private endpoint, model, thinking mode, request timeout, context window, maximum predicted tokens, temperature, top-k, top-p, min-p, repeat window/penalty, optional seed, optional CPU/GPU hints, keep-alive value, and bounded stop sequences through the Core-backed Settings UI/API. Core MUST normalize the complete object against the typed defaults/bounds in Design before persistence and MUST pass only that documented allowlist to `/api/generate`; it MUST NOT accept credentials, a public host, a path other than `/`, query, fragment, control characters, redirects, arbitrary request JSON, a custom template, or a prompt override through provider options. Provider fetch MUST use `redirect: 'error'`. Missing fields on a legacy Ollama custom agent SHALL receive finite safe defaults. Provider configuration MUST persist outside the legacy `core.custom_agents` JSON shape in `custom_agent_providers_v1`, so a 0.1.3 reader can still load upgraded settings. Provider absence, non-2xx/3xx, malformed output, timeout, abort, or lease loss SHALL return a deterministic fallback or terminal lease-loss result with a non-empty sanitized reason and SHALL preserve confirmed/manual content.
 
 #### Scenario: User configures a bounded thinking model
 
@@ -740,14 +740,14 @@ The system SHALL NOT show, generate, edit or export per-project summaries or dat
 - **Project and activity entities:** app-owned `projects`, `sessions`, `token_usage`, `daily_logs`, `comments`, `kanban_cards`, `project_docs`, and `log_file_scan_cache` records. Project `tracking_status` is `active`, `idle`, or `paused`; Kanban `status` is `todo`, `in_progress`, or `done`.
 - **Snapshots:** `/api/dashboard` and `/api/projects/:id` are the read models consumed by React. Git snapshots contain branch, worktree, upstream, commit, and diff summaries and are read-only.
 - **Runtime contract:** `/api/health` exposes contract version, capabilities, loopback runtime identity, and stale/unreachable state. The runtime manifest contains only the information needed to resolve a loopback port and process ownership.
-- **Exports:** `/api/exports/daily` returns Markdown; `/api/exports/backup` returns a redacted structured bundle with `kind: devdiary-redacted-backup`.
+- **Exports:** there is no daily Markdown export; `/api/exports/backup` returns a redacted structured bundle with `kind: devdiary-redacted-backup`.
 - **Compatibility:** older settings values are normalized at read time where explicitly supported; stale Core route/capability mismatches are surfaced as restart/runtime guidance rather than silently treated as provider failures.
 
 ## Error and Recovery Behavior
 
 - Empty configured roots, missing providers, malformed JSONL, unreadable files, symlink escape/cycle, missing runtime manifests, dead owner PIDs, unavailable Core, stale route versions, provider timeout, and SQLite busy conditions are represented as warnings, failed checks, or deterministic user-facing errors.
 - Scan identity and cache operations are idempotent. A repeated scan does not duplicate stable sessions or unlock manually locked Kanban cards.
-- UI startup retries transient Core-load failures but does not retry validation failures indefinitely. Manual diary and summary content remains available when an AI provider fails.
+- UI startup retries transient Core-load failures but does not retry validation failures indefinitely. Stored comments and progress remain readable when an AI provider fails.
 - Scheduler preflight separates Core health, scheduler settings, agent detection, and scan-provider readiness; Run now reports the layered outcome.
 - Cancellation and explicit user rejection do not overwrite an existing saved draft. The background runner delays its first scan to avoid startup SQLite contention and follows persisted settings thereafter.
 
@@ -769,7 +769,7 @@ The system SHALL NOT show, generate, edit or export per-project summaries or dat
 | Stable scan identity and historical cache | `core/test/logFileScanCache.test.ts`, `core/test/scans.test.ts` | legacy scan-history smoke recorded 129 sessions without warnings |
 | Dashboard reflects persisted Core data | `core/test/dashboard.test.ts`, `src/api/dashboard.test.js` | Dashboard localhost and RWD evidence recorded in legacy review records |
 | Workspace read and app-owned write paths | `core/test/projects.test.ts`, `core/test/projectWrites.test.ts`, `core/test/gitStatus.test.ts`, `src/api/appShell.test.js` | Workspace/browser evidence recorded in legacy review records |
-| Date-scoped diary and AI draft recovery | `core/test/diaryAgent.test.ts`, `src/api/projects.test.js` | diary runtime smoke and fallback evidence in recent release history |
+| Development diary surfaces are removed | `core/test/diaryRemoval.test.ts` | isolated black-box QA with a temporary database (`doc/test/remove-dev-diary-qa-report.md`) |
 | Scheduler and runtime lifecycle are fail-safe | `core/test/dailyScheduler.test.ts`, `core/test/runtimeManifest.test.ts`, `core/test/runtimePort.test.ts`, `core/test/backgroundRunner.test.ts`, `src/api/devCoreTarget.test.js`, `src/api/settings.test.js` | packaged release and runtime-manifest QA recorded in legacy review records |
 | Redacted exports and privacy boundary | `core/test/exports.test.ts`, `src/api/settings.test.js` | export artifact/redaction checks recorded in legacy review records |
 | Packaging and desktop startup boundary | `core/test/runtimeHealth.test.ts`, `src/api/coreFetch.test.js` | macOS package/Finder/manual-approval evidence is historical release evidence; long-duration soak remains deferred |
