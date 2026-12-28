@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "openspec_level": "o2",
+  "review_provider": "codex",
+  "focused_lenses": [
+    "data-and-facts",
+    "naming-and-types",
+    "blast-radius"
+  ],
+  "contract_matrix_path": "openspec/changes/repair-daily-summary-output-stability/contract-matrix-final.json",
+  "contract_matrix_digest": "659b1bb61ec053fc9b3de2a31dc8b8c3eb68068f507001ece6c1bc32dbaf4cda",
+  "contract_matrix_root": ".",
+  "review_revision": "worktree-repair-daily-summary-output-stability-2",
+  "initial_contract_matrix_path": "openspec/changes/repair-daily-summary-output-stability/contract-matrix.json",
+  "initial_contract_matrix_digest": "841399f4e68eaeab74ca343c353551d0ef63121277af03a40dc76f0b599e6603",
+  "initial_contract_matrix_historical": true,
+  "initial_review_revision": "worktree-repair-daily-summary-output-stability-1",
+  "initial_review_receipt_path": "openspec/changes/repair-daily-summary-output-stability/initial-review-receipt.json",
+  "initial_review_receipt_digest": "cb142b327e0089986c664d6c3f65ec8353287d89792b89c75708c5bcf16ac48b",
+  "initial_full_complete": true,
+  "pending_concern_tags": [
+    "data-facts",
+    "execution-order",
+    "field-type",
+    "readers-writers"
+  ],
+  "pending_finding_ids": [
+    "data-facts-heading-format",
+    "data-facts-empty-output",
+    "data-facts-run-snapshot",
+    "field-type-project-global",
+    "field-type-summary-api",
+    "field-type-pending",
+    "readers-writers-kanban-card",
+    "readers-writers-markdown-export",
+    "readers-writers-tests"
+  ],
+  "author_fix_complete": true,
+  "author_fix_receipt_path": "openspec/changes/repair-daily-summary-output-stability/author-fix-receipt.json",
+  "author_fix_receipt_digest": "c997429c37e6acdcee150092f43d7c600b192d6810c403a482e3f8708cdab0d1",
+  "changed_artifact_digest": "c3df604c3d2d81c7d6b0caa6cea86fce6fb130f8c09d9d846c9795ad65d8ba63",
+  "final_full_used": false,
+  "converged": true,
+  "new_cross_file_findings": 0
+}

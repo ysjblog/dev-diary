@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "stage": "final",
+  "reviewer_id": "/root/focused_uiqa_luna",
+  "matrix_digest": "62c8a23767b34a3a5b39774f99e9183cb4028dafddc3607d8d626be068537bd9",
+  "review_revision": "9739547ee46ac75a22905b7f3e8dd7a9e619da3f",
+  "lens_results": {
+    "failure_recovery": "findings",
+    "integration_authority": "findings"
+  },
+  "findings": [
+    "inventory_window_semantics",
+    "inventory_feasibility",
+    "ui_disclosure_acceptance"
+  ],
+  "receipt_digest": "06cf6568b3b5904dc510d1bdd117c2e12cd6c6f3b109e20d9f6e2c7612ea3c87"
+}

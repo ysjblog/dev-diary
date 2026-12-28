@@ -1,0 +1,9 @@
+{
+  "installed_source_sha256": "a04c12eeae56eba8b68fe7f40e28789368aafb9595dcb6dc346e2175048db859",
+  "health_ok": true,
+  "queue_supported": true,
+  "cli_version": "codex-cli 0.160.0",
+  "targets_unchanged": true,
+  "target_count": 2,
+  "real_messages_sent": 0
+}

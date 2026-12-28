@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "stage": "initial",
+  "reviewer_id": "sol:01a0f000-0000-7000-a000-00000000abcd",
+  "matrix_digest": "841399f4e68eaeab74ca343c353551d0ef63121277af03a40dc76f0b599e6603",
+  "review_revision": "worktree-repair-daily-summary-output-stability-1",
+  "source_review_revision": "worktree-repair-daily-summary-output-stability-1",
+  "lens_results": {
+    "data-and-facts": "findings",
+    "naming-and-types": "findings",
+    "blast-radius": "findings"
+  },
+  "findings": [
+    {
+      "id": "data-facts-heading-format",
+      "severity": "high",
+      "concernTags": [
+        "data-facts"
+      ],
+      "verifyString": "SUMMARY_DATE_HEADING"
+    },
+    {
+      "id": "data-facts-empty-output",
+      "severity": "high",
+      "concernTags": [
+        "data-facts",
+        "execution-order"
+      ],
+      "verifyString": "AI provider 回傳空內容"
+    },
+    {
+      "id": "data-facts-run-snapshot",
+      "severity": "medium",
+      "concernTags": [
+        "data-facts",
+        "execution-order"
+      ],
+      "verifyString": "activeProjectIds"
+    },
+    {
+      "id": "field-type-project-global",
+      "severity": "high",
+      "concernTags": [
+        "field-type",
+        "readers-writers"
+      ],
+      "verifyString": "summaryOutcome"
+    },
+    {
+      "id": "field-type-summary-api",
+      "severity": "high",
+      "concernTags": [
+        "field-type"
+      ],
+      "verifyString": "summaryStatus: strip.summary_status"
+    },
+    {
+      "id": "field-type-pending",
+      "severity": "medium",
+      "concernTags": [
+        "field-type"
+      ],
+      "verifyString": "summary_outcome"
+    },
+    {
+      "id": "readers-writers-kanban-card",
+      "severity": "high",
+      "concernTags": [
+        "readers-writers"
+      ],
+      "verifyString": "key: 'kanban_ai'"
+    },
+    {
+      "id": "readers-writers-markdown-export",
+      "severity": "medium",
+      "concernTags": [
+        "readers-writers"
+      ],
+      "verifyString": "Result: ${line(daily?.summary_outcome"
+    },
+    {
+      "id": "readers-writers-tests",
+      "severity": "medium",
+      "concernTags": [
+        "readers-writers"
+      ],
+      "verifyString": "global summary 空輸出只重試一次"
+    }
+  ],
+  "concern_tags": [
+    "data-facts",
+    "execution-order",
+    "field-type",
+    "readers-writers"
+  ],
+  "summary": "Initial O2 focused review rejected the draft with high and medium findings.",
+  "receipt_digest": "cb142b327e0089986c664d6c3f65ec8353287d89792b89c75708c5bcf16ac48b"
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "stage": "author_fix",
+  "reviewer_id": "owner",
+  "matrix_digest": "659b1bb61ec053fc9b3de2a31dc8b8c3eb68068f507001ece6c1bc32dbaf4cda",
+  "review_revision": "worktree-repair-daily-summary-output-stability-2",
+  "reviewed_finding_ids": [
+    "data-facts-heading-format",
+    "data-facts-empty-output",
+    "data-facts-run-snapshot",
+    "field-type-project-global",
+    "field-type-summary-api",
+    "field-type-pending",
+    "readers-writers-kanban-card",
+    "readers-writers-markdown-export",
+    "readers-writers-tests"
+  ],
+  "changed_artifact_digest": "c3df604c3d2d81c7d6b0caa6cea86fce6fb130f8c09d9d846c9795ad65d8ba63",
+  "landing_checks_passed": true,
+  "strict_validation_passed": true,
+  "author_preflight_receipt_digest": "124ff3dba867f337c213112f98622ed2158a1b6a8f468179ba1f7d72a7638ad5",
+  "concern_tags": [
+    "data-facts",
+    "execution-order",
+    "field-type",
+    "readers-writers"
+  ],
+  "verify_strings": [
+    "SUMMARY_DATE_HEADING",
+    "AI provider 回傳空內容",
+    "activeProjectIds",
+    "summaryOutcome",
+    "summaryStatus: strip.summary_status",
+    "summary_outcome",
+    "key: 'kanban_ai'",
+    "Result: ${line(daily?.summary_outcome",
+    "global summary 空輸出只重試一次"
+  ],
+  "summary": "Owner consolidated fix landed all accepted findings.",
+  "receipt_digest": "c997429c37e6acdcee150092f43d7c600b192d6810c403a482e3f8708cdab0d1"
+}

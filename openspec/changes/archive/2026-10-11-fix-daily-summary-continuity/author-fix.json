@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "matrix_digest": "6d5b5a928e8280b80aee800b315021d9cf4ad28f4e97582665859c18fdae0d9e",
+  "review_revision": "9d9d2ee",
+  "reviewed_finding_ids": [
+    "CONT-01",
+    "CONT-02"
+  ],
+  "changed_artifact_digest": "9305af9b2120cd3f12a16040dbc70513ea09b012f17299837fd4dddb8aeeb2b0",
+  "landing_checks_passed": true,
+  "strict_validation_passed": true,
+  "author_preflight_receipt_digest": "fb3dc982ed20ea93d6a676adf00260bf099a466b786aad79978be3a8c96e3dfa",
+  "verifyStrings": [
+    "Historical marked-failure and missing-yesterday recovery",
+    "settings.agent-preferences.partial-v1"
+  ],
+  "concernTags": [
+    "design-contract",
+    "execution-order",
+    "readers-writers"
+  ],
+  "receipt_digest": "3cf577c30675a7dcdfefc7521f74cfd8f04645f3ab8891b16ac7f182c983d375"
+}

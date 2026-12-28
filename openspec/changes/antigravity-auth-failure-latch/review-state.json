@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "openspec_level": "o3",
+  "review_provider": "codex",
+  "routing_signals": [
+    "auth_authorization",
+    "credentials_secrets"
+  ],
+  "contract_matrix_path": "openspec/changes/antigravity-auth-failure-latch/contract-matrix-implementation-candidate.json",
+  "contract_matrix_digest": "0b46f36f152814154923a1ddd35e00296d8457d2265e7091d686d44841be5589",
+  "contract_matrix_root": ".",
+  "review_revision": "worktree-cb24c42-auth-implementation-2026-10-18",
+  "initial_full_complete": true,
+  "final_full_used": true,
+  "converged": true,
+  "initial_contract_matrix_path": "openspec/changes/antigravity-auth-failure-latch/initial_contract_matrix.json",
+  "initial_contract_matrix_digest": "8316b1a5adac43a3f444c9a8143cd9f2ec7785d0198b91beedb628310cb3eb45",
+  "initial_contract_matrix_historical": true,
+  "initial_review_revision": "worktree-antigravity-auth-failure-latch-1",
+  "initial_review_receipt_path": "openspec/changes/antigravity-auth-failure-latch/initial-review-receipt.json",
+  "initial_review_receipt_digest": "3b903a1cea23afef687fcf72c34e827916b84b8f2504a4873b342add090ce1e9",
+  "pending_finding_ids": [
+    "DDA-AUTH-01"
+  ],
+  "pending_concern_tags": [
+    "design-contract"
+  ],
+  "author_fix_complete": true,
+  "unresolved_inconclusive_lenses": [],
+  "author_fix_receipt_path": "openspec/changes/antigravity-auth-failure-latch/author-fix-receipt.json",
+  "author_fix_receipt_digest": "e60cac03f9c4fdf0dc273bb28612e2984189d732e9c6353030af64a2a3b2c470",
+  "changed_artifact_digest": "64ea1a3486a1135c526154765a0aedb168491248be3bed2f79b511cde5a5bfa1",
+  "final_review_receipt_path": "openspec/changes/antigravity-auth-failure-latch/final-review-receipt.json",
+  "final_review_receipt_digest": "ed00692a411be87de5ed4b1b2f2b625de231f24f7cc7a76d909b34a2f36a3156",
+  "final_contract_matrix_path": "openspec/changes/antigravity-auth-failure-latch/final_contract_matrix.json",
+  "final_contract_matrix_digest": "afbb354fa6824126766cb24dde2c31f6d9a6d4e4b0acdc9f12ba5432e221c06d",
+  "final_review_revision": "worktree-antigravity-auth-failure-latch-2",
+  "final_contract_matrix_root": ".",
+  "new_cross_file_findings": 0,
+  "root_cause_finding_ids": [
+    "DDA-TEST-01"
+  ],
+  "root_cause_resolved": true,
+  "final_contract_matrix_historical": true,
+  "root_cause_receipt_path": "openspec/changes/antigravity-auth-failure-latch/root-cause-resolution-receipt.json",
+  "root_cause_receipt_digest": "5406f741663a03fe580b75b092f787636d22d3c69a91ec07a8eab67f9ef7d0ba"
+}

@@ -1,0 +1,214 @@
+{
+  "schema_version": 2,
+  "generated_revision": "release-v0-1-5-plan-1",
+  "input_manifest_digest": "3c23f5cfa058acc3d8af02e98c4a7a237fbd3c0d7c502964842b99e0a2843de2",
+  "artifact_inventory": [
+    {
+      "path": "openspec/changes/release-v0-1-5/design.md",
+      "sha256": "3c4baa788ce6e8cb12515556baa90dfa56236c2709e1c998971f3eeadf1b4141"
+    },
+    {
+      "path": "openspec/changes/release-v0-1-5/proposal.md",
+      "sha256": "3524fe45325d01b640243f8a1dbe4bb95ebde8f1342eadd0369ee76c4e256b0e"
+    },
+    {
+      "path": "openspec/changes/release-v0-1-5/specs/dev-diary-macos-app/spec.md",
+      "sha256": "cd01d1156f813f2dc90e6535d882ea239473a00c6e2f7d63cef43c16f2308263"
+    },
+    {
+      "path": "openspec/changes/release-v0-1-5/tasks.md",
+      "sha256": "a58241d7a23b4246e04660c2a6f8ba0c94f3951d08089ea2a25b9cc2c3f2d985"
+    },
+    {
+      "path": "openspec/specs/dev-diary-macos-app/spec.md",
+      "sha256": "0fbddbb44ba96b4170258fc4d2a27865770e83bc2c58fc7b7e3d225a707da556"
+    }
+  ],
+  "inventory_scope": {
+    "change": [
+      "openspec/changes/release-v0-1-5/design.md",
+      "openspec/changes/release-v0-1-5/proposal.md",
+      "openspec/changes/release-v0-1-5/specs/dev-diary-macos-app/spec.md",
+      "openspec/changes/release-v0-1-5/tasks.md"
+    ],
+    "baseline": [
+      "openspec/specs/dev-diary-macos-app/spec.md"
+    ]
+  },
+  "invariants": [
+    {
+      "id": "identity",
+      "value": "immutable",
+      "search_terms": [
+        "immutable"
+      ],
+      "writers": [
+        "openspec/changes/release-v0-1-5/design.md"
+      ],
+      "readers": [
+        "openspec/specs/dev-diary-macos-app/spec.md"
+      ],
+      "occurrences": [
+        {
+          "file": "openspec/changes/release-v0-1-5/specs/dev-diary-macos-app/spec.md",
+          "line": 13
+        },
+        {
+          "file": "openspec/changes/release-v0-1-5/specs/dev-diary-macos-app/spec.md",
+          "line": 23
+        },
+        {
+          "file": "openspec/changes/release-v0-1-5/specs/dev-diary-macos-app/spec.md",
+          "line": 28
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 159
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 169
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 174
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 289
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 322
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "value": "privacy",
+      "search_terms": [
+        "privacy"
+      ],
+      "writers": [
+        "openspec/changes/release-v0-1-5/design.md"
+      ],
+      "readers": [
+        "openspec/specs/dev-diary-macos-app/spec.md"
+      ],
+      "occurrences": [
+        {
+          "file": "openspec/changes/release-v0-1-5/design.md",
+          "line": 28
+        },
+        {
+          "file": "openspec/changes/release-v0-1-5/design.md",
+          "line": 29
+        },
+        {
+          "file": "openspec/changes/release-v0-1-5/design.md",
+          "line": 31
+        },
+        {
+          "file": "openspec/changes/release-v0-1-5/specs/dev-diary-macos-app/spec.md",
+          "line": 13
+        },
+        {
+          "file": "openspec/changes/release-v0-1-5/specs/dev-diary-macos-app/spec.md",
+          "line": 42
+        },
+        {
+          "file": "openspec/changes/release-v0-1-5/tasks.md",
+          "line": 13
+        },
+        {
+          "file": "openspec/changes/release-v0-1-5/tasks.md",
+          "line": 17
+        },
+        {
+          "file": "openspec/changes/release-v0-1-5/tasks.md",
+          "line": 21
+        },
+        {
+          "file": "openspec/changes/release-v0-1-5/tasks.md",
+          "line": 27
+        },
+        {
+          "file": "openspec/changes/release-v0-1-5/tasks.md",
+          "line": 34
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 47
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 148
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 150
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 159
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 287
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 289
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 468
+        }
+      ]
+    },
+    {
+      "id": "digest",
+      "value": "SHA-256",
+      "search_terms": [
+        "SHA-256"
+      ],
+      "writers": [
+        "openspec/changes/release-v0-1-5/design.md"
+      ],
+      "readers": [
+        "openspec/specs/dev-diary-macos-app/spec.md"
+      ],
+      "occurrences": [
+        {
+          "file": "openspec/changes/release-v0-1-5/design.md",
+          "line": 19
+        },
+        {
+          "file": "openspec/changes/release-v0-1-5/design.md",
+          "line": 25
+        },
+        {
+          "file": "openspec/changes/release-v0-1-5/specs/dev-diary-macos-app/spec.md",
+          "line": 13
+        },
+        {
+          "file": "openspec/changes/release-v0-1-5/specs/dev-diary-macos-app/spec.md",
+          "line": 23
+        },
+        {
+          "file": "openspec/changes/release-v0-1-5/tasks.md",
+          "line": 34
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 159
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 169
+        }
+      ]
+    }
+  ],
+  "matrix_digest": "2e1d7dbd85a3336287cd8d3c601ecb780a0cf038d742dce2a2c9423af12940a0"
+}

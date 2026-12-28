@@ -1,0 +1,14 @@
+{
+  "schema": "codex.openspec-author-preflight/v1",
+  "change": "fix-daily-ai-provider-recovery",
+  "content_sha256": "f470afed3ccc74c2b7c78a2168a874659f1407ab31d8316331b6179e519aea22",
+  "tracked_files": [
+    "openspec/changes/fix-daily-ai-provider-recovery/design.md",
+    "openspec/changes/fix-daily-ai-provider-recovery/proposal.md",
+    "openspec/changes/fix-daily-ai-provider-recovery/specs/dev-diary-macos-app/spec.md",
+    "openspec/changes/fix-daily-ai-provider-recovery/tasks.md",
+    "openspec/specs/dev-diary-macos-app/spec.md"
+  ],
+  "checked_at": "2026-10-10T07:56:47.381342+00:00",
+  "status": "pass"
+}

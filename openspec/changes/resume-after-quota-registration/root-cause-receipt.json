@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "stage": "root_cause",
+  "reviewer_id": "/root/focused_uiqa_luna",
+  "matrix_digest": "21883088966e54cdf8c69fbdcef1bdfd87de7989fd9c69b26bc635e0b845b348",
+  "review_revision": "9739547ee46ac75a22905b7f3e8dd7a9e619da3f",
+  "source_final_receipt_digest": "06cf6568b3b5904dc510d1bdd117c2e12cd6c6f3b109e20d9f6e2c7612ea3c87",
+  "resolved_finding_ids": [
+    "inventory_window_semantics",
+    "inventory_feasibility",
+    "ui_disclosure_acceptance"
+  ],
+  "resolution_results": {
+    "inventory_window_semantics": "resolved",
+    "inventory_feasibility": "resolved",
+    "ui_disclosure_acceptance": "resolved"
+  },
+  "receipt_digest": "7358663561a6f6a33617c426b1c884dc140e8a55aa339a67886d50b7f7d5f8bf"
+}

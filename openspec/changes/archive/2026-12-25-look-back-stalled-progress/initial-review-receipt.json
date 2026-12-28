@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "stage": "initial",
+  "reviewer_id": "three-codex-terra-reviewers",
+  "matrix_digest": "a46a7179635b1a110b37e8f4b67db3e77d0973f72874a8ca5d8f0a2174f20a3e",
+  "review_revision": "5d4415ed2078b9267eec4c50d8b89891f3af7736-draft1",
+  "lens_results": {
+    "data-and-facts": "findings",
+    "naming-and-types": "findings",
+    "blast-radius": "findings",
+    "execution-order": "findings",
+    "logic-and-design": "findings",
+    "security": "findings",
+    "secret_handling": "pass"
+  },
+  "finding_ids": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "C1"
+  ],
+  "receipt_digest": "0ea12503442c341c4b5b1d0d22d71f86da9a669cf3d17f4bbdaae5ac1e5c96a6"
+}

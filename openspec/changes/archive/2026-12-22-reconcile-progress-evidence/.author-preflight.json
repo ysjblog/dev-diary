@@ -1,0 +1,13 @@
+{
+  "schema": "codex.openspec-author-preflight/v1",
+  "change": "reconcile-progress-evidence",
+  "content_sha256": "b810b6c36989f34de3b2d62d5641f0d4d338cc5f3f827171cb7497ca587f93a0",
+  "tracked_files": [
+    "openspec/changes/reconcile-progress-evidence/design.md",
+    "openspec/changes/reconcile-progress-evidence/proposal.md",
+    "openspec/changes/reconcile-progress-evidence/specs/reconcile-progress-evidence/spec.md",
+    "openspec/changes/reconcile-progress-evidence/tasks.md"
+  ],
+  "checked_at": "2026-12-16T15:41:51.076989+00:00",
+  "status": "pass"
+}

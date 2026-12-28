@@ -1,0 +1,59 @@
+{
+  "openspec_level": "o3",
+  "routing_signals": [
+    "external_write",
+    "production_contract"
+  ],
+  "review_provider": "codex",
+  "contract_matrix_path": "openspec/changes/release-v0-1-5/contract-matrix.json",
+  "contract_matrix_digest": "5bd09a7e9ef797128173b508a126dd8565868024fcf209fe53c7f234baed1e2b",
+  "contract_matrix_root": ".",
+  "review_revision": "release-v0-1-5-plan-7",
+  "initial_full_complete": true,
+  "initial_review_receipt_path": "openspec/changes/release-v0-1-5/initial-review-receipt.json",
+  "initial_review_receipt_digest": "63bffc9e00f4777541684ffe592b7f395e377420584c0c6025ccab354057e4d4",
+  "initial_contract_matrix_path": "openspec/changes/release-v0-1-5/initial-contract-matrix.json",
+  "initial_contract_matrix_digest": "d0a2b1c4aa9148bdd7686ca9d8a4feae0a7293941c24ab83b325b8643cda07b3",
+  "initial_contract_matrix_root": ".",
+  "initial_review_revision": "release-v0-1-5-plan-3",
+  "initial_contract_matrix_historical": true,
+  "pending_concern_tags": [],
+  "pending_finding_ids": [],
+  "author_fix_complete": true,
+  "author_fix_receipt_path": "openspec/changes/release-v0-1-5/author-fix-receipt.json",
+  "author_fix_receipt_digest": "88ae58f89e63104d15248e8df623fd9b47b9a407a8b829032fa6a7ae1dc9cd5c",
+  "changed_artifact_digest": "9628253dba8499ac2d07cb6f64dba3979ebcc36ddca7237f2df857a9453f6031",
+  "final_full_used": true,
+  "final_review_receipt_path": "openspec/changes/release-v0-1-5/final-review-receipt-plan-6.json",
+  "converged": true,
+  "new_cross_file_findings": 0,
+  "full_closer_count": 1,
+  "consolidated_author_fixes": 1,
+  "final_contract_matrix_path": "openspec/changes/release-v0-1-5/final-contract-matrix-plan-6.json",
+  "final_contract_matrix_digest": "7f713a2e5e998b90ae8df067cec660107c89fdb09118354cc948906f8da3e653",
+  "final_contract_matrix_root": ".",
+  "final_review_revision": "release-v0-1-5-plan-6",
+  "final_contract_matrix_historical": true,
+  "final_review_receipt_digest": "eb5a65d5227b6fc3cc31e4c849a1506248503e336a8095be16cffda5bc104153",
+  "final_finding_ids": [
+    "O3-IA1",
+    "O3-FR1",
+    "O3-C1",
+    "O3-R1"
+  ],
+  "root_cause_finding_ids": [
+    "O3-IA1",
+    "O3-FR1",
+    "O3-C1",
+    "O3-R1"
+  ],
+  "root_cause_resolved": true,
+  "root_cause_receipt_path": "openspec/changes/release-v0-1-5/root-cause-receipt-plan-7.json",
+  "root_cause_receipt_digest": "3b73607d920a97f37f273da17ae56e28eea4cfd2a60345d6f1d9cb819f29bcdb",
+  "resolved_finding_ids": [
+    "O3-IA1",
+    "O3-FR1",
+    "O3-C1",
+    "O3-R1"
+  ]
+}

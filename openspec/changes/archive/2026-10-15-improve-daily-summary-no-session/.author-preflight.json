@@ -1,0 +1,14 @@
+{
+  "schema": "codex.openspec-author-preflight/v1",
+  "change": "improve-daily-summary-no-session",
+  "content_sha256": "33c90bb959088fc3d092eaa744852974ed8f676831c21537b3c02bc1f5cc920f",
+  "tracked_files": [
+    "openspec/changes/improve-daily-summary-no-session/design.md",
+    "openspec/changes/improve-daily-summary-no-session/proposal.md",
+    "openspec/changes/improve-daily-summary-no-session/specs/dev-diary-macos-app/spec.md",
+    "openspec/changes/improve-daily-summary-no-session/tasks.md",
+    "openspec/specs/dev-diary-macos-app/spec.md"
+  ],
+  "checked_at": "2026-10-15T15:04:18.308844+00:00",
+  "status": "pass"
+}

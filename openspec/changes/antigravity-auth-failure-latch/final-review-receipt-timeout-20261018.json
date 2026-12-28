@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "stage": "final",
+  "reviewer_id": "/root/auth_timeout_final_sol_closer (Sol)",
+  "matrix_digest": "8951062798c88bd8f290cb3cac191219d477d3b746b9dbc785b88aa01c74c1fd",
+  "review_revision": "worktree-auth-timeout-final-20261018",
+  "source_review_revision": "worktree-auth-timeout-final-20261018",
+  "lens_results": {
+    "authorization": "pass",
+    "secret_handling": "pass",
+    "security": "pass"
+  },
+  "findings": [],
+  "matrix_artifact_count": 19,
+  "reviewer_count_clarification": "The reviewer confirmed the earlier count of 18 was a reporting typo; all 19 inventory entries were hash-checked.",
+  "candidate_digest": "c0c3a6b36e8e8ecb9407ade439c63e74406dd95dc095f77029bca5c65fcdc8ec",
+  "residual_limits": [
+    "The isolated fake-CLI QA report is bound to an earlier candidate digest and is not fresh evidence for this candidate.",
+    "The Level 4 production-like mixed-data scenario remains unchecked.",
+    "Installed-app behavior, real-provider authentication, and natural-schedule behavior remain unverified."
+  ],
+  "receipt_digest": "7c2986082c1241be3634a505caef8dc5dedc4a503764136c04c93dc0e16061ef"
+}

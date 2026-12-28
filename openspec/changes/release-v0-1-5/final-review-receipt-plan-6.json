@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "stage": "final",
+  "reviewer_id": "/root/devdiary_o3_final",
+  "matrix_digest": "7f713a2e5e998b90ae8df067cec660107c89fdb09118354cc948906f8da3e653",
+  "review_revision": "release-v0-1-5-plan-6",
+  "lens_results": {
+    "integration_authority": "findings",
+    "failure_recovery": "findings",
+    "compatibility": "findings",
+    "rollout": "findings"
+  },
+  "finding_ids": [
+    "O3-IA1",
+    "O3-FR1",
+    "O3-C1",
+    "O3-R1"
+  ],
+  "receipt_digest": "eb5a65d5227b6fc3cc31e4c849a1506248503e336a8095be16cffda5bc104153"
+}

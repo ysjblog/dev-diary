@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "stage": "final",
+  "reviewer_id": "/root/release_closer",
+  "matrix_digest": "f41c7684424406b7523d89ad5f756a1eb748ca72966790e7bc0867e45b624cb2",
+  "review_revision": "release-v0-1-5-plan-2",
+  "lens_results": {
+    "integration_authority": "pass",
+    "failure_recovery": "pass",
+    "compatibility": "pass",
+    "rollout": "pass"
+  },
+  "receipt_digest": "81b07c0a60d5090ed9b7219b0a8abda4947cf8d70d9ccaa11d40f1b704f64cd0"
+}

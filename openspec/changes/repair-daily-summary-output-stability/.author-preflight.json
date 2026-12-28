@@ -1,0 +1,14 @@
+{
+  "schema": "codex.openspec-author-preflight/v1",
+  "change": "repair-daily-summary-output-stability",
+  "content_sha256": "124ff3dba867f337c213112f98622ed2158a1b6a8f468179ba1f7d72a7638ad5",
+  "tracked_files": [
+    "openspec/changes/repair-daily-summary-output-stability/design.md",
+    "openspec/changes/repair-daily-summary-output-stability/proposal.md",
+    "openspec/changes/repair-daily-summary-output-stability/specs/dev-diary-macos-app/spec.md",
+    "openspec/changes/repair-daily-summary-output-stability/tasks.md",
+    "openspec/specs/dev-diary-macos-app/spec.md"
+  ],
+  "checked_at": "2026-10-17T17:17:16.978874+00:00",
+  "status": "pass"
+}

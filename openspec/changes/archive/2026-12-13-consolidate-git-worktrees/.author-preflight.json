@@ -1,0 +1,14 @@
+{
+  "schema": "codex.openspec-author-preflight/v1",
+  "change": "consolidate-git-worktrees",
+  "content_sha256": "480a924e16f9ed263e14760ac70a50a0f2d98ae2a4eac69d077339dd7328711f",
+  "tracked_files": [
+    "openspec/changes/consolidate-git-worktrees/design.md",
+    "openspec/changes/consolidate-git-worktrees/proposal.md",
+    "openspec/changes/consolidate-git-worktrees/specs/dev-diary-macos-app/spec.md",
+    "openspec/changes/consolidate-git-worktrees/tasks.md",
+    "openspec/specs/dev-diary-macos-app/spec.md"
+  ],
+  "checked_at": "2026-12-13T01:13:35.026903+00:00",
+  "status": "pass"
+}

@@ -1,0 +1,35 @@
+{
+  "date": "2026-10-11",
+  "candidate_sha256": {
+    "core/src/services/dailyScheduler.ts": "cf13465bdf86668cce8d0990db722e83ca36b140b6d28ba004491b286ae1dd21",
+    "core/src/services/dashboard.ts": "0d4fc02e76b8addb47ebef09a6b11cc1781ccd5813c2b89539dc4eeee63aedf7",
+    "core/src/services/runtimeHealth.ts": "601d6b475e5d147e871af74053af485a3042ed48e0d7007e3432b509ef89190c",
+    "core/src/services/settings.ts": "23d48e8545380792d668f7979ca8c7b477c6b63e73782363cdd0f045e45eec42",
+    "src/App.jsx": "bdbe5a804978aa9f86a4ff02bce4488858882846b9044f263a77253725061dd4",
+    "src/api/settings.js": "5ec3bf757a86fdc4f549dff314a8b097c24a3f6d19f8f06e9a16d209fadbb5e4"
+  },
+  "candidate_revision": "sha256:c18660008a973ac130a0ce5dd645b85c4ba7b62f27371317133e3a25e5a70b1f",
+  "installed": false,
+  "packaged_core_matches": true,
+  "dmg_sha256": "bef2df9e3de5744116bfdcfb15dd4022e62b99d0c7f1a1f085a3543245904364",
+  "ui": {
+    "url": "http://127.0.0.1:5177",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "capture": ".codex/screenshots/daily-summary-continuity-desktop.png",
+    "sha256": "4e4aeee29840c7e1a7672fa0bb0fd6b8fa31eb1d6a3d60a610134359bcfda2d7"
+  },
+  "real_stored_summary": {
+    "chars": 520,
+    "visible_sections": 3,
+    "production_writes": 0
+  },
+  "runtime_revalidation": {
+    "date": "2026-10-11",
+    "core_url": "http://127.0.0.1:57251",
+    "ui_url": "http://127.0.0.1:5177",
+    "reason": "isolated runtime restarted after interruption; candidate hashes unchanged"
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "schema_version": 2,
+  "generated_revision": "5d4415ed2078b9267eec4c50d8b89891f3af7736-draft4",
+  "input_manifest_digest": "934066d46ca9d454d379de07a1d81e7668957cf70685b03154e7fc82435d3f7a",
+  "artifact_inventory": [
+    {
+      "path": "core/src/services/dailyScheduler.ts",
+      "sha256": "c06e2d8536e3104f52f70d6043d9d2dd5888b4d11f2b3f9d228b60505ce5d488"
+    },
+    {
+      "path": "core/src/services/progressGrouping.ts",
+      "sha256": "dee5cdab7dcb95877a8e3a9153eb4d10da4fe748cb80ab2b96d738ccffd7f111"
+    },
+    {
+      "path": "core/src/services/progressProviders.ts",
+      "sha256": "afac88650614d091e1459a85f8c37e4ada71e0856e09baa3fcb3504110af6d79"
+    },
+    {
+      "path": "core/src/services/progressSnapshot.ts",
+      "sha256": "ef59e1ff2f328f2226625307adca5b9f4fe1b93874ce8e20999231abfb3bacf9"
+    },
+    {
+      "path": "openspec/changes/look-back-stalled-progress/design.md",
+      "sha256": "8281e9889736e9953d2479bd3955989702873bd7b1652f52dcdc6bbffd94df63"
+    },
+    {
+      "path": "openspec/changes/look-back-stalled-progress/proposal.md",
+      "sha256": "d3b82590bf9ccbf33fc683aaa2d1a5ae87cbc598338f148ea465a26ad762b1ae"
+    },
+    {
+      "path": "openspec/changes/look-back-stalled-progress/specs/look-back-stalled-progress/spec.md",
+      "sha256": "445ae4068f8aa67a1072d11ab46354648b48389ad244811327d2652b3faf9457"
+    },
+    {
+      "path": "openspec/changes/look-back-stalled-progress/tasks.md",
+      "sha256": "412cdde964808f374aad1de4dbd83c80088f0938635a2a94ad4186d754e2b577"
+    },
+    {
+      "path": "openspec/changes/unify-project-progress-tab/specs/dev-diary-macos-app/spec.md",
+      "sha256": "7ebafd5d8c48ca207443653cd8a205ab3fad659e5f3731172b26db1f56b5c926"
+    },
+    {
+      "path": "openspec/specs/dev-diary-macos-app/spec.md",
+      "sha256": "630385e9c074329698329abb297d375d40352944d310b9beabeaf359a37d5467"
+    },
+    {
+      "path": "src/api/projectBrief.js",
+      "sha256": "976501d8a26e2f2060a4d5401d8be1e64f773fb20d72ddd9624ec7daaa88034a"
+    }
+  ],
+  "inventory_scope": {
+    "change": [
+      "openspec/changes/look-back-stalled-progress/design.md",
+      "openspec/changes/look-back-stalled-progress/proposal.md",
+      "openspec/changes/look-back-stalled-progress/specs/look-back-stalled-progress/spec.md",
+      "openspec/changes/look-back-stalled-progress/tasks.md"
+    ],
+    "baseline": [
+      "core/src/services/dailyScheduler.ts",
+      "core/src/services/progressGrouping.ts",
+      "core/src/services/progressProviders.ts",
+      "core/src/services/progressSnapshot.ts",
+      "openspec/changes/unify-project-progress-tab/specs/dev-diary-macos-app/spec.md",
+      "openspec/specs/dev-diary-macos-app/spec.md",
+      "src/api/projectBrief.js"
+    ]
+  },
+  "invariants": [
+    {
+      "id": "STATUS",
+      "value": "auto_status",
+      "search_terms": [
+        "auto_status"
+      ],
+      "writers": [
+        "core/src/services/progressGrouping.ts"
+      ],
+      "readers": [
+        "core/src/services/progressSnapshot.ts"
+      ],
+      "occurrences": [
+        {
+          "file": "core/src/services/progressGrouping.ts",
+          "line": 24
+        },
+        {
+          "file": "core/src/services/progressGrouping.ts",
+          "line": 135
+        },
+        {
+          "file": "core/src/services/progressSnapshot.ts",
+          "line": 7
+        },
+        {
+          "file": "core/src/services/progressSnapshot.ts",
+          "line": 46
+        },
+        {
+          "file": "core/src/services/progressSnapshot.ts",
+          "line": 55
+        },
+        {
+          "file": "openspec/changes/look-back-stalled-progress/design.md",
+          "line": 52
+        },
+        {
+          "file": "openspec/changes/look-back-stalled-progress/proposal.md",
+          "line": 38
+        },
+        {
+          "file": "openspec/changes/look-back-stalled-progress/specs/look-back-stalled-progress/spec.md",
+          "line": 136
+        }
+      ]
+    },
+    {
+      "id": "USER",
+      "value": "user_status",
+      "search_terms": [
+        "user_status"
+      ],
+      "writers": [
+        "core/src/services/progressGrouping.ts"
+      ],
+      "readers": [
+        "src/api/projectBrief.js"
+      ],
+      "occurrences": [
+        {
+          "file": "core/src/services/progressGrouping.ts",
+          "line": 21
+        },
+        {
+          "file": "core/src/services/progressGrouping.ts",
+          "line": 39
+        },
+        {
+          "file": "core/src/services/progressGrouping.ts",
+          "line": 115
+        },
+        {
+          "file": "core/src/services/progressGrouping.ts",
+          "line": 130
+        },
+        {
+          "file": "core/src/services/progressGrouping.ts",
+          "line": 139
+        },
+        {
+          "file": "core/src/services/progressGrouping.ts",
+          "line": 144
+        },
+        {
+          "file": "core/src/services/progressSnapshot.ts",
+          "line": 7
+        },
+        {
+          "file": "core/src/services/progressSnapshot.ts",
+          "line": 43
+        },
+        {
+          "file": "core/src/services/progressSnapshot.ts",
+          "line": 44
+        },
+        {
+          "file": "core/src/services/progressSnapshot.ts",
+          "line": 46
+        },
+        {
+          "file": "core/src/services/progressSnapshot.ts",
+          "line": 49
+        },
+        {
+          "file": "core/src/services/progressSnapshot.ts",
+          "line": 55
+        },
+        {
+          "file": "openspec/changes/look-back-stalled-progress/proposal.md",
+          "line": 38
+        },
+        {
+          "file": "openspec/changes/look-back-stalled-progress/specs/look-back-stalled-progress/spec.md",
+          "line": 136
+        }
+      ]
+    },
+    {
+      "id": "PROVIDER",
+      "value": "runProgressPrompt",
+      "search_terms": [
+        "runProgressPrompt"
+      ],
+      "writers": [
+        "core/src/services/progressProviders.ts"
+      ],
+      "readers": [
+        "core/src/services/progressGrouping.ts"
+      ],
+      "occurrences": [
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 5
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 119
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 630
+        },
+        {
+          "file": "core/src/services/progressGrouping.ts",
+          "line": 6
+        },
+        {
+          "file": "core/src/services/progressGrouping.ts",
+          "line": 10
+        },
+        {
+          "file": "core/src/services/progressGrouping.ts",
+          "line": 104
+        },
+        {
+          "file": "core/src/services/progressGrouping.ts",
+          "line": 106
+        },
+        {
+          "file": "core/src/services/progressProviders.ts",
+          "line": 196
+        },
+        {
+          "file": "openspec/changes/look-back-stalled-progress/design.md",
+          "line": 16
+        },
+        {
+          "file": "openspec/changes/look-back-stalled-progress/design.md",
+          "line": 40
+        },
+        {
+          "file": "openspec/changes/look-back-stalled-progress/design.md",
+          "line": 54
+        },
+        {
+          "file": "openspec/changes/look-back-stalled-progress/design.md",
+          "line": 67
+        }
+      ]
+    }
+  ],
+  "matrix_digest": "1c997f7c7a24750c6527c1f1211e4826645675e563b45ef0259773b8ea23aafb"
+}

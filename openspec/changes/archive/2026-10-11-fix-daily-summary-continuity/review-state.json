@@ -1,0 +1,31 @@
+{
+  "openspec_level": "o3",
+  "routing_signals": [
+    "production_contract"
+  ],
+  "review_provider": "codex",
+  "contract_matrix_path": "openspec/changes/fix-daily-summary-continuity/contract-matrix.json",
+  "contract_matrix_digest": "6d5b5a928e8280b80aee800b315021d9cf4ad28f4e97582665859c18fdae0d9e",
+  "contract_matrix_root": ".",
+  "review_revision": "9d9d2ee",
+  "initial_full_complete": true,
+  "initial_review_receipt_path": "openspec/changes/fix-daily-summary-continuity/initial-review.json",
+  "initial_review_receipt_digest": "e19af943ed77e572567d63f4621332bf0746ed7432d6efcaf90cb0f6e066c192",
+  "pending_concern_tags": [
+    "design-contract",
+    "execution-order",
+    "readers-writers"
+  ],
+  "pending_finding_ids": [
+    "CONT-01",
+    "CONT-02"
+  ],
+  "author_fix_receipt_path": "openspec/changes/fix-daily-summary-continuity/author-fix.json",
+  "author_fix_receipt_digest": "3cf577c30675a7dcdfefc7521f74cfd8f04645f3ab8891b16ac7f182c983d375",
+  "changed_artifact_digest": "9305af9b2120cd3f12a16040dbc70513ea09b012f17299837fd4dddb8aeeb2b0",
+  "final_full_used": true,
+  "converged": true,
+  "new_cross_file_findings": 0,
+  "final_review_receipt_path": "openspec/changes/fix-daily-summary-continuity/final-review.json",
+  "final_review_receipt_digest": "de9237b24d7faeb91a2d4e34f38067064a3c0c56218082d79d292448f4a26922"
+}

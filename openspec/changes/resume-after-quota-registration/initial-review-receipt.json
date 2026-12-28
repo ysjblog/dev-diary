@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "stage": "initial",
+  "reviewer_id": "/root/focused_runtimeqa_luna",
+  "matrix_digest": "f1c4790c42b9ed8c88ba8408fe0c0585e9cf7d38456a8c1c5c4ae902778ca8c3",
+  "review_revision": "9739547ee46ac75a22905b7f3e8dd7a9e619da3f",
+  "lens_results": {
+    "failure_recovery": "findings",
+    "integration_authority": "findings"
+  },
+  "findings": [
+    "manual_queue_unobservable",
+    "clock_boundary",
+    "incomplete_or_unknown_activity",
+    "old_worker_overlap",
+    "file_claim_race"
+  ],
+  "reviewer_summary": "Read-only independent review returned 2026-11-03; see task result in conversation.",
+  "receipt_digest": "479872c6afb0c280d34fce65b18710e02ab450f361d485d548e546adee3a3c7d"
+}

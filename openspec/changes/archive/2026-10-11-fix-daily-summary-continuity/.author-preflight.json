@@ -1,0 +1,14 @@
+{
+  "schema": "codex.openspec-author-preflight/v1",
+  "change": "fix-daily-summary-continuity",
+  "content_sha256": "0bdf6f81ad90b30da19f74ab4ae1c932a5824260c6c0d38536687cee6a5e5300",
+  "tracked_files": [
+    "openspec/changes/fix-daily-summary-continuity/design.md",
+    "openspec/changes/fix-daily-summary-continuity/proposal.md",
+    "openspec/changes/fix-daily-summary-continuity/specs/dev-diary-macos-app/spec.md",
+    "openspec/changes/fix-daily-summary-continuity/tasks.md",
+    "openspec/specs/dev-diary-macos-app/spec.md"
+  ],
+  "checked_at": "2026-10-11T11:56:02.726641+00:00",
+  "status": "pass"
+}

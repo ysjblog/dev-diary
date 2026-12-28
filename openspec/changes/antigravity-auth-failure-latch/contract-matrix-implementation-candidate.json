@@ -1,0 +1,421 @@
+{
+  "schema_version": 2,
+  "generated_revision": "worktree-cb24c42-auth-implementation-2026-10-18",
+  "input_manifest_digest": "3621dc23df98021c7691e897bd1566fa9a743a284d7a463175b3e7fa268488cc",
+  "artifact_inventory": [
+    {
+      "path": "core/src/services/antigravitySession.ts",
+      "sha256": "8295197f68ab56925e2544d14a79867240325cf025744a855832bb97602193e8"
+    },
+    {
+      "path": "core/src/services/backgroundRunner.ts",
+      "sha256": "e4d4c8e7ab0b287f75e0b227f892ff6e8d1d0b627b8b13d4826c80ebf28ae161"
+    },
+    {
+      "path": "core/src/services/dailyScheduler.ts",
+      "sha256": "3c383bc761671f2fdbf4364bfa2951ceaa5df29e36d182471fcc03d854745781"
+    },
+    {
+      "path": "core/src/services/diaryAgent.ts",
+      "sha256": "b8f26b622b3881d30486b550c45b49d93d38460cbf2836b57aa3b4b3b228e0a0"
+    },
+    {
+      "path": "core/src/services/kanbanAiSuggestions.ts",
+      "sha256": "5132f438a491469c09ae8db5f685ee16c0be4acdbb5f4f6fa2823de34f673245"
+    },
+    {
+      "path": "core/src/services/projectWrites.ts",
+      "sha256": "7b18b38e5a356e71f11c92a45457ea823775555f4f2beb24b3515333c2a5efc5"
+    },
+    {
+      "path": "core/test/antigravitySession.test.ts",
+      "sha256": "40d6117433457445fb6aed41338b0f311da282285e493b0e88764e72f0533bc0"
+    },
+    {
+      "path": "core/test/dailyScheduler.test.ts",
+      "sha256": "6838be0b19928efa99ff658da8fb651f09d1594d013a487b9cb857cdd84b121f"
+    },
+    {
+      "path": "core/test/diaryAgent.test.ts",
+      "sha256": "38604fdaaf2545336972ae77334e52a3b2486edb802de71726ad474ab6859fc7"
+    },
+    {
+      "path": "core/test/providerRecovery.test.ts",
+      "sha256": "205183e10cd3f252f0732406e249b9545c770db0d766047e16ca8654d77ee316"
+    },
+    {
+      "path": "core/test/support/providerRecoveryRuntime.ts",
+      "sha256": "314c533109cee8b5fc3d879c7a77121796424d2a109b2dccd133d65c63afbab7"
+    },
+    {
+      "path": "doc/test/antigravity-auth-failure-latch.md",
+      "sha256": "66417d41a8e60019c4876791ff49c35bdb91be12bfafd8f6a4af9c613e124d87"
+    },
+    {
+      "path": "openspec/changes/antigravity-auth-failure-latch/design.md",
+      "sha256": "41c1412b0574ac2a21c301e5077ca66dd8f159be72481c3435aff9d366daae8d"
+    },
+    {
+      "path": "openspec/changes/antigravity-auth-failure-latch/proposal.md",
+      "sha256": "d60028a6f1be4344ccc33137d2e25bc657272d7b3f0342d8ad996e985d4e845b"
+    },
+    {
+      "path": "openspec/changes/antigravity-auth-failure-latch/specs/dev-diary-macos-app/spec.md",
+      "sha256": "bc7e6edf9c0174e2b5b7113fd567502f491ac8262c6ff06bebd0e085ee8fde8e"
+    },
+    {
+      "path": "openspec/changes/antigravity-auth-failure-latch/tasks.md",
+      "sha256": "33a7c2b8d42ebc4d96653b87519865c7b9de087985c4a7eac150eeb01ce7af0b"
+    },
+    {
+      "path": "openspec/specs/dev-diary-macos-app/spec.md",
+      "sha256": "443c53564216a63752249fe12f16b3edb1908f7a5c3eaf05317ee7b0377eba47"
+    }
+  ],
+  "inventory_scope": {
+    "change": [
+      "doc/test/antigravity-auth-failure-latch.md",
+      "openspec/changes/antigravity-auth-failure-latch/design.md",
+      "openspec/changes/antigravity-auth-failure-latch/proposal.md",
+      "openspec/changes/antigravity-auth-failure-latch/specs/dev-diary-macos-app/spec.md",
+      "openspec/changes/antigravity-auth-failure-latch/tasks.md"
+    ],
+    "baseline": [
+      "core/src/services/antigravitySession.ts",
+      "core/src/services/backgroundRunner.ts",
+      "core/src/services/dailyScheduler.ts",
+      "core/src/services/diaryAgent.ts",
+      "core/src/services/kanbanAiSuggestions.ts",
+      "core/src/services/projectWrites.ts",
+      "core/test/antigravitySession.test.ts",
+      "core/test/dailyScheduler.test.ts",
+      "core/test/diaryAgent.test.ts",
+      "core/test/providerRecovery.test.ts",
+      "core/test/support/providerRecoveryRuntime.ts",
+      "openspec/specs/dev-diary-macos-app/spec.md"
+    ]
+  },
+  "invariants": [
+    {
+      "id": "provider-context",
+      "value": "ProviderRunContext",
+      "search_terms": [
+        "ProviderRunContext"
+      ],
+      "writers": [
+        "core/src/services/diaryAgent.ts"
+      ],
+      "readers": [
+        "core/src/services/dailyScheduler.ts",
+        "core/src/services/kanbanAiSuggestions.ts"
+      ],
+      "occurrences": [
+        {
+          "file": "core/src/services/antigravitySession.ts",
+          "line": 1
+        },
+        {
+          "file": "core/src/services/antigravitySession.ts",
+          "line": 49
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 12
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 296
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 484
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 494
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 495
+        },
+        {
+          "file": "core/src/services/diaryAgent.ts",
+          "line": 52
+        },
+        {
+          "file": "core/src/services/diaryAgent.ts",
+          "line": 63
+        },
+        {
+          "file": "core/src/services/diaryAgent.ts",
+          "line": 66
+        },
+        {
+          "file": "core/src/services/diaryAgent.ts",
+          "line": 289
+        },
+        {
+          "file": "core/src/services/diaryAgent.ts",
+          "line": 300
+        },
+        {
+          "file": "core/src/services/diaryAgent.ts",
+          "line": 322
+        },
+        {
+          "file": "core/src/services/diaryAgent.ts",
+          "line": 332
+        },
+        {
+          "file": "core/src/services/diaryAgent.ts",
+          "line": 357
+        },
+        {
+          "file": "core/src/services/diaryAgent.ts",
+          "line": 374
+        },
+        {
+          "file": "core/src/services/diaryAgent.ts",
+          "line": 455
+        },
+        {
+          "file": "core/src/services/diaryAgent.ts",
+          "line": 462
+        },
+        {
+          "file": "core/src/services/diaryAgent.ts",
+          "line": 814
+        },
+        {
+          "file": "core/src/services/diaryAgent.ts",
+          "line": 837
+        },
+        {
+          "file": "core/src/services/kanbanAiSuggestions.ts",
+          "line": 13
+        },
+        {
+          "file": "core/src/services/kanbanAiSuggestions.ts",
+          "line": 24
+        },
+        {
+          "file": "core/src/services/kanbanAiSuggestions.ts",
+          "line": 37
+        },
+        {
+          "file": "core/src/services/projectWrites.ts",
+          "line": 3
+        },
+        {
+          "file": "core/src/services/projectWrites.ts",
+          "line": 340
+        },
+        {
+          "file": "core/src/services/projectWrites.ts",
+          "line": 369
+        },
+        {
+          "file": "openspec/changes/antigravity-auth-failure-latch/design.md",
+          "line": 24
+        },
+        {
+          "file": "openspec/changes/antigravity-auth-failure-latch/design.md",
+          "line": 28
+        },
+        {
+          "file": "openspec/changes/antigravity-auth-failure-latch/design.md",
+          "line": 39
+        }
+      ]
+    },
+    {
+      "id": "session-gate",
+      "value": "AntigravitySessionGate",
+      "search_terms": [
+        "AntigravitySessionGate"
+      ],
+      "writers": [
+        "core/src/services/antigravitySession.ts"
+      ],
+      "readers": [
+        "core/src/services/backgroundRunner.ts",
+        "core/src/services/dailyScheduler.ts"
+      ],
+      "occurrences": [
+        {
+          "file": "core/src/services/antigravitySession.ts",
+          "line": 82
+        },
+        {
+          "file": "core/src/services/antigravitySession.ts",
+          "line": 100
+        },
+        {
+          "file": "core/src/services/antigravitySession.ts",
+          "line": 107
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 29
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 117
+        },
+        {
+          "file": "core/test/antigravitySession.test.ts",
+          "line": 7
+        },
+        {
+          "file": "core/test/antigravitySession.test.ts",
+          "line": 33
+        },
+        {
+          "file": "core/test/antigravitySession.test.ts",
+          "line": 35
+        },
+        {
+          "file": "core/test/antigravitySession.test.ts",
+          "line": 60
+        },
+        {
+          "file": "core/test/antigravitySession.test.ts",
+          "line": 76
+        },
+        {
+          "file": "core/test/antigravitySession.test.ts",
+          "line": 88
+        },
+        {
+          "file": "core/test/providerRecovery.test.ts",
+          "line": 6
+        },
+        {
+          "file": "core/test/providerRecovery.test.ts",
+          "line": 122
+        },
+        {
+          "file": "core/test/providerRecovery.test.ts",
+          "line": 123
+        },
+        {
+          "file": "core/test/providerRecovery.test.ts",
+          "line": 161
+        },
+        {
+          "file": "core/test/support/providerRecoveryRuntime.ts",
+          "line": 10
+        },
+        {
+          "file": "core/test/support/providerRecoveryRuntime.ts",
+          "line": 58
+        },
+        {
+          "file": "core/test/support/providerRecoveryRuntime.ts",
+          "line": 72
+        },
+        {
+          "file": "core/test/support/providerRecoveryRuntime.ts",
+          "line": 76
+        },
+        {
+          "file": "openspec/changes/antigravity-auth-failure-latch/design.md",
+          "line": 15
+        },
+        {
+          "file": "openspec/changes/antigravity-auth-failure-latch/design.md",
+          "line": 29
+        },
+        {
+          "file": "openspec/changes/antigravity-auth-failure-latch/design.md",
+          "line": 40
+        },
+        {
+          "file": "openspec/changes/antigravity-auth-failure-latch/specs/dev-diary-macos-app/spec.md",
+          "line": 61
+        }
+      ]
+    },
+    {
+      "id": "failure-category",
+      "value": "DiaryFailureCategory",
+      "search_terms": [
+        "DiaryFailureCategory"
+      ],
+      "writers": [
+        "core/src/services/diaryAgent.ts"
+      ],
+      "readers": [
+        "core/src/services/dailyScheduler.ts",
+        "core/src/services/kanbanAiSuggestions.ts"
+      ],
+      "occurrences": [
+        {
+          "file": "core/src/services/antigravitySession.ts",
+          "line": 1
+        },
+        {
+          "file": "core/src/services/antigravitySession.ts",
+          "line": 28
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 8
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 73
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 156
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 297
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 450
+        },
+        {
+          "file": "core/src/services/diaryAgent.ts",
+          "line": 29
+        },
+        {
+          "file": "core/src/services/diaryAgent.ts",
+          "line": 49
+        },
+        {
+          "file": "core/src/services/diaryAgent.ts",
+          "line": 168
+        },
+        {
+          "file": "core/src/services/diaryAgent.ts",
+          "line": 189
+        },
+        {
+          "file": "core/src/services/diaryAgent.ts",
+          "line": 520
+        },
+        {
+          "file": "core/src/services/kanbanAiSuggestions.ts",
+          "line": 12
+        },
+        {
+          "file": "core/src/services/kanbanAiSuggestions.ts",
+          "line": 21
+        },
+        {
+          "file": "core/src/services/kanbanAiSuggestions.ts",
+          "line": 276
+        },
+        {
+          "file": "openspec/changes/antigravity-auth-failure-latch/design.md",
+          "line": 41
+        }
+      ]
+    }
+  ],
+  "matrix_digest": "0b46f36f152814154923a1ddd35e00296d8457d2265e7091d686d44841be5589"
+}

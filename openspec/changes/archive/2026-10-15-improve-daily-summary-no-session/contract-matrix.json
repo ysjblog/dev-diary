@@ -1,0 +1,423 @@
+{
+  "schema_version": 2,
+  "generated_revision": "e2bea613cc7bfb44269a08a288c959961864376f",
+  "input_manifest_digest": "a8c7819618e9ef0eab6d64442c06dd14d362c2a16bd378834803f8369d382be1",
+  "artifact_inventory": [
+    {
+      "path": "doc/test/improve-daily-summary-no-session.md",
+      "sha256": "32b2da7c3770d97448fcf45509913de48c78261d4cc039762376a3418e08760e"
+    },
+    {
+      "path": "openspec/changes/improve-daily-summary-no-session/consolidated-contradiction-matrix.md",
+      "sha256": "34f32710c5353b708b9910f31bcdc698ef8ad03a8d9d1b2b2d2eb8139f839878"
+    },
+    {
+      "path": "openspec/changes/improve-daily-summary-no-session/design.md",
+      "sha256": "1ca4a7d0211cba98018ab3cf333ac165a5407414d4309724647f1fe9c2c630f5"
+    },
+    {
+      "path": "openspec/changes/improve-daily-summary-no-session/proposal.md",
+      "sha256": "aa9d23ce2a4a8ad8c68e3bc520f1cb2b7d150d36d245a1150c9900209de740dd"
+    },
+    {
+      "path": "openspec/changes/improve-daily-summary-no-session/specs/dev-diary-macos-app/spec.md",
+      "sha256": "d7251078768fdcc7b0432679f0d561b9cde03f38a03f24c68d6d745f3000e8c5"
+    },
+    {
+      "path": "openspec/changes/improve-daily-summary-no-session/tasks.md",
+      "sha256": "8f525fa1eb6fc71a28ae1dfe832f5ad9c7ff4003bbf5fa6256348f1bc881b5d6"
+    },
+    {
+      "path": "openspec/specs/dev-diary-macos-app/spec.md",
+      "sha256": "b345c26d7991be316eea8c9a8338ca9f3b12f1c1ccb999b2b46be94620e67ea2"
+    }
+  ],
+  "inventory_scope": {
+    "change": [
+      "doc/test/improve-daily-summary-no-session.md",
+      "openspec/changes/improve-daily-summary-no-session/consolidated-contradiction-matrix.md",
+      "openspec/changes/improve-daily-summary-no-session/design.md",
+      "openspec/changes/improve-daily-summary-no-session/proposal.md",
+      "openspec/changes/improve-daily-summary-no-session/specs/dev-diary-macos-app/spec.md",
+      "openspec/changes/improve-daily-summary-no-session/tasks.md"
+    ],
+    "baseline": [
+      "openspec/specs/dev-diary-macos-app/spec.md"
+    ]
+  },
+  "invariants": [
+    {
+      "id": "diary_rows",
+      "value": "project_daily_diaries",
+      "search_terms": [
+        "project_daily_diaries"
+      ],
+      "writers": [
+        "openspec/changes/improve-daily-summary-no-session/design.md"
+      ],
+      "readers": [
+        "openspec/specs/dev-diary-macos-app/spec.md"
+      ],
+      "occurrences": [
+        {
+          "file": "doc/test/improve-daily-summary-no-session.md",
+          "line": 34
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/design.md",
+          "line": 21
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/design.md",
+          "line": 23
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/design.md",
+          "line": 71
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/specs/dev-diary-macos-app/spec.md",
+          "line": 22
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/specs/dev-diary-macos-app/spec.md",
+          "line": 27
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/specs/dev-diary-macos-app/spec.md",
+          "line": 31
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/specs/dev-diary-macos-app/spec.md",
+          "line": 56
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 107
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 117
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 121
+        }
+      ]
+    },
+    {
+      "id": "summary_date",
+      "value": "summary_date",
+      "search_terms": [
+        "summary_date"
+      ],
+      "writers": [
+        "openspec/changes/improve-daily-summary-no-session/design.md"
+      ],
+      "readers": [
+        "openspec/changes/improve-daily-summary-no-session/specs/dev-diary-macos-app/spec.md"
+      ],
+      "occurrences": [
+        {
+          "file": "doc/test/improve-daily-summary-no-session.md",
+          "line": 13
+        },
+        {
+          "file": "doc/test/improve-daily-summary-no-session.md",
+          "line": 34
+        },
+        {
+          "file": "doc/test/improve-daily-summary-no-session.md",
+          "line": 38
+        },
+        {
+          "file": "doc/test/improve-daily-summary-no-session.md",
+          "line": 45
+        },
+        {
+          "file": "doc/test/improve-daily-summary-no-session.md",
+          "line": 46
+        },
+        {
+          "file": "doc/test/improve-daily-summary-no-session.md",
+          "line": 77
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/design.md",
+          "line": 31
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/design.md",
+          "line": 54
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/design.md",
+          "line": 55
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/design.md",
+          "line": 61
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/design.md",
+          "line": 68
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/design.md",
+          "line": 89
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/design.md",
+          "line": 104
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/design.md",
+          "line": 120
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/design.md",
+          "line": 145
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/proposal.md",
+          "line": 29
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/specs/dev-diary-macos-app/spec.md",
+          "line": 46
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/specs/dev-diary-macos-app/spec.md",
+          "line": 51
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/specs/dev-diary-macos-app/spec.md",
+          "line": 55
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/specs/dev-diary-macos-app/spec.md",
+          "line": 56
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/specs/dev-diary-macos-app/spec.md",
+          "line": 70
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/specs/dev-diary-macos-app/spec.md",
+          "line": 86
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/specs/dev-diary-macos-app/spec.md",
+          "line": 89
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/specs/dev-diary-macos-app/spec.md",
+          "line": 114
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/tasks.md",
+          "line": 31
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/tasks.md",
+          "line": 32
+        }
+      ]
+    },
+    {
+      "id": "plain_language",
+      "value": "plain-language",
+      "search_terms": [
+        "plain-language"
+      ],
+      "writers": [
+        "openspec/changes/improve-daily-summary-no-session/proposal.md"
+      ],
+      "readers": [
+        "openspec/changes/improve-daily-summary-no-session/specs/dev-diary-macos-app/spec.md"
+      ],
+      "occurrences": [
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/proposal.md",
+          "line": 28
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/proposal.md",
+          "line": 54
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/proposal.md",
+          "line": 81
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/specs/dev-diary-macos-app/spec.md",
+          "line": 22
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/specs/dev-diary-macos-app/spec.md",
+          "line": 27
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/specs/dev-diary-macos-app/spec.md",
+          "line": 34
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/specs/dev-diary-macos-app/spec.md",
+          "line": 39
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/specs/dev-diary-macos-app/spec.md",
+          "line": 41
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/specs/dev-diary-macos-app/spec.md",
+          "line": 101
+        }
+      ]
+    },
+    {
+      "id": "telemetry",
+      "value": "telemetry",
+      "search_terms": [
+        "telemetry"
+      ],
+      "writers": [
+        "openspec/changes/improve-daily-summary-no-session/design.md"
+      ],
+      "readers": [
+        "openspec/changes/improve-daily-summary-no-session/tasks.md"
+      ],
+      "occurrences": [
+        {
+          "file": "doc/test/improve-daily-summary-no-session.md",
+          "line": 13
+        },
+        {
+          "file": "doc/test/improve-daily-summary-no-session.md",
+          "line": 16
+        },
+        {
+          "file": "doc/test/improve-daily-summary-no-session.md",
+          "line": 18
+        },
+        {
+          "file": "doc/test/improve-daily-summary-no-session.md",
+          "line": 34
+        },
+        {
+          "file": "doc/test/improve-daily-summary-no-session.md",
+          "line": 61
+        },
+        {
+          "file": "doc/test/improve-daily-summary-no-session.md",
+          "line": 64
+        },
+        {
+          "file": "doc/test/improve-daily-summary-no-session.md",
+          "line": 65
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/consolidated-contradiction-matrix.md",
+          "line": 7
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/design.md",
+          "line": 13
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/design.md",
+          "line": 60
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/design.md",
+          "line": 63
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/design.md",
+          "line": 77
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/design.md",
+          "line": 91
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/design.md",
+          "line": 100
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/design.md",
+          "line": 133
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/proposal.md",
+          "line": 32
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/proposal.md",
+          "line": 40
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/proposal.md",
+          "line": 58
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/proposal.md",
+          "line": 87
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/proposal.md",
+          "line": 95
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/proposal.md",
+          "line": 97
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/specs/dev-diary-macos-app/spec.md",
+          "line": 46
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/tasks.md",
+          "line": 11
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/tasks.md",
+          "line": 20
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/tasks.md",
+          "line": 40
+        },
+        {
+          "file": "openspec/changes/improve-daily-summary-no-session/tasks.md",
+          "line": 43
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 131
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 337
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 347
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 351
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 360
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 441
+        }
+      ]
+    }
+  ],
+  "matrix_digest": "d433a4a103304e6518710517d30dbb05d563697f9b03aa7a12c8bb3cfd7219a0"
+}

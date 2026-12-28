@@ -1,0 +1,40 @@
+{
+  "schema_version": "owner-workflow/v1",
+  "owner_id": "/root",
+  "worker_id": "spec_closer",
+  "responsibility": "read-only compatibility and rollout review",
+  "goal": "Validate complete change against code before implementation",
+  "accepted_scope": [
+    "Change plus referenced baseline and implementation paths"
+  ],
+  "write_allowlist": [],
+  "prohibited_actions": [
+    "commit",
+    "spawn_worker",
+    "create_gui_task",
+    "archive_gui_task",
+    "merge",
+    "push",
+    "deploy",
+    "external_write",
+    "destructive_action"
+  ],
+  "must_read": [
+    "openspec/changes/fix-daily-ai-provider-recovery/proposal.md",
+    "openspec/changes/fix-daily-ai-provider-recovery/design.md",
+    "openspec/changes/fix-daily-ai-provider-recovery/tasks.md",
+    "openspec/changes/fix-daily-ai-provider-recovery/specs/dev-diary-macos-app/spec.md",
+    "openspec/changes/fix-daily-ai-provider-recovery/contract-matrix.json",
+    "openspec/changes/fix-daily-ai-provider-recovery/initial-review.json",
+    "openspec/changes/fix-daily-ai-provider-recovery/author-fix.json"
+  ],
+  "acceptance_criteria": [
+    "Both compatibility and rollout lenses return pass or structured findings"
+  ],
+  "evidence_manifest": [
+    "Return file:line findings with identifiers and recommendations"
+  ],
+  "evidence_policy": "fresh read-only source/spec evidence",
+  "return_contract": "JSON reviewer_id, review_revision, matrix_digest, lens_results (compatibility, rollout), findings; do not write files",
+  "transport": "subagent_direct"
+}

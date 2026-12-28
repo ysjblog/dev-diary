@@ -1,0 +1,30 @@
+node_modules
+dist
+dist-ssr
+*.local
+.env
+.env.*
+*.p12
+*.p8
+certificate-base64.txt
+.DS_Store
+.vite
+*.db
+*.db-shm
+*.db-wal
+core/dist
+.launchagents
+.playwright-cli/
+output/
+
+# Local QA captures can contain host paths or app state; keep them local unless
+# a sanitized, report-cited artifact is explicitly allowlisted below.
+/.claude/screenshots/*
+!/.claude/screenshots/codex-auto-resume-closeout-qa-01-initial.png
+!/.claude/screenshots/codex-auto-resume-closeout-qa-09-seeded-states.png
+!/.claude/screenshots/codex-auto-resume-closeout-qa-10-stale-disabled.png
+!/.claude/screenshots/codex-auto-resume-closeout-qa-two-targets.png
+/.codex/screenshots/*
+!/.codex/screenshots/daily-ai-gemini-auto-desktop.png
+!/.codex/screenshots/queue-resume-20260920.png
+/.playwright-mcp/

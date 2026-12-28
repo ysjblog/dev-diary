@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "stage": "initial",
+  "reviewer_id": "/root/devdiary_o3_initial",
+  "matrix_digest": "d0a2b1c4aa9148bdd7686ca9d8a4feae0a7293941c24ab83b325b8643cda07b3",
+  "review_revision": "release-v0-1-5-plan-3",
+  "lens_results": {
+    "integration_authority": "findings",
+    "failure_recovery": "findings",
+    "compatibility": "findings",
+    "rollout": "findings"
+  },
+  "finding_ids": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5"
+  ],
+  "receipt_digest": "63bffc9e00f4777541684ffe592b7f395e377420584c0c6025ccab354057e4d4"
+}

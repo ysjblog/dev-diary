@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "matrix_digest": "a60aee38423a6770418cf21f9f76ad38cf5314f7a6b8527a03843c3a951743ac",
+  "review_revision": "53eff55-r2",
+  "reviewed_finding_ids": [
+    "F1",
+    "F2"
+  ],
+  "changed_artifact_digest": "8176344053e4f96518d424a8141ed4e243710b24382a637d769122397e755bc7",
+  "landing_checks_passed": true,
+  "strict_validation_passed": true,
+  "author_preflight_receipt_digest": "99b6782080dd13a89d6f699bf86b33a509fe658bce884916969bbb768f8195f6",
+  "receipt_digest": "41b51532222d6464c6a6539e27bcbca4aa7b22c947e5afd02a5060907469fb43"
+}

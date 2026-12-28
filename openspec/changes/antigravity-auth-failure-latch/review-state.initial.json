@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "openspec_level": "o3",
+  "review_provider": "codex",
+  "routing_signals": [
+    "auth_authorization",
+    "credentials_secrets"
+  ],
+  "contract_matrix_path": "openspec/changes/antigravity-auth-failure-latch/contract-matrix.json",
+  "contract_matrix_digest": "8316b1a5adac43a3f444c9a8143cd9f2ec7785d0198b91beedb628310cb3eb45",
+  "contract_matrix_root": ".",
+  "review_revision": "worktree-antigravity-auth-failure-latch-1",
+  "initial_full_complete": false,
+  "final_full_used": false,
+  "converged": false
+}

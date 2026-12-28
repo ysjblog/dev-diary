@@ -1,0 +1,13 @@
+{
+  "files": {
+    "src-tauri/src/lib.rs": "0cb22b2f3402b29b3c9c8e1637558a2e1101e2d832eef2dd3f7cd5f1f73910c3",
+    "core/test/fixtures/devdiary-v0.1.4-schema-v8.sql": "42f29e66886de67a29d3ef20fd6532f96f8d40d4ab3dfd9e5d7e7acf38eec864",
+    "core/test/releaseV015Migration.test.ts": "d386d71923b88752629a354795e706781cb0967a6d127d98be155b9c74c975cf",
+    "doc/test/release-v0-1-5.md": "5765678047dd1f3b51f7e0cfa6a530a6fdf7a15f79775c8652ee4bc1b6bb5903",
+    "openspec/changes/release-v0-1-5/proposal.md": "9d89b3a25cf239e9dda6c521ff20463080620364f44e1807f4178af69ee97f12",
+    "openspec/changes/release-v0-1-5/design.md": "a3c87abdc992d358b7610c5ff738d0b04e066f28b8d62d3b1a8158a88137966b",
+    "openspec/changes/release-v0-1-5/specs/dev-diary-macos-app/spec.md": "c896c6df37d148455467c76c4ec9f57be0ab1affc4631bc16c1b8bf72319f097",
+    "openspec/changes/release-v0-1-5/tasks.md": "d0273909a35fe0186ca6d0d7a901dd6f675a0b774b5cd3ca38a97d9288c9b6ed"
+  },
+  "changed_artifact_digest": "9628253dba8499ac2d07cb6f64dba3979ebcc36ddca7237f2df857a9453f6031"
+}

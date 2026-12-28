@@ -1,0 +1,305 @@
+{
+  "schema_version": 2,
+  "generated_revision": "9739547ee46ac75a22905b7f3e8dd7a9e619da3f",
+  "input_manifest_digest": "02bb078128248eee05f3f5a7dc181a5ccd023f6bf84be589b1b3ec1eda36d0d6",
+  "artifact_inventory": [
+    {
+      "path": "openspec/changes/resume-after-quota-registration/design.md",
+      "sha256": "b2cb926818bfb5005c6a77dea52c607afcb14f3aec4efda808c57fcb391cd92b"
+    },
+    {
+      "path": "openspec/changes/resume-after-quota-registration/proposal.md",
+      "sha256": "39f45269fd450f4466961b8b67eb6b16af08d15338c24d1808892b301bec21a4"
+    },
+    {
+      "path": "openspec/changes/resume-after-quota-registration/specs/add-codex-desktop-auto-resume/spec.md",
+      "sha256": "29a7315c56abe08d4cf4af49167ec8e81ab5f9a9763d701c41efc659ed4b60dc"
+    },
+    {
+      "path": "openspec/changes/resume-after-quota-registration/tasks.md",
+      "sha256": "13a8d264bdbd6823510f90af838834d5950828126fe055de8683e337db12afa5"
+    },
+    {
+      "path": "openspec/specs/add-codex-desktop-auto-resume/spec.md",
+      "sha256": "1ed56f8142eccc5583a91d95912648e886bb369dd16f8d0ae2d3f0c825466256"
+    }
+  ],
+  "inventory_scope": {
+    "change": [
+      "openspec/changes/resume-after-quota-registration/design.md",
+      "openspec/changes/resume-after-quota-registration/proposal.md",
+      "openspec/changes/resume-after-quota-registration/specs/add-codex-desktop-auto-resume/spec.md",
+      "openspec/changes/resume-after-quota-registration/tasks.md"
+    ],
+    "baseline": [
+      "openspec/specs/add-codex-desktop-auto-resume/spec.md"
+    ]
+  },
+  "invariants": [
+    {
+      "id": "replay",
+      "value": "consumed",
+      "search_terms": [
+        "consumed"
+      ],
+      "writers": [
+        "openspec/changes/resume-after-quota-registration/design.md"
+      ],
+      "readers": [
+        "openspec/changes/resume-after-quota-registration/specs/add-codex-desktop-auto-resume/spec.md"
+      ],
+      "occurrences": [
+        {
+          "file": "openspec/changes/resume-after-quota-registration/design.md",
+          "line": 7
+        },
+        {
+          "file": "openspec/changes/resume-after-quota-registration/design.md",
+          "line": 16
+        },
+        {
+          "file": "openspec/changes/resume-after-quota-registration/design.md",
+          "line": 23
+        },
+        {
+          "file": "openspec/changes/resume-after-quota-registration/design.md",
+          "line": 26
+        },
+        {
+          "file": "openspec/changes/resume-after-quota-registration/proposal.md",
+          "line": 10
+        },
+        {
+          "file": "openspec/changes/resume-after-quota-registration/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 12
+        },
+        {
+          "file": "openspec/changes/resume-after-quota-registration/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 15
+        },
+        {
+          "file": "openspec/changes/resume-after-quota-registration/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 36
+        },
+        {
+          "file": "openspec/changes/resume-after-quota-registration/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 41
+        },
+        {
+          "file": "openspec/changes/resume-after-quota-registration/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 44
+        },
+        {
+          "file": "openspec/changes/resume-after-quota-registration/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 49
+        },
+        {
+          "file": "openspec/changes/resume-after-quota-registration/tasks.md",
+          "line": 23
+        },
+        {
+          "file": "openspec/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 95
+        },
+        {
+          "file": "openspec/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 109
+        },
+        {
+          "file": "openspec/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 120
+        },
+        {
+          "file": "openspec/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 122
+        },
+        {
+          "file": "openspec/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 132
+        },
+        {
+          "file": "openspec/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 151
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "value": "inventory",
+      "search_terms": [
+        "inventory"
+      ],
+      "writers": [
+        "openspec/changes/resume-after-quota-registration/design.md"
+      ],
+      "readers": [
+        "openspec/changes/resume-after-quota-registration/specs/add-codex-desktop-auto-resume/spec.md"
+      ],
+      "occurrences": [
+        {
+          "file": "openspec/changes/resume-after-quota-registration/design.md",
+          "line": 16
+        },
+        {
+          "file": "openspec/changes/resume-after-quota-registration/design.md",
+          "line": 18
+        },
+        {
+          "file": "openspec/changes/resume-after-quota-registration/design.md",
+          "line": 23
+        },
+        {
+          "file": "openspec/changes/resume-after-quota-registration/design.md",
+          "line": 26
+        },
+        {
+          "file": "openspec/changes/resume-after-quota-registration/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 12
+        },
+        {
+          "file": "openspec/changes/resume-after-quota-registration/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 52
+        }
+      ]
+    },
+    {
+      "id": "identity",
+      "value": "UUID",
+      "search_terms": [
+        "UUID"
+      ],
+      "writers": [
+        "openspec/changes/resume-after-quota-registration/design.md"
+      ],
+      "readers": [
+        "openspec/specs/add-codex-desktop-auto-resume/spec.md"
+      ],
+      "occurrences": [
+        {
+          "file": "openspec/changes/resume-after-quota-registration/design.md",
+          "line": 13
+        },
+        {
+          "file": "openspec/changes/resume-after-quota-registration/design.md",
+          "line": 18
+        },
+        {
+          "file": "openspec/changes/resume-after-quota-registration/design.md",
+          "line": 23
+        },
+        {
+          "file": "openspec/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 5
+        },
+        {
+          "file": "openspec/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 9
+        },
+        {
+          "file": "openspec/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 49
+        },
+        {
+          "file": "openspec/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 53
+        },
+        {
+          "file": "openspec/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 54
+        },
+        {
+          "file": "openspec/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 56
+        },
+        {
+          "file": "openspec/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 58
+        },
+        {
+          "file": "openspec/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 63
+        },
+        {
+          "file": "openspec/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 85
+        },
+        {
+          "file": "openspec/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 87
+        },
+        {
+          "file": "openspec/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 90
+        },
+        {
+          "file": "openspec/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 94
+        },
+        {
+          "file": "openspec/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 139
+        },
+        {
+          "file": "openspec/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 143
+        },
+        {
+          "file": "openspec/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 202
+        },
+        {
+          "file": "openspec/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 217
+        },
+        {
+          "file": "openspec/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 228
+        }
+      ]
+    },
+    {
+      "id": "uncertainty",
+      "value": "manual",
+      "search_terms": [
+        "manual"
+      ],
+      "writers": [
+        "openspec/changes/resume-after-quota-registration/design.md"
+      ],
+      "readers": [
+        "openspec/changes/resume-after-quota-registration/specs/add-codex-desktop-auto-resume/spec.md"
+      ],
+      "occurrences": [
+        {
+          "file": "openspec/changes/resume-after-quota-registration/design.md",
+          "line": 20
+        },
+        {
+          "file": "openspec/changes/resume-after-quota-registration/design.md",
+          "line": 35
+        },
+        {
+          "file": "openspec/changes/resume-after-quota-registration/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 59
+        },
+        {
+          "file": "openspec/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 9
+        },
+        {
+          "file": "openspec/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 104
+        },
+        {
+          "file": "openspec/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 211
+        },
+        {
+          "file": "openspec/specs/add-codex-desktop-auto-resume/spec.md",
+          "line": 223
+        }
+      ]
+    }
+  ],
+  "matrix_digest": "62c8a23767b34a3a5b39774f99e9183cb4028dafddc3607d8d626be068537bd9"
+}

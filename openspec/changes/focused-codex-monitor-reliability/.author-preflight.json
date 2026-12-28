@@ -1,0 +1,14 @@
+{
+  "schema": "codex.openspec-author-preflight/v1",
+  "change": "focused-codex-monitor-reliability",
+  "content_sha256": "c8936707055ed7f0cb69522307e8f409e79ec65309ce7cdc9f45fb39a2b2ea52",
+  "tracked_files": [
+    "openspec/changes/focused-codex-monitor-reliability/design.md",
+    "openspec/changes/focused-codex-monitor-reliability/proposal.md",
+    "openspec/changes/focused-codex-monitor-reliability/specs/add-codex-desktop-auto-resume/spec.md",
+    "openspec/changes/focused-codex-monitor-reliability/tasks.md",
+    "openspec/specs/add-codex-desktop-auto-resume/spec.md"
+  ],
+  "checked_at": "2026-11-02T13:32:53.475372+00:00",
+  "status": "pass"
+}

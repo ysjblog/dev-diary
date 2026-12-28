@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "stage": "final",
+  "reviewer_id": "/root/continuity_closer",
+  "review_revision": "9d9d2ee",
+  "matrix_digest": "6d5b5a928e8280b80aee800b315021d9cf4ad28f4e97582665859c18fdae0d9e",
+  "lens_results": {
+    "compatibility": "pass",
+    "rollout": "pass"
+  },
+  "findings": [],
+  "resolved_finding_ids": [
+    "CONT-01",
+    "CONT-02"
+  ],
+  "receipt_digest": "de9237b24d7faeb91a2d4e34f38067064a3c0c56218082d79d292448f4a26922"
+}

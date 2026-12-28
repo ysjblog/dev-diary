@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "stage": "final",
+  "reviewer_id": "/root/spec_closer",
+  "review_revision": "7108f17",
+  "matrix_digest": "ebf6476cfe384dbc760a69ff646037017aa964a0fc3d839c88d144f63e8e1030",
+  "lens_results": {
+    "compatibility": "pass",
+    "rollout": "pass"
+  },
+  "findings": [],
+  "receipt_digest": "0a89e48a4eb7ff5856acd7b6238bd16efe035ab635ef1966697f6e357b3d1d72"
+}

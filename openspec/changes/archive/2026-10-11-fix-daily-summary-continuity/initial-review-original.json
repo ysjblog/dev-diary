@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "stage": "initial",
+  "reviewer_id": "/root/continuity_initial",
+  "review_revision": "9d9d2ee",
+  "matrix_digest": "73c9fe67c69c698994acf86ee964db18e263a2c2a483018d31ad2fded734e393",
+  "lens_results": {
+    "compatibility": "findings",
+    "rollout": "findings"
+  },
+  "findings": [
+    {
+      "id": "CONT-01",
+      "severity": "medium",
+      "title": "Scope success non-replay to historical recovery; preserve current-day semantics migration",
+      "concernTags": [
+        "design-contract",
+        "execution-order"
+      ]
+    },
+    {
+      "id": "CONT-02",
+      "severity": "medium",
+      "title": "Inventory capability writer/readers and full capability invariant",
+      "concernTags": [
+        "readers-writers",
+        "design-contract"
+      ]
+    }
+  ],
+  "normalization_note": "Owner normalized reviewer fail to router findings enum; findings summarized from independent receipt. Original reviewer digest 2e518ed706567ff0f8e56801d51a5e85588db9f3be89f86bad70830e93261507.",
+  "receipt_digest": "2bef48c1a8f969eb9b4a7bf3e3c7debc6c9343962884f489a4bb4f1d77446bcf"
+}

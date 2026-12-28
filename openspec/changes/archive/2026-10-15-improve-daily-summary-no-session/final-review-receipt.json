@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "stage": "final",
+  "reviewer_id": "spec-review-sol-root-cause",
+  "matrix_digest": "d433a4a103304e6518710517d30dbb05d563697f9b03aa7a12c8bb3cfd7219a0",
+  "review_revision": "e2bea613cc7bfb44269a08a288c959961864376f",
+  "lens_results": {
+    "compatibility": "pass",
+    "rollout": "pass"
+  },
+  "scope": "bounded-r6-closure; fresh root-cause check after the final full closer found R6; not a third full O3 review",
+  "receipt_digest": "2691a4660475f0217a91c39026e1346c28e4ae1c5d3e68ca4b0d35592ed70ee4"
+}

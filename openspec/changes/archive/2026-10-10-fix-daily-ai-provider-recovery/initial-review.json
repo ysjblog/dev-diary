@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "stage": "initial",
+  "reviewer_id": "/root/spec_initial",
+  "review_revision": "7108f17",
+  "matrix_digest": "ebf6476cfe384dbc760a69ff646037017aa964a0fc3d839c88d144f63e8e1030",
+  "lens_results": {
+    "compatibility": "findings",
+    "rollout": "findings"
+  },
+  "findings": [
+    {
+      "id": "COMPAT-01",
+      "title": "Old Core capability isolation"
+    },
+    {
+      "id": "COMPAT-02",
+      "title": "Preflight failure contradicts baseline"
+    },
+    {
+      "id": "ROLLOUT-01",
+      "title": "Global retry backoff ambiguous"
+    }
+  ],
+  "original_reviewed_matrix_digest": "70591f244c83dd15958e72c12f2a77aa33e36ef6abc687c721168460f19d2a7d",
+  "binding_note": "Owner rebinding carried-forward original findings after consolidated fix; not a fresh initial review",
+  "receipt_digest": "e200b90e9287652f95cf918f53a2571dbdc7ae8225f31b6df952262ea0e1170f"
+}

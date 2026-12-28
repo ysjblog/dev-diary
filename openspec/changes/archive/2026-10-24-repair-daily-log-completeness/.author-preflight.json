@@ -1,0 +1,14 @@
+{
+  "schema": "codex.openspec-author-preflight/v1",
+  "change": "repair-daily-log-completeness",
+  "content_sha256": "61cd54def512602967f4841783d2eee57939e532bbf343f4ba0cfba2a8a2cac2",
+  "tracked_files": [
+    "openspec/changes/repair-daily-log-completeness/design.md",
+    "openspec/changes/repair-daily-log-completeness/proposal.md",
+    "openspec/changes/repair-daily-log-completeness/specs/dev-diary-macos-app/spec.md",
+    "openspec/changes/repair-daily-log-completeness/tasks.md",
+    "openspec/specs/dev-diary-macos-app/spec.md"
+  ],
+  "checked_at": "2026-10-24T02:37:20.088693+00:00",
+  "status": "pass"
+}

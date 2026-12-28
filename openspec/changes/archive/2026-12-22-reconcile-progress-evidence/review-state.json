@@ -1,0 +1,35 @@
+{
+  "openspec_level": "o2",
+  "focused_lenses": [
+    "logic-and-design",
+    "data-and-facts"
+  ],
+  "contract_matrix_path": "openspec/changes/reconcile-progress-evidence/verified-matrix.json",
+  "contract_matrix_root": ".",
+  "contract_matrix_digest": "356a3b2f3e060ee27a00581d9fd02c8624cbf2c2ffced64d82df010f994b2a08",
+  "review_revision": "53eff55-verified",
+  "review_provider": "codex",
+  "initial_review_receipt_path": "openspec/changes/reconcile-progress-evidence/initial-review.json",
+  "initial_review_receipt_digest": "d6880c529dfce0c4b79e4142232ad075d2a9515f070d3ff6469e2e018f3f90a3",
+  "initial_full_complete": true,
+  "pending_concern_tags": [
+    "claims"
+  ],
+  "pending_finding_ids": [
+    "F1",
+    "F2"
+  ],
+  "initial_contract_matrix_path": "openspec/changes/reconcile-progress-evidence/contract-matrix.json",
+  "initial_contract_matrix_root": ".",
+  "initial_contract_matrix_digest": "37a6ccc97302e8cf9cdf00ec68483e784a261ced1ac0244d3212bc33d1a38221",
+  "initial_review_revision": "53eff55-r1",
+  "initial_contract_matrix_historical": true,
+  "author_fix_complete": true,
+  "changed_artifact_digest": "f23a162784a09c8af614ba53d2bb7d9e766aeaa71332160258510421760299fe",
+  "converged": true,
+  "author_fix_receipt_path": "openspec/changes/reconcile-progress-evidence/verified-fix.json",
+  "author_fix_receipt_digest": "5323c4d1acf31915afc3863e262ece4f41a4b8cff0da7c4a80aac0d661ae5c5d",
+  "fullCloserCount": 0,
+  "consolidatedAuthorFixes": 1,
+  "newCrossFileFindings": 0
+}

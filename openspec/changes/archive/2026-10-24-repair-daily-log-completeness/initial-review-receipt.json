@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "stage": "initial",
+  "reviewer_id": "/root/spec_reviewer",
+  "matrix_digest": "39f397f99836283047cfd738c6ad86cb0bc0c2dd3cdf6c3c14196a41c91714b2",
+  "review_revision": "d571443712427138a5dd0470ef6cf597dced86d1",
+  "lens_results": {
+    "logic-and-design": "findings",
+    "execution-order": "findings"
+  },
+  "findings": {
+    "F1": "Persist highlight refresh intent before diary repair and across failed attempts",
+    "F2": "Disabled AI fallback must not loop",
+    "F3": "Never infer per-project success from aggregate counters"
+  },
+  "receipt_digest": "b2e91809010807706e6742dea451fc205e77b4d138e68486fcc73ac59ba306ae"
+}

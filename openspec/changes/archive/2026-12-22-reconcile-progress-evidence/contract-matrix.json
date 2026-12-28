@@ -1,0 +1,341 @@
+{
+  "schema_version": 2,
+  "generated_revision": "53eff55-r1",
+  "input_manifest_digest": "a44633d146ea729f1d60f5c8949ad792b5573124f6136002282cd7879f78452f",
+  "artifact_inventory": [
+    {
+      "path": "core/src/services/progressActions.ts",
+      "sha256": "c2bcbae74c132d32c4385577be0297437915826d305b6ac5b3c966ac87003456"
+    },
+    {
+      "path": "core/src/services/progressEvidence.ts",
+      "sha256": "1529f020063b7a2fa56a4e3a83647899030e268d4464ab20aa313e4bb0a126b4"
+    },
+    {
+      "path": "core/src/services/progressGrouping.ts",
+      "sha256": "35de68cd9d5c6e77a50a54a4e1e6fbbaeb2ab66c2af8c0fa145a61a543999469"
+    },
+    {
+      "path": "core/src/services/progressSnapshot.ts",
+      "sha256": "30578fa0755001202ed05f4bfcf1a53cb806a35cfcdb4d03bf2b4d06760fd38d"
+    },
+    {
+      "path": "core/src/services/progressStatus.ts",
+      "sha256": "eeca883534e1f8a5441b87b7aead8092d48aa358862625403eb9fa9b8c4d2892"
+    },
+    {
+      "path": "core/src/services/turnExtraction.mjs",
+      "sha256": "fde233bcf5a850df2aee39757f0f5900051b40834c997cba32e5a5dd39be9574"
+    },
+    {
+      "path": "openspec/changes/reconcile-progress-evidence/design.md",
+      "sha256": "5a25885a0731e4db66f69ded25e90b8d93bfa8f9e6b9ac30d153b817324d5f51"
+    },
+    {
+      "path": "openspec/changes/reconcile-progress-evidence/proposal.md",
+      "sha256": "6e0d5ec40954e526e6fe6e5b23704b1d59699c7db9aef9d548d25a0a67ca049b"
+    },
+    {
+      "path": "openspec/changes/reconcile-progress-evidence/specs/reconcile-progress-evidence/spec.md",
+      "sha256": "a79a735ce10958b427923387960c07fdb940d2787f237dd1cab8c2ec2be9541f"
+    },
+    {
+      "path": "openspec/changes/reconcile-progress-evidence/tasks.md",
+      "sha256": "99b2e047a6117c29cff98589bcc4212412e44f0487992c324177bee00ba6f178"
+    },
+    {
+      "path": "openspec/changes/unify-project-progress-tab/specs/dev-diary-macos-app/spec.md",
+      "sha256": "ded9526746b527259d989cf276f80174e425c46d059b7776454de8665ea83578"
+    },
+    {
+      "path": "openspec/specs/dev-diary-macos-app/spec.md",
+      "sha256": "630385e9c074329698329abb297d375d40352944d310b9beabeaf359a37d5467"
+    },
+    {
+      "path": "src/api/progress.js",
+      "sha256": "9b71bb6d8932a257c7ff1037551ae192780a9d2be9f567e4b9ec80115099c4f5"
+    },
+    {
+      "path": "src/components/ProgressBoard.jsx",
+      "sha256": "9db66fea460d52b6370e86f21998df20979b5198c50b392bab432817d19a3cdf"
+    }
+  ],
+  "inventory_scope": {
+    "change": [
+      "openspec/changes/reconcile-progress-evidence/design.md",
+      "openspec/changes/reconcile-progress-evidence/proposal.md",
+      "openspec/changes/reconcile-progress-evidence/specs/reconcile-progress-evidence/spec.md",
+      "openspec/changes/reconcile-progress-evidence/tasks.md"
+    ],
+    "baseline": [
+      "core/src/services/progressActions.ts",
+      "core/src/services/progressEvidence.ts",
+      "core/src/services/progressGrouping.ts",
+      "core/src/services/progressSnapshot.ts",
+      "core/src/services/progressStatus.ts",
+      "core/src/services/turnExtraction.mjs",
+      "openspec/changes/unify-project-progress-tab/specs/dev-diary-macos-app/spec.md",
+      "openspec/specs/dev-diary-macos-app/spec.md",
+      "src/api/progress.js",
+      "src/components/ProgressBoard.jsx"
+    ]
+  },
+  "invariants": [
+    {
+      "id": "finished",
+      "value": "finished",
+      "search_terms": [
+        "finished"
+      ],
+      "writers": [
+        "core/src/services/turnExtraction.mjs"
+      ],
+      "readers": [
+        "core/src/services/progressStatus.ts"
+      ],
+      "occurrences": [
+        {
+          "file": "core/src/services/progressActions.ts",
+          "line": 26
+        },
+        {
+          "file": "core/src/services/progressActions.ts",
+          "line": 27
+        },
+        {
+          "file": "core/src/services/progressActions.ts",
+          "line": 35
+        },
+        {
+          "file": "core/src/services/progressActions.ts",
+          "line": 43
+        },
+        {
+          "file": "core/src/services/progressActions.ts",
+          "line": 46
+        },
+        {
+          "file": "core/src/services/progressEvidence.ts",
+          "line": 12
+        },
+        {
+          "file": "core/src/services/progressEvidence.ts",
+          "line": 152
+        },
+        {
+          "file": "core/src/services/progressEvidence.ts",
+          "line": 153
+        },
+        {
+          "file": "core/src/services/progressEvidence.ts",
+          "line": 154
+        },
+        {
+          "file": "core/src/services/progressSnapshot.ts",
+          "line": 21
+        },
+        {
+          "file": "core/src/services/progressSnapshot.ts",
+          "line": 22
+        },
+        {
+          "file": "core/src/services/progressSnapshot.ts",
+          "line": 39
+        },
+        {
+          "file": "core/src/services/progressStatus.ts",
+          "line": 3
+        },
+        {
+          "file": "core/src/services/progressStatus.ts",
+          "line": 16
+        },
+        {
+          "file": "core/src/services/progressStatus.ts",
+          "line": 27
+        },
+        {
+          "file": "core/src/services/progressStatus.ts",
+          "line": 32
+        },
+        {
+          "file": "core/src/services/progressStatus.ts",
+          "line": 33
+        },
+        {
+          "file": "core/src/services/turnExtraction.mjs",
+          "line": 35
+        },
+        {
+          "file": "core/src/services/turnExtraction.mjs",
+          "line": 56
+        },
+        {
+          "file": "openspec/changes/reconcile-progress-evidence/design.md",
+          "line": 18
+        },
+        {
+          "file": "openspec/changes/reconcile-progress-evidence/specs/reconcile-progress-evidence/spec.md",
+          "line": 23
+        },
+        {
+          "file": "openspec/changes/unify-project-progress-tab/specs/dev-diary-macos-app/spec.md",
+          "line": 37
+        },
+        {
+          "file": "openspec/changes/unify-project-progress-tab/specs/dev-diary-macos-app/spec.md",
+          "line": 47
+        },
+        {
+          "file": "openspec/changes/unify-project-progress-tab/specs/dev-diary-macos-app/spec.md",
+          "line": 150
+        },
+        {
+          "file": "openspec/changes/unify-project-progress-tab/specs/dev-diary-macos-app/spec.md",
+          "line": 176
+        },
+        {
+          "file": "openspec/changes/unify-project-progress-tab/specs/dev-diary-macos-app/spec.md",
+          "line": 177
+        },
+        {
+          "file": "openspec/changes/unify-project-progress-tab/specs/dev-diary-macos-app/spec.md",
+          "line": 215
+        },
+        {
+          "file": "openspec/changes/unify-project-progress-tab/specs/dev-diary-macos-app/spec.md",
+          "line": 262
+        },
+        {
+          "file": "openspec/changes/unify-project-progress-tab/specs/dev-diary-macos-app/spec.md",
+          "line": 422
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 650
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 654
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 659
+        },
+        {
+          "file": "src/api/progress.js",
+          "line": 36
+        },
+        {
+          "file": "src/api/progress.js",
+          "line": 178
+        }
+      ]
+    },
+    {
+      "id": "linked",
+      "value": "merged_into_id",
+      "search_terms": [
+        "merged_into_id"
+      ],
+      "writers": [
+        "core/src/services/progressActions.ts",
+        "core/src/services/progressGrouping.ts"
+      ],
+      "readers": [
+        "core/src/services/progressSnapshot.ts"
+      ],
+      "occurrences": [
+        {
+          "file": "core/src/services/progressActions.ts",
+          "line": 8
+        },
+        {
+          "file": "core/src/services/progressActions.ts",
+          "line": 14
+        },
+        {
+          "file": "core/src/services/progressActions.ts",
+          "line": 22
+        },
+        {
+          "file": "core/src/services/progressActions.ts",
+          "line": 43
+        },
+        {
+          "file": "core/src/services/progressActions.ts",
+          "line": 45
+        },
+        {
+          "file": "core/src/services/progressEvidence.ts",
+          "line": 11
+        },
+        {
+          "file": "core/src/services/progressEvidence.ts",
+          "line": 62
+        },
+        {
+          "file": "core/src/services/progressEvidence.ts",
+          "line": 137
+        },
+        {
+          "file": "core/src/services/progressEvidence.ts",
+          "line": 144
+        },
+        {
+          "file": "core/src/services/progressGrouping.ts",
+          "line": 16
+        },
+        {
+          "file": "core/src/services/progressGrouping.ts",
+          "line": 18
+        },
+        {
+          "file": "core/src/services/progressGrouping.ts",
+          "line": 19
+        },
+        {
+          "file": "core/src/services/progressGrouping.ts",
+          "line": 21
+        },
+        {
+          "file": "core/src/services/progressGrouping.ts",
+          "line": 25
+        },
+        {
+          "file": "core/src/services/progressGrouping.ts",
+          "line": 83
+        },
+        {
+          "file": "core/src/services/progressGrouping.ts",
+          "line": 90
+        },
+        {
+          "file": "core/src/services/progressGrouping.ts",
+          "line": 98
+        },
+        {
+          "file": "core/src/services/progressGrouping.ts",
+          "line": 103
+        },
+        {
+          "file": "core/src/services/progressGrouping.ts",
+          "line": 127
+        },
+        {
+          "file": "core/src/services/progressSnapshot.ts",
+          "line": 14
+        },
+        {
+          "file": "core/src/services/progressSnapshot.ts",
+          "line": 33
+        },
+        {
+          "file": "openspec/changes/reconcile-progress-evidence/design.md",
+          "line": 20
+        }
+      ]
+    }
+  ],
+  "matrix_digest": "37a6ccc97302e8cf9cdf00ec68483e784a261ced1ac0244d3212bc33d1a38221"
+}

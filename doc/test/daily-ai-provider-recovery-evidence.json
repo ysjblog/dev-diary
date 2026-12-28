@@ -1,0 +1,31 @@
+{
+  "date": "2026-10-10",
+  "candidate_sha256": {
+    "core/src/services/antigravitySession.ts": "b4e831be89d30a4f7d6aad4620d322a67c54b6f022cf4b67ccc3aa49bafd30c5",
+    "core/src/services/backgroundRunner.ts": "3174b3e7dfd235dca11a3a499d54f811856dc5d5ac7cf563834edc6d84b2e972",
+    "core/src/services/dailyScheduler.ts": "d8f63e5da1bcd3be51fc830abc29c4ea439317caedec45a932856c8b62e68709",
+    "core/src/services/diaryAgent.ts": "fbe891f5ac2cbbf705c0ca8c41d0180ab13efbac0aa8e011cd6540263ccf37d6",
+    "core/src/services/runtimeHealth.ts": "d7346d4e06e68112c7d97beeae4a752319e5fcdad976c5269e478c0a013a580b",
+    "src/api/settings.js": "e001ea9c03cfcb2818e8f4bae993fa9647456632c4f35b85b7c6abeb7b15fab1"
+  },
+  "ui": {
+    "url": "http://127.0.0.1:5176",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "capture": ".codex/screenshots/daily-ai-gemini-auto-desktop.png",
+    "sha256": "3f2366fc6115e9093c93cb5ab9b2cbe5742dfcb34665af7dccdcfc7b3a1064a7",
+    "persisted_model": "Auto (Gemini)"
+  },
+  "dmg_sha256": "9d27a7ea55a7ef9a2dfc7a430f52b1788615fbe05577f0da21a97eb64acaca7a",
+  "installed": false,
+  "packaged_core_matches": {
+    "core/src/services/antigravitySession.ts": true,
+    "core/src/services/backgroundRunner.ts": true,
+    "core/src/services/dailyScheduler.ts": true,
+    "core/src/services/diaryAgent.ts": true,
+    "core/src/services/runtimeHealth.ts": true
+  },
+  "candidate_revision": "sha256:22c824dea036b122db8153a89d8ea496a7cc71f36f16ac151721e61f42b42973"
+}

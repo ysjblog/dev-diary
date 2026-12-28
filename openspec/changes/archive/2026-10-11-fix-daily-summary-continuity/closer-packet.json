@@ -1,0 +1,55 @@
+{
+  "schema_version": "owner-workflow/v1",
+  "owner_id": "/root",
+  "worker_id": "/root/continuity_closer",
+  "responsibility": "fresh independent final compatibility and rollout review",
+  "goal": "Review consolidated fixes and full Change; return final receipt",
+  "accepted_scope": [
+    "openspec/changes/fix-daily-summary-continuity",
+    "core/src/services",
+    "src/App.jsx",
+    "src/api/settings.js"
+  ],
+  "write_allowlist": [],
+  "prohibited_actions": [
+    "commit",
+    "spawn_worker",
+    "create_gui_task",
+    "archive_gui_task",
+    "merge",
+    "push",
+    "deploy",
+    "external_write",
+    "destructive_action"
+  ],
+  "must_read": [
+    "openspec/changes/fix-daily-summary-continuity/proposal.md",
+    "openspec/changes/fix-daily-summary-continuity/design.md",
+    "openspec/changes/fix-daily-summary-continuity/tasks.md",
+    "openspec/changes/fix-daily-summary-continuity/specs/dev-diary-macos-app/spec.md",
+    "openspec/changes/fix-daily-summary-continuity/contract-matrix.json",
+    "openspec/specs/dev-diary-macos-app/spec.md"
+  ],
+  "acceptance_criteria": [
+    "compatibility and rollout structured lens_results pass or findings",
+    "fresh code/Change check",
+    "return final receipt JSON with stage final, own identity, 9d9d2ee and current matrix digest"
+  ],
+  "evidence_manifest": [
+    "openspec/changes/fix-daily-summary-continuity/initial-review.json"
+  ],
+  "evidence_policy": {
+    "reusable": [
+      "exact_revision_hermetic_static_pass"
+    ],
+    "earlier_only": [
+      "runtime",
+      "ui",
+      "external",
+      "production",
+      "independent_qa"
+    ]
+  },
+  "return_contract": "Verdict and findings; no implementation",
+  "transport": "subagent_direct"
+}

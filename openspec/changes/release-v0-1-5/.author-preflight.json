@@ -1,0 +1,14 @@
+{
+  "schema": "codex.openspec-author-preflight/v1",
+  "change": "release-v0-1-5",
+  "content_sha256": "df0d65ed32b3c13244f85776212a177aa889efa1ab1c7f96c497df644f3cd460",
+  "tracked_files": [
+    "openspec/changes/release-v0-1-5/design.md",
+    "openspec/changes/release-v0-1-5/proposal.md",
+    "openspec/changes/release-v0-1-5/specs/dev-diary-macos-app/spec.md",
+    "openspec/changes/release-v0-1-5/tasks.md",
+    "openspec/specs/dev-diary-macos-app/spec.md"
+  ],
+  "checked_at": "2026-10-22T02:37:35.487518+00:00",
+  "status": "pass"
+}

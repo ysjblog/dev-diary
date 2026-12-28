@@ -1,0 +1,14 @@
+{
+  "schema": "codex.openspec-author-preflight/v1",
+  "change": "resume-task-picker",
+  "content_sha256": "f114fa00e4cc474c4601a3f5646866a254aa25dc688a0c860284b274b463c588",
+  "tracked_files": [
+    "openspec/changes/resume-task-picker/design.md",
+    "openspec/changes/resume-task-picker/proposal.md",
+    "openspec/changes/resume-task-picker/specs/add-codex-desktop-auto-resume/spec.md",
+    "openspec/changes/resume-task-picker/tasks.md",
+    "openspec/specs/add-codex-desktop-auto-resume/spec.md"
+  ],
+  "checked_at": "2026-12-25T04:55:34.866190+00:00",
+  "status": "pass"
+}

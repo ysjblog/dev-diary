@@ -1,0 +1,211 @@
+{
+  "schema_version": 2,
+  "generated_revision": "release-v0-1-5-plan-6",
+  "input_manifest_digest": "62d60859399bd1e124822fd2a81c2cd0e840fef5c13207ba24e8144461c7e0f9",
+  "artifact_inventory": [
+    {
+      "path": "openspec/changes/release-v0-1-5/design.md",
+      "sha256": "a3c87abdc992d358b7610c5ff738d0b04e066f28b8d62d3b1a8158a88137966b"
+    },
+    {
+      "path": "openspec/changes/release-v0-1-5/proposal.md",
+      "sha256": "9d89b3a25cf239e9dda6c521ff20463080620364f44e1807f4178af69ee97f12"
+    },
+    {
+      "path": "openspec/changes/release-v0-1-5/specs/dev-diary-macos-app/spec.md",
+      "sha256": "c896c6df37d148455467c76c4ec9f57be0ab1affc4631bc16c1b8bf72319f097"
+    },
+    {
+      "path": "openspec/changes/release-v0-1-5/tasks.md",
+      "sha256": "d0273909a35fe0186ca6d0d7a901dd6f675a0b774b5cd3ca38a97d9288c9b6ed"
+    },
+    {
+      "path": "openspec/specs/dev-diary-macos-app/spec.md",
+      "sha256": "443c53564216a63752249fe12f16b3edb1908f7a5c3eaf05317ee7b0377eba47"
+    }
+  ],
+  "inventory_scope": {
+    "change": [
+      "openspec/changes/release-v0-1-5/design.md",
+      "openspec/changes/release-v0-1-5/proposal.md",
+      "openspec/changes/release-v0-1-5/specs/dev-diary-macos-app/spec.md",
+      "openspec/changes/release-v0-1-5/tasks.md"
+    ],
+    "baseline": [
+      "openspec/specs/dev-diary-macos-app/spec.md"
+    ]
+  },
+  "invariants": [
+    {
+      "id": "identity",
+      "value": "immutable",
+      "search_terms": [
+        "immutable"
+      ],
+      "writers": [
+        "openspec/changes/release-v0-1-5/design.md"
+      ],
+      "readers": [
+        "openspec/changes/release-v0-1-5/specs/dev-diary-macos-app/spec.md"
+      ],
+      "occurrences": [
+        {
+          "file": "openspec/changes/release-v0-1-5/design.md",
+          "line": 19
+        },
+        {
+          "file": "openspec/changes/release-v0-1-5/design.md",
+          "line": 40
+        },
+        {
+          "file": "openspec/changes/release-v0-1-5/proposal.md",
+          "line": 23
+        },
+        {
+          "file": "openspec/changes/release-v0-1-5/specs/dev-diary-macos-app/spec.md",
+          "line": 13
+        },
+        {
+          "file": "openspec/changes/release-v0-1-5/specs/dev-diary-macos-app/spec.md",
+          "line": 45
+        },
+        {
+          "file": "openspec/changes/release-v0-1-5/tasks.md",
+          "line": 13
+        },
+        {
+          "file": "openspec/changes/release-v0-1-5/tasks.md",
+          "line": 32
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 131
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 169
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 179
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 184
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 299
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 332
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "value": "outgoing-commit blob scans",
+      "search_terms": [
+        "outgoing-commit blob scans"
+      ],
+      "writers": [
+        "openspec/changes/release-v0-1-5/design.md"
+      ],
+      "readers": [
+        "openspec/changes/release-v0-1-5/tasks.md"
+      ],
+      "occurrences": [
+        {
+          "file": "openspec/changes/release-v0-1-5/specs/dev-diary-macos-app/spec.md",
+          "line": 13
+        }
+      ]
+    },
+    {
+      "id": "core",
+      "value": "Contents/Resources/core",
+      "search_terms": [
+        "Contents/Resources/core"
+      ],
+      "writers": [
+        "openspec/changes/release-v0-1-5/design.md"
+      ],
+      "readers": [
+        "openspec/changes/release-v0-1-5/specs/dev-diary-macos-app/spec.md"
+      ],
+      "occurrences": [
+        {
+          "file": "openspec/changes/release-v0-1-5/design.md",
+          "line": 24
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 423
+        }
+      ]
+    },
+    {
+      "id": "recovery",
+      "value": "restore prior source bytes",
+      "search_terms": [
+        "restore prior source bytes"
+      ],
+      "writers": [
+        "openspec/changes/release-v0-1-5/design.md"
+      ],
+      "readers": [
+        "openspec/changes/release-v0-1-5/specs/dev-diary-macos-app/spec.md"
+      ],
+      "occurrences": [
+        {
+          "file": "openspec/changes/release-v0-1-5/specs/dev-diary-macos-app/spec.md",
+          "line": 15
+        }
+      ]
+    },
+    {
+      "id": "migration",
+      "value": "schema version 10",
+      "search_terms": [
+        "schema version 10"
+      ],
+      "writers": [
+        "openspec/changes/release-v0-1-5/design.md"
+      ],
+      "readers": [
+        "openspec/changes/release-v0-1-5/specs/dev-diary-macos-app/spec.md"
+      ],
+      "occurrences": [
+        {
+          "file": "openspec/changes/release-v0-1-5/specs/dev-diary-macos-app/spec.md",
+          "line": 40
+        }
+      ]
+    },
+    {
+      "id": "home-guard",
+      "value": "matches the current OS account",
+      "search_terms": [
+        "matches the current OS account"
+      ],
+      "writers": [
+        "openspec/changes/release-v0-1-5/design.md"
+      ],
+      "readers": [
+        "openspec/changes/release-v0-1-5/specs/dev-diary-macos-app/spec.md"
+      ],
+      "occurrences": [
+        {
+          "file": "openspec/changes/release-v0-1-5/design.md",
+          "line": 25
+        },
+        {
+          "file": "openspec/changes/release-v0-1-5/specs/dev-diary-macos-app/spec.md",
+          "line": 15
+        }
+      ]
+    }
+  ],
+  "matrix_digest": "7f713a2e5e998b90ae8df067cec660107c89fdb09118354cc948906f8da3e653"
+}

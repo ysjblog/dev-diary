@@ -1,0 +1,517 @@
+{
+  "schema_version": 2,
+  "generated_revision": "worktree-repair-daily-summary-output-stability-2",
+  "input_manifest_digest": "5454eae31f38246bf63cf1815dff1e64648c60cc8b78e7b30eb96caa192b47ad",
+  "artifact_inventory": [
+    {
+      "path": "openspec/changes/repair-daily-summary-output-stability/design.md",
+      "sha256": "22e8d0b3c7a371e95a72bb2058c7280972398d4c1d85c05a49b0a3c0a6982353"
+    },
+    {
+      "path": "openspec/changes/repair-daily-summary-output-stability/proposal.md",
+      "sha256": "f44ee42b4bf463767d5c759ea72c19dbd96e29f69b594de3b6fc04291a329f0b"
+    },
+    {
+      "path": "openspec/changes/repair-daily-summary-output-stability/specs/dev-diary-macos-app/spec.md",
+      "sha256": "960c8e67fcfe547a40f058fd8a175d5e7aed34bec86fbbef003e09d0a0f1a16a"
+    },
+    {
+      "path": "openspec/changes/repair-daily-summary-output-stability/tasks.md",
+      "sha256": "777aae1d1f0c6e4b1e4aa3003d9b90ec525387a013394134ac871b37054f527d"
+    },
+    {
+      "path": "openspec/specs/dev-diary-macos-app/spec.md",
+      "sha256": "443c53564216a63752249fe12f16b3edb1908f7a5c3eaf05317ee7b0377eba47"
+    }
+  ],
+  "inventory_scope": {
+    "change": [
+      "openspec/changes/repair-daily-summary-output-stability/design.md",
+      "openspec/changes/repair-daily-summary-output-stability/proposal.md",
+      "openspec/changes/repair-daily-summary-output-stability/specs/dev-diary-macos-app/spec.md",
+      "openspec/changes/repair-daily-summary-output-stability/tasks.md"
+    ],
+    "baseline": [
+      "openspec/specs/dev-diary-macos-app/spec.md"
+    ]
+  },
+  "invariants": [
+    {
+      "id": "outcome",
+      "value": "outcome",
+      "search_terms": [
+        "outcome"
+      ],
+      "writers": [
+        "openspec/changes/repair-daily-summary-output-stability/specs/dev-diary-macos-app/spec.md"
+      ],
+      "readers": [
+        "openspec/changes/repair-daily-summary-output-stability/design.md"
+      ],
+      "occurrences": [
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/design.md",
+          "line": 15
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/design.md",
+          "line": 25
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/design.md",
+          "line": 26
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/design.md",
+          "line": 27
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/design.md",
+          "line": 35
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/design.md",
+          "line": 41
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/design.md",
+          "line": 48
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/design.md",
+          "line": 58
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/design.md",
+          "line": 78
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/design.md",
+          "line": 82
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/proposal.md",
+          "line": 20
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/proposal.md",
+          "line": 23
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/proposal.md",
+          "line": 37
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/proposal.md",
+          "line": 49
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/proposal.md",
+          "line": 53
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/specs/dev-diary-macos-app/spec.md",
+          "line": 22
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/specs/dev-diary-macos-app/spec.md",
+          "line": 27
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/specs/dev-diary-macos-app/spec.md",
+          "line": 29
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/specs/dev-diary-macos-app/spec.md",
+          "line": 32
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/specs/dev-diary-macos-app/spec.md",
+          "line": 41
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/specs/dev-diary-macos-app/spec.md",
+          "line": 61
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/specs/dev-diary-macos-app/spec.md",
+          "line": 71
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/specs/dev-diary-macos-app/spec.md",
+          "line": 75
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/specs/dev-diary-macos-app/spec.md",
+          "line": 76
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/specs/dev-diary-macos-app/spec.md",
+          "line": 84
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/tasks.md",
+          "line": 17
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/tasks.md",
+          "line": 30
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/tasks.md",
+          "line": 31
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/tasks.md",
+          "line": 37
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/tasks.md",
+          "line": 38
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 70
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 107
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 131
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 151
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 488
+        }
+      ]
+    },
+    {
+      "id": "no-session",
+      "value": "no-session",
+      "search_terms": [
+        "no-session"
+      ],
+      "writers": [
+        "openspec/changes/repair-daily-summary-output-stability/proposal.md"
+      ],
+      "readers": [
+        "openspec/changes/repair-daily-summary-output-stability/tasks.md"
+      ],
+      "occurrences": [
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/design.md",
+          "line": 15
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/design.md",
+          "line": 21
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/design.md",
+          "line": 30
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/design.md",
+          "line": 35
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/design.md",
+          "line": 41
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/design.md",
+          "line": 67
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/specs/dev-diary-macos-app/spec.md",
+          "line": 24
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/specs/dev-diary-macos-app/spec.md",
+          "line": 41
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/specs/dev-diary-macos-app/spec.md",
+          "line": 46
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/specs/dev-diary-macos-app/spec.md",
+          "line": 50
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/specs/dev-diary-macos-app/spec.md",
+          "line": 70
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/specs/dev-diary-macos-app/spec.md",
+          "line": 92
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/tasks.md",
+          "line": 29
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/tasks.md",
+          "line": 32
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/tasks.md",
+          "line": 39
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 109
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 114
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 131
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 136
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 143
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 150
+        }
+      ]
+    },
+    {
+      "id": "Kanban",
+      "value": "Kanban",
+      "search_terms": [
+        "Kanban"
+      ],
+      "writers": [
+        "openspec/changes/repair-daily-summary-output-stability/design.md"
+      ],
+      "readers": [
+        "openspec/changes/repair-daily-summary-output-stability/specs/dev-diary-macos-app/spec.md"
+      ],
+      "occurrences": [
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/design.md",
+          "line": 15
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/design.md",
+          "line": 21
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/design.md",
+          "line": 30
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/design.md",
+          "line": 35
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/design.md",
+          "line": 42
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/design.md",
+          "line": 69
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/design.md",
+          "line": 82
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/proposal.md",
+          "line": 11
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/proposal.md",
+          "line": 15
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/proposal.md",
+          "line": 21
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/proposal.md",
+          "line": 49
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/specs/dev-diary-macos-app/spec.md",
+          "line": 11
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/specs/dev-diary-macos-app/spec.md",
+          "line": 41
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/specs/dev-diary-macos-app/spec.md",
+          "line": 53
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/specs/dev-diary-macos-app/spec.md",
+          "line": 56
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/specs/dev-diary-macos-app/spec.md",
+          "line": 71
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/tasks.md",
+          "line": 18
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/tasks.md",
+          "line": 32
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/tasks.md",
+          "line": 40
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 9
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 16
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 27
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 31
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 98
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 100
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 251
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 256
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 332
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 354
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 356
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 390
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 451
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 457
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 477
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 486
+        }
+      ]
+    },
+    {
+      "id": "retry",
+      "value": "retry",
+      "search_terms": [
+        "retry"
+      ],
+      "writers": [
+        "openspec/changes/repair-daily-summary-output-stability/design.md"
+      ],
+      "readers": [
+        "openspec/changes/repair-daily-summary-output-stability/tasks.md"
+      ],
+      "occurrences": [
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/design.md",
+          "line": 41
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/design.md",
+          "line": 42
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/design.md",
+          "line": 52
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/design.md",
+          "line": 56
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/design.md",
+          "line": 82
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/specs/dev-diary-macos-app/spec.md",
+          "line": 61
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/specs/dev-diary-macos-app/spec.md",
+          "line": 63
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/tasks.md",
+          "line": 31
+        },
+        {
+          "file": "openspec/changes/repair-daily-summary-output-stability/tasks.md",
+          "line": 41
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 189
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 451
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 454
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 487
+        }
+      ]
+    }
+  ],
+  "matrix_digest": "659b1bb61ec053fc9b3de2a31dc8b8c3eb68068f507001ece6c1bc32dbaf4cda"
+}

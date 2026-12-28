@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "stage": "final",
+  "reviewer_id": "advisor-opus-final-closer",
+  "matrix_digest": "8ed641b263f93f0c81914d5e5f37e39fd008ce3be24c20c1886c76050d0c5a5e",
+  "review_revision": "r2",
+  "lens_results": {
+    "data-and-facts": "findings",
+    "execution-order": "findings",
+    "blast-radius": "findings",
+    "logic-and-design": "findings",
+    "security": "findings",
+    "secret_handling": "findings",
+    "naming-and-types": "pass"
+  },
+  "verdict": "REJECT",
+  "finding_ids": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F9",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14"
+  ],
+  "receipt_digest": "774108bb3687619999a6e617053fc7dcb9fc94711f887820c829fb84080d5b0b"
+}

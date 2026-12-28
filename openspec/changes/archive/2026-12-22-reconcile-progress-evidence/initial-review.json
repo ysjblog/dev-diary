@@ -1,0 +1,16 @@
+{
+  "stage": "initial",
+  "reviewer_id": "/root/review",
+  "matrix_digest": "37a6ccc97302e8cf9cdf00ec68483e784a261ced1ac0244d3212bc33d1a38221",
+  "review_revision": "53eff55-r1",
+  "lens_results": {
+    "logic-and-design": "findings",
+    "data-and-facts": "findings"
+  },
+  "findings": {
+    "F1": "Partition and deduplicate claims by owned turns across split and merge",
+    "F2": "Bind quotes to latest turn id in all readers"
+  },
+  "schema_version": 1,
+  "receipt_digest": "d6880c529dfce0c4b79e4142232ad075d2a9515f070d3ff6469e2e018f3f90a3"
+}

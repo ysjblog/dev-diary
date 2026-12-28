@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "stage": "final",
+  "reviewer_id": "advisor-opus-closer",
+  "matrix_digest": "18020dfacbbdd4d7cdd0a33ca54902090bd56ccb6cf6bb2d36db18e9ebeb751a",
+  "review_revision": "5d4415ed2078b9267eec4c50d8b89891f3af7736-draft2",
+  "lens_results": {
+    "data-and-facts": "findings",
+    "naming-and-types": "findings",
+    "blast-radius": "findings",
+    "execution-order": "findings",
+    "logic-and-design": "findings",
+    "security": "findings",
+    "secret_handling": "pass"
+  },
+  "finding_ids": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D7",
+    "D8"
+  ],
+  "bounded_recheck": {
+    "reviewer_id": "advisor-opus-recheck",
+    "review_revision": "5d4415ed2078b9267eec4c50d8b89891f3af7736-draft4",
+    "matrix_digest": "1c997f7c7a24750c6527c1f1211e4826645675e563b45ef0259773b8ea23aafb",
+    "scope": "closer findings D1-D8 and the lines edited for them",
+    "first_result": "reject",
+    "finding_ids": [
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "diff_check_result": "approve"
+  },
+  "receipt_digest": "7d3a12b4e9d5a3d7c1bbfcd28ba49db6b3aeec3c8ae621b1fba0c44a94e8dea5"
+}

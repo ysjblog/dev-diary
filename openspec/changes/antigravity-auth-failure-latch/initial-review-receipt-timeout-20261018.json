@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "stage": "initial",
+  "reviewer_id": "/root/auth_current_initial (Sol)",
+  "matrix_digest": "41bffed23191bd4aefc3a43d2f95011d0f74cc6e24c77cdd3c3f8d47ff1ac965",
+  "review_revision": "worktree-auth-b4608407d986ef6a",
+  "source_review_revision": "worktree-auth-b4608407d986ef6a",
+  "lens_results": {
+    "authorization": "findings",
+    "secret_handling": "pass",
+    "security": "findings"
+  },
+  "findings": [
+    {
+      "id": "AUTH-LATCH-001",
+      "severity": "medium",
+      "title": "逾時會丟棄已捕獲的登入失效診斷，繞過同輪鎖定",
+      "location": "core/src/services/diaryAgent.ts:222-230, 423-427; core/test/providerRecovery.test.ts:122-153",
+      "evidence": "defaultExecFile 已取得 stdout/stderr，但遇到 ETIMEDOUT 時只拒絕 DiaryAgentTimeoutError，不檢查已捕獲內容。runner catch 隨後只分類這個錯誤，而 classifyDiaryAgentFailure 對 timeout error 直接回傳 timeout，因此不呼叫 onAntigravityAuthFailure；同輪排程可能繼續呼叫其他 Antigravity 表面。",
+      "suggestedFix": "若程序逾時且已捕獲輸出含登入失效標記，使用固定安全訊息分類為 auth 並觸發一次鎖定；quota 仍優先，沒有認證或 quota 證據時維持 timeout；呼叫端取消不得打開 auth latch，原始輸出不得進入錯誤、telemetry 或持久資料。",
+      "concernTags": [
+        "design-contract",
+        "execution-order"
+      ],
+      "verifyString": "含登入失效標記的逾時會觸發一次鎖定；沒有標記的逾時仍分類為 timeout；原始輸出不外洩。"
+    }
+  ],
+  "jev_triage": {
+    "packet_scope": "task:devdiary-auth-latch-o3-review-20261018",
+    "judgment": "actionable; medium; prioritize before close; code and contract fix",
+    "required_pass_authority": "shadow_only; no matching calibration receipt; Sol review remains authoritative"
+  },
+  "receipt_digest": "0e38f0f11ad5dedc986a21f3116a5faf57e89ef21e0574ed2f6bc6fd24655de5"
+}

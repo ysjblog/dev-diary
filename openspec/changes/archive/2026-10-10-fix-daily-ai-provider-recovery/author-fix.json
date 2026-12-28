@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "matrix_digest": "ebf6476cfe384dbc760a69ff646037017aa964a0fc3d839c88d144f63e8e1030",
+  "review_revision": "7108f17",
+  "reviewed_finding_ids": [
+    "COMPAT-01",
+    "COMPAT-02",
+    "ROLLOUT-01"
+  ],
+  "changed_artifact_digest": "8a80df421f98870dba939798e6c76ee6ea45270e752525b364d2984e41e8932f",
+  "landing_checks_passed": true,
+  "strict_validation_passed": true,
+  "author_preflight_receipt_digest": "fffee330997923ad4cbbaa5afdd64a45baadcd35f03648fec24e4fdbe8aa5f27",
+  "verifyStrings": [
+    "scheduler.daily.provider-recovery-v1",
+    "global three-hour backoff",
+    "before any content write"
+  ],
+  "concernTags": [
+    "readers-writers",
+    "design-contract",
+    "execution-order"
+  ],
+  "receipt_digest": "4bac212686013ba2228670a01894605d0da5a552d1d5f9fbae12b94dc508d139"
+}

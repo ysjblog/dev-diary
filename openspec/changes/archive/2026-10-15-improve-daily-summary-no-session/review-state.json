@@ -1,0 +1,35 @@
+{
+  "openspec_level": "o3",
+  "routing_signals": [
+    "production_contract",
+    "breadth_full_stack",
+    "durable_shared_contract"
+  ],
+  "review_provider": "codex",
+  "contract_matrix_path": "openspec/changes/improve-daily-summary-no-session/contract-matrix.json",
+  "contract_matrix_digest": "d433a4a103304e6518710517d30dbb05d563697f9b03aa7a12c8bb3cfd7219a0",
+  "contract_matrix_root": ".",
+  "review_revision": "e2bea613cc7bfb44269a08a288c959961864376f",
+  "initial_full_complete": true,
+  "initial_review_receipt_path": "openspec/changes/improve-daily-summary-no-session/initial-findings-carry-forward.json",
+  "initial_review_receipt_digest": "c1c7c922a38461b626a592d63bd882a5bd842fcbee3a44f24db85a9a058b3d28",
+  "pending_concern_tags": [
+    "execution-order",
+    "readers-writers",
+    "data-facts",
+    "design-contract"
+  ],
+  "pending_finding_ids": ["R1", "R2", "R3", "R4", "R5"],
+  "author_fix_complete": true,
+  "author_fix_receipt_path": "openspec/changes/improve-daily-summary-no-session/author-fix-receipt.json",
+  "author_fix_receipt_digest": "253dabf3453fbf6ee4b02a965442e25975540f6bcfab8d00842051e761e4c15c",
+  "changed_artifact_digest": "35ad7d42421952fd80b752f2efee55c477c268217646e0c0e1d417bcf564b533",
+  "final_full_used": true,
+  "final_review_receipt_path": "openspec/changes/improve-daily-summary-no-session/final-review-receipt.json",
+  "final_review_receipt_digest": "2691a4660475f0217a91c39026e1346c28e4ae1c5d3e68ca4b0d35592ed70ee4",
+  "consolidatedAuthorFixes": 1,
+  "fullCloserCount": 1,
+  "root_cause_rollovers": 1,
+  "newCrossFileFindings": 0,
+  "converged": true
+}

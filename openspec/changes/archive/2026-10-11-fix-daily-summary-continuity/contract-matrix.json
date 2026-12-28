@@ -1,0 +1,2465 @@
+{
+  "schema_version": 2,
+  "generated_revision": "9d9d2ee",
+  "input_manifest_digest": "41f4dd147a7428217d25f88923e58a826a453d45b304f5540e5da114ed67cddc",
+  "artifact_inventory": [
+    {
+      "path": "core/src/services/dailyScheduler.ts",
+      "sha256": "d8f63e5da1bcd3be51fc830abc29c4ea439317caedec45a932856c8b62e68709"
+    },
+    {
+      "path": "core/src/services/dashboard.ts",
+      "sha256": "e773540fe8741212c96ba8e85ed4d836aaeddebe5fbac0874b7c572d69968256"
+    },
+    {
+      "path": "core/src/services/runtimeHealth.ts",
+      "sha256": "d7346d4e06e68112c7d97beeae4a752319e5fcdad976c5269e478c0a013a580b"
+    },
+    {
+      "path": "core/src/services/runtimeManifest.ts",
+      "sha256": "a6e331568509df0faeaeb0613885d7a6ceea97a54e22df504c30cb55f6d862ea"
+    },
+    {
+      "path": "core/src/services/settings.ts",
+      "sha256": "aab33e8e4facbdf82f495fdf6baf5d339c83370814520aa2fbaae2f410f43798"
+    },
+    {
+      "path": "openspec/changes/fix-daily-summary-continuity/design.md",
+      "sha256": "6354e808c7eb3ceb6b7a9dc0b867671e8bb13972112051de6c51fc9added3b5d"
+    },
+    {
+      "path": "openspec/changes/fix-daily-summary-continuity/proposal.md",
+      "sha256": "cb6adc988e5bbe2dd35ca77ac08946a70ea71aa8954df6ea2eb80b0157199d5e"
+    },
+    {
+      "path": "openspec/changes/fix-daily-summary-continuity/specs/dev-diary-macos-app/spec.md",
+      "sha256": "b2e5f06089ade8da3aed1dd5cb40feba67aec45e2a25d6f8044569bc4d93da07"
+    },
+    {
+      "path": "openspec/changes/fix-daily-summary-continuity/tasks.md",
+      "sha256": "fd65c86cf8d9c2c1157a97d551e97f0a0c42443810df71543f53b26bc3ea42d6"
+    },
+    {
+      "path": "openspec/specs/dev-diary-macos-app/spec.md",
+      "sha256": "0c4c9792aa4e938a7eec61f048f2e6b69de81228c3ee6cb715b30e32d0c5832f"
+    },
+    {
+      "path": "src/App.jsx",
+      "sha256": "209dd2fea1ccbcf4e02671c5d725c9758583befa1e174362fce69be46e0b9e31"
+    },
+    {
+      "path": "src/api/settings.js",
+      "sha256": "e001ea9c03cfcb2818e8f4bae993fa9647456632c4f35b85b7c6abeb7b15fab1"
+    }
+  ],
+  "inventory_scope": {
+    "change": [
+      "openspec/changes/fix-daily-summary-continuity/design.md",
+      "openspec/changes/fix-daily-summary-continuity/proposal.md",
+      "openspec/changes/fix-daily-summary-continuity/specs/dev-diary-macos-app/spec.md",
+      "openspec/changes/fix-daily-summary-continuity/tasks.md"
+    ],
+    "baseline": [
+      "core/src/services/dailyScheduler.ts",
+      "core/src/services/dashboard.ts",
+      "core/src/services/runtimeHealth.ts",
+      "core/src/services/runtimeManifest.ts",
+      "core/src/services/settings.ts",
+      "openspec/specs/dev-diary-macos-app/spec.md",
+      "src/App.jsx",
+      "src/api/settings.js"
+    ]
+  },
+  "invariants": [
+    {
+      "id": "daily",
+      "value": "daily",
+      "search_terms": [
+        "daily"
+      ],
+      "writers": [
+        "core/src/services/dailyScheduler.ts"
+      ],
+      "readers": [
+        "core/src/services/dashboard.ts"
+      ],
+      "occurrences": [
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 47
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 50
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 51
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 52
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 53
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 74
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 75
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 90
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 91
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 300
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 309
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 333
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 352
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 354
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 365
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 389
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 399
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 420
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 444
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 447
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 450
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 453
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 504
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 505
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 508
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 514
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 515
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 519
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 535
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 538
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 539
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 540
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 541
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 559
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 568
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 570
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 587
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 588
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 589
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 594
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 601
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 606
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 623
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 625
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 638
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 645
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 649
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 660
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 317
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 319
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 370
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 374
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 396
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 434
+        },
+        {
+          "file": "core/src/services/runtimeHealth.ts",
+          "line": 16
+        },
+        {
+          "file": "core/src/services/runtimeHealth.ts",
+          "line": 17
+        },
+        {
+          "file": "core/src/services/runtimeHealth.ts",
+          "line": 18
+        },
+        {
+          "file": "core/src/services/runtimeHealth.ts",
+          "line": 19
+        },
+        {
+          "file": "core/src/services/runtimeHealth.ts",
+          "line": 22
+        },
+        {
+          "file": "core/src/services/runtimeHealth.ts",
+          "line": 23
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 151
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 152
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 182
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 215
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 325
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 789
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 790
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 801
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 802
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 803
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 804
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 838
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 860
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 864
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 869
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 872
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 874
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 876
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 879
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 881
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 884
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 886
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1065
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1141
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1142
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1194
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1266
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1267
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1323
+        },
+        {
+          "file": "openspec/changes/fix-daily-summary-continuity/design.md",
+          "line": 4
+        },
+        {
+          "file": "openspec/changes/fix-daily-summary-continuity/design.md",
+          "line": 11
+        },
+        {
+          "file": "openspec/changes/fix-daily-summary-continuity/design.md",
+          "line": 19
+        },
+        {
+          "file": "openspec/changes/fix-daily-summary-continuity/proposal.md",
+          "line": 4
+        },
+        {
+          "file": "openspec/changes/fix-daily-summary-continuity/proposal.md",
+          "line": 20
+        },
+        {
+          "file": "openspec/changes/fix-daily-summary-continuity/specs/dev-diary-macos-app/spec.md",
+          "line": 4
+        },
+        {
+          "file": "openspec/changes/fix-daily-summary-continuity/tasks.md",
+          "line": 4
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 15
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 16
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 17
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 18
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 84
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 107
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 117
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 121
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 131
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 140
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 150
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 322
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 351
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 360
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 432
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 452
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 455
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 485
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 372
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1161
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1162
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1164
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1166
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1169
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2132
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2133
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2141
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 3128
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 3309
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 3559
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 3560
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 3583
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 3584
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 3593
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 3594
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 3717
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 3720
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 3721
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 3723
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 12
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 13
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 17
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 20
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 21
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 273
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 283
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 288
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 325
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 326
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 438
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 439
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 453
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 454
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 477
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 478
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 479
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 489
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 490
+        }
+      ]
+    },
+    {
+      "id": "agent",
+      "value": "agent",
+      "search_terms": [
+        "agent"
+      ],
+      "writers": [
+        "core/src/services/settings.ts"
+      ],
+      "readers": [
+        "src/api/settings.js"
+      ],
+      "occurrences": [
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 70
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 86
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 220
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 279
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 284
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 371
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 374
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 376
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 378
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 487
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 490
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 492
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 507
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 508
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 514
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 517
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 550
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 554
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 9
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 36
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 37
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 38
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 64
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 70
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 72
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 94
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 103
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 104
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 107
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 150
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 152
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 154
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 158
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 160
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 162
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 174
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 180
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 206
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 207
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 209
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 212
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 214
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 216
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 228
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 234
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 275
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 276
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 285
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 286
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 296
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 416
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 417
+        },
+        {
+          "file": "core/src/services/dashboard.ts",
+          "line": 430
+        },
+        {
+          "file": "core/src/services/runtimeHealth.ts",
+          "line": 11
+        },
+        {
+          "file": "core/src/services/runtimeHealth.ts",
+          "line": 12
+        },
+        {
+          "file": "core/src/services/runtimeHealth.ts",
+          "line": 13
+        },
+        {
+          "file": "core/src/services/runtimeHealth.ts",
+          "line": 14
+        },
+        {
+          "file": "core/src/services/runtimeHealth.ts",
+          "line": 15
+        },
+        {
+          "file": "core/src/services/runtimeHealth.ts",
+          "line": 21
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 6
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 171
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 179
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 180
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 195
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 205
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 213
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 223
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 317
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 322
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 323
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 390
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 514
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 515
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 522
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 527
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 570
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 572
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 578
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 582
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 642
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 644
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 648
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 650
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 651
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 652
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 653
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 654
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 664
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 665
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 666
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 673
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 675
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 677
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 687
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 702
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 704
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 707
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 709
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 711
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 713
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 715
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 717
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 720
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 723
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 724
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 725
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 726
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 727
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 728
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 729
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 730
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 731
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 732
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 733
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 734
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 740
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 743
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 760
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 762
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 764
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 766
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 767
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 768
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 771
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 773
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 774
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 778
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 779
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 780
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 936
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 938
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 939
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1050
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1062
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1063
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1127
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1129
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1131
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1132
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1137
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1146
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1147
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1178
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1185
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1186
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1187
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1188
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1189
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1190
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1192
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1208
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1209
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1210
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1254
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1255
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1256
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1257
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1263
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1264
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1285
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1287
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1288
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1294
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1295
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1296
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1299
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1306
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1307
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1310
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1311
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1466
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1472
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1478
+        },
+        {
+          "file": "openspec/changes/fix-daily-summary-continuity/design.md",
+          "line": 11
+        },
+        {
+          "file": "openspec/changes/fix-daily-summary-continuity/design.md",
+          "line": 19
+        },
+        {
+          "file": "openspec/changes/fix-daily-summary-continuity/proposal.md",
+          "line": 11
+        },
+        {
+          "file": "openspec/changes/fix-daily-summary-continuity/proposal.md",
+          "line": 13
+        },
+        {
+          "file": "openspec/changes/fix-daily-summary-continuity/proposal.md",
+          "line": 22
+        },
+        {
+          "file": "openspec/changes/fix-daily-summary-continuity/specs/dev-diary-macos-app/spec.md",
+          "line": 30
+        },
+        {
+          "file": "openspec/changes/fix-daily-summary-continuity/specs/dev-diary-macos-app/spec.md",
+          "line": 32
+        },
+        {
+          "file": "openspec/changes/fix-daily-summary-continuity/specs/dev-diary-macos-app/spec.md",
+          "line": 38
+        },
+        {
+          "file": "openspec/changes/fix-daily-summary-continuity/specs/dev-diary-macos-app/spec.md",
+          "line": 40
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 5
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 9
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 14
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 15
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 32
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 33
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 34
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 45
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 47
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 56
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 65
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 84
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 112
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 303
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 307
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 315
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 317
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 318
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 322
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 351
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 360
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 409
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 463
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 468
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 469
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 479
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 73
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 87
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 88
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 89
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 110
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 122
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 139
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 148
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 264
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 340
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 357
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 358
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 359
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 376
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 435
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 493
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 494
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 627
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 629
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 637
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 638
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 640
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 746
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 747
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 749
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 752
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 760
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 762
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 769
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 772
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 775
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 782
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 783
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 787
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 790
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 791
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 793
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 796
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 797
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1000
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1080
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1081
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1448
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1449
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1452
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1462
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1464
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1472
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1473
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1474
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1475
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1478
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1480
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1481
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1489
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1495
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1496
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1497
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1499
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1505
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1506
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1507
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1508
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1510
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1520
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1525
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1528
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1531
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1537
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1539
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1586
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1587
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1588
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1589
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1593
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1595
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1727
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1728
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1757
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1781
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1981
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1984
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1986
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2002
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2564
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2638
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2639
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2648
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2652
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2691
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2766
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2826
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2870
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2881
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2882
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2894
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2901
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2902
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2905
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2908
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2909
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2910
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2915
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2916
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2922
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2924
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2925
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2933
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2948
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2949
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2956
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2959
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2960
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2961
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2962
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2963
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2970
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2971
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2974
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2976
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2982
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2983
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2993
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2995
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2997
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 2999
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 3001
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 3010
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 3016
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 3058
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 3060
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 3076
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 3079
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 3084
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 3213
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 3231
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 3240
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 14
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 15
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 16
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 19
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 217
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 222
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 229
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 241
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 250
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 259
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 268
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 431
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 441
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 442
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 443
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 444
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 445
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 446
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 447
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 450
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 467
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 481
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 482
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 483
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 484
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 485
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 500
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 501
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 504
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 505
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 506
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 507
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 508
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 509
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 512
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 513
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 522
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 523
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 524
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 529
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 532
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 533
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 534
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 535
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 536
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 537
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 538
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 539
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 540
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 543
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 544
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 545
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 546
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 547
+        }
+      ]
+    },
+    {
+      "id": "recovery",
+      "value": "recovery",
+      "search_terms": [
+        "recovery"
+      ],
+      "writers": [
+        "core/src/services/dailyScheduler.ts"
+      ],
+      "readers": [
+        "src/App.jsx"
+      ],
+      "occurrences": [
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 343
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 368
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 436
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 461
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 462
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 504
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 634
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 639
+        },
+        {
+          "file": "core/src/services/runtimeHealth.ts",
+          "line": 23
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1277
+        },
+        {
+          "file": "openspec/changes/fix-daily-summary-continuity/design.md",
+          "line": 13
+        },
+        {
+          "file": "openspec/changes/fix-daily-summary-continuity/design.md",
+          "line": 15
+        },
+        {
+          "file": "openspec/changes/fix-daily-summary-continuity/design.md",
+          "line": 17
+        },
+        {
+          "file": "openspec/changes/fix-daily-summary-continuity/design.md",
+          "line": 21
+        },
+        {
+          "file": "openspec/changes/fix-daily-summary-continuity/specs/dev-diary-macos-app/spec.md",
+          "line": 14
+        },
+        {
+          "file": "openspec/changes/fix-daily-summary-continuity/specs/dev-diary-macos-app/spec.md",
+          "line": 15
+        },
+        {
+          "file": "openspec/changes/fix-daily-summary-continuity/specs/dev-diary-macos-app/spec.md",
+          "line": 40
+        },
+        {
+          "file": "openspec/changes/fix-daily-summary-continuity/tasks.md",
+          "line": 13
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 17
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 72
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 105
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 131
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 432
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 440
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 441
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 484
+        },
+        {
+          "file": "src/api/settings.js",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "id": "capability",
+      "value": "settings.agent-preferences.partial-v1",
+      "search_terms": [
+        "settings.agent-preferences.partial-v1"
+      ],
+      "writers": [
+        "core/src/services/runtimeHealth.ts"
+      ],
+      "readers": [
+        "core/src/services/runtimeManifest.ts",
+        "src/api/settings.js"
+      ],
+      "occurrences": [
+        {
+          "file": "openspec/changes/fix-daily-summary-continuity/design.md",
+          "line": 19
+        },
+        {
+          "file": "openspec/changes/fix-daily-summary-continuity/specs/dev-diary-macos-app/spec.md",
+          "line": 30
+        }
+      ]
+    }
+  ],
+  "matrix_digest": "6d5b5a928e8280b80aee800b315021d9cf4ad28f4e97582665859c18fdae0d9e"
+}

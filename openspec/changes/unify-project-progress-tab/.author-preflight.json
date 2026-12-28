@@ -1,0 +1,14 @@
+{
+  "schema": "codex.openspec-author-preflight/v1",
+  "change": "unify-project-progress-tab",
+  "content_sha256": "d7ce598d6a8cddd7b3d19fb93f9085759c23064bdfbc2cc7497e5bd7632ed0f9",
+  "tracked_files": [
+    "openspec/changes/unify-project-progress-tab/design.md",
+    "openspec/changes/unify-project-progress-tab/proposal.md",
+    "openspec/changes/unify-project-progress-tab/specs/dev-diary-macos-app/spec.md",
+    "openspec/changes/unify-project-progress-tab/tasks.md",
+    "openspec/specs/dev-diary-macos-app/spec.md"
+  ],
+  "checked_at": "2026-12-13T07:58:56.520006+00:00",
+  "status": "pass"
+}

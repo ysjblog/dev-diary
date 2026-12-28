@@ -1,0 +1,285 @@
+{
+  "schema_version": 2,
+  "generated_revision": "r1",
+  "input_manifest_digest": "56438b44c4c023e5a1856776d2827738b00d78998acf90a20b56e1f39f40102e",
+  "artifact_inventory": [
+    {
+      "path": "core/src/services/cliLogParser.ts",
+      "sha256": "f2240f1b4542f19682414cf90ee1bc6ee8a2afa6227bb6411bc9d96d39236591"
+    },
+    {
+      "path": "core/src/services/dailyScheduler.ts",
+      "sha256": "6f5f9625f8b6850641c616647d182566c645b93a2efb54a695261fd4b9dd5c13"
+    },
+    {
+      "path": "core/src/services/diaryAgent.ts",
+      "sha256": "ab8c229892f4962d0e4478e47b65e07c86709eee1f4f6121c9e1460a1dec2442"
+    },
+    {
+      "path": "core/src/services/projectWrites.ts",
+      "sha256": "d995b9bcaaa8e1892c3ad76187cfddde7e87ff82ac7d0b440b8841a59bf9c3c1"
+    },
+    {
+      "path": "core/src/services/projects.ts",
+      "sha256": "5e67e369a54caf30a1b850e2cbc62bc145c773308dc0dd645c0e7a37a45d4106"
+    },
+    {
+      "path": "core/src/services/scans.ts",
+      "sha256": "c56e75831a22f643f78fcc991c6b701661b61dbb9a929ced60af52471bd6efb6"
+    },
+    {
+      "path": "core/src/services/worktreeConsolidation.ts",
+      "sha256": "b9b5bfaacc20e626c967e6d8518d530faeac6a713ecbdd37f949ece662cd415e"
+    },
+    {
+      "path": "openspec/changes/unify-project-progress-tab/design.md",
+      "sha256": "8c3bf2db7d4f590b28993c48b0ca4828e7240e7e313277e1032d67fd14c23e33"
+    },
+    {
+      "path": "openspec/changes/unify-project-progress-tab/proposal.md",
+      "sha256": "2b0edcf782e0b1b2fa95d1ebc52fe2fe0d08c49ee9905b8f170a0f5f31488edc"
+    },
+    {
+      "path": "openspec/changes/unify-project-progress-tab/specs/dev-diary-macos-app/spec.md",
+      "sha256": "0be9bd9ae835824cf93b3ecd94ad08dbb1d6f5b34d5409313572dabbdcff0fd0"
+    },
+    {
+      "path": "openspec/changes/unify-project-progress-tab/tasks.md",
+      "sha256": "849faba6cd69e992193bd7f82a3bf816de407ded104303d500f342a901794443"
+    },
+    {
+      "path": "openspec/specs/dev-diary-macos-app/spec.md",
+      "sha256": "4ceedb2623cc2a0d8143abfa10c3abc5284d7412a3269ab539c4b9babb2e5604"
+    },
+    {
+      "path": "src/App.jsx",
+      "sha256": "8d8fbc82b7424881205ee61e11cc997ae2a8096ca149bc4fb6e765a4abe0ce46"
+    },
+    {
+      "path": "src/api/projects.js",
+      "sha256": "fba5dc33afcafaa1a90c7d173b8774342965c9aa03d66ce07a7916efe2fb8812"
+    }
+  ],
+  "inventory_scope": {
+    "change": [
+      "openspec/changes/unify-project-progress-tab/design.md",
+      "openspec/changes/unify-project-progress-tab/proposal.md",
+      "openspec/changes/unify-project-progress-tab/specs/dev-diary-macos-app/spec.md",
+      "openspec/changes/unify-project-progress-tab/tasks.md"
+    ],
+    "baseline": [
+      "core/src/services/cliLogParser.ts",
+      "core/src/services/dailyScheduler.ts",
+      "core/src/services/diaryAgent.ts",
+      "core/src/services/projectWrites.ts",
+      "core/src/services/projects.ts",
+      "core/src/services/scans.ts",
+      "core/src/services/worktreeConsolidation.ts",
+      "openspec/specs/dev-diary-macos-app/spec.md",
+      "src/App.jsx",
+      "src/api/projects.js"
+    ]
+  },
+  "invariants": [
+    {
+      "id": "masking",
+      "value": "maskConversationText",
+      "search_terms": [
+        "maskConversationText"
+      ],
+      "writers": [
+        "core/src/services/cliLogParser.ts",
+        "core/src/services/scans.ts"
+      ],
+      "readers": [
+        "core/src/services/diaryAgent.ts",
+        "core/src/services/projects.ts"
+      ],
+      "occurrences": [
+        {
+          "file": "openspec/changes/unify-project-progress-tab/design.md",
+          "line": 28
+        },
+        {
+          "file": "openspec/changes/unify-project-progress-tab/design.md",
+          "line": 114
+        },
+        {
+          "file": "openspec/changes/unify-project-progress-tab/tasks.md",
+          "line": 52
+        }
+      ]
+    },
+    {
+      "id": "status",
+      "value": "user_status",
+      "search_terms": [
+        "user_status"
+      ],
+      "writers": [
+        "core/src/services/projectWrites.ts",
+        "core/src/services/worktreeConsolidation.ts"
+      ],
+      "readers": [
+        "core/src/services/projects.ts",
+        "src/App.jsx"
+      ],
+      "occurrences": [
+        {
+          "file": "openspec/changes/unify-project-progress-tab/design.md",
+          "line": 53
+        },
+        {
+          "file": "openspec/changes/unify-project-progress-tab/design.md",
+          "line": 59
+        }
+      ]
+    },
+    {
+      "id": "legacy",
+      "value": "kanban_cards",
+      "search_terms": [
+        "kanban_cards"
+      ],
+      "writers": [
+        "core/src/services/dailyScheduler.ts",
+        "core/src/services/scans.ts"
+      ],
+      "readers": [
+        "core/src/services/diaryAgent.ts",
+        "src/api/projects.js"
+      ],
+      "occurrences": [
+        {
+          "file": "core/src/services/cliLogParser.ts",
+          "line": 731
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 58
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 229
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 511
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 812
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 846
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 919
+        },
+        {
+          "file": "core/src/services/projectWrites.ts",
+          "line": 198
+        },
+        {
+          "file": "core/src/services/projectWrites.ts",
+          "line": 303
+        },
+        {
+          "file": "core/src/services/projects.ts",
+          "line": 165
+        },
+        {
+          "file": "core/src/services/scans.ts",
+          "line": 56
+        },
+        {
+          "file": "core/src/services/scans.ts",
+          "line": 111
+        },
+        {
+          "file": "core/src/services/scans.ts",
+          "line": 112
+        },
+        {
+          "file": "core/src/services/scans.ts",
+          "line": 158
+        },
+        {
+          "file": "core/src/services/scans.ts",
+          "line": 470
+        },
+        {
+          "file": "core/src/services/scans.ts",
+          "line": 475
+        },
+        {
+          "file": "core/src/services/scans.ts",
+          "line": 489
+        },
+        {
+          "file": "core/src/services/scans.ts",
+          "line": 528
+        },
+        {
+          "file": "core/src/services/scans.ts",
+          "line": 529
+        },
+        {
+          "file": "core/src/services/scans.ts",
+          "line": 551
+        },
+        {
+          "file": "core/src/services/scans.ts",
+          "line": 553
+        },
+        {
+          "file": "core/src/services/scans.ts",
+          "line": 555
+        },
+        {
+          "file": "core/src/services/scans.ts",
+          "line": 556
+        },
+        {
+          "file": "core/src/services/worktreeConsolidation.ts",
+          "line": 50
+        },
+        {
+          "file": "core/src/services/worktreeConsolidation.ts",
+          "line": 51
+        },
+        {
+          "file": "openspec/changes/unify-project-progress-tab/design.md",
+          "line": 41
+        },
+        {
+          "file": "openspec/changes/unify-project-progress-tab/design.md",
+          "line": 77
+        },
+        {
+          "file": "openspec/changes/unify-project-progress-tab/specs/dev-diary-macos-app/spec.md",
+          "line": 263
+        },
+        {
+          "file": "openspec/changes/unify-project-progress-tab/specs/dev-diary-macos-app/spec.md",
+          "line": 268
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 716
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1290
+        },
+        {
+          "file": "src/App.jsx",
+          "line": 1336
+        }
+      ]
+    }
+  ],
+  "matrix_digest": "fbb3b27db2a0095fce772a37bc902c8bfabe7acb9048a2348c1c80c9fd2a7d3a"
+}

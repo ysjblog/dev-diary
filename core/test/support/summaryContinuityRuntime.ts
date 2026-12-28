@@ -1,0 +1,27 @@
+/** Isolated summary acceptance runtime: temp data and synthetic provider only. */
+import { mkdtempSync } from 'node:fs';
+import { join } from 'node:path';
+import { tmpdir } from 'node:os';
+import { openDb } from '../../src/db/index.js';
+import { seedDatabase } from '../../src/db/seed.js';
+import { createServer } from '../../src/server.js';
+import { DailySchedulerRuntime } from '../../src/services/dailyScheduler.js';
+import { getSettings, updateSettings } from '../../src/services/settings.js';
+import { taipeiDate } from '../../src/services/taipeiDate.js';
+import { writeRuntimeManifest } from '../../src/services/runtimeManifest.js';
+const root=mkdtempSync(join(tmpdir(),'diary-continuity-'));
+const dbPath=join(root,'fixture.sqlite');const db=openDb(dbPath);
+const today=taipeiDate();seedDatabase(db,{today,days:3,seed:1337});
+const runtime=()=>({activeDbPath:dbPath,projectRoots:[]});
+let revision=1;
+const markdown=()=>`## 每日開發重點\n### 達成\n- 完成隔離驗證 ${revision}\n### 阻礙\n- 無\n### 下一步\n- 確認摘要可見`;
+db.prepare('UPDATE daily_logs SET global_summary_ai=? WHERE date=?').run(markdown(),today);
+const a=getSettings(db,runtime());updateSettings(db,{default_diary_agent:'antigravity-cli',agents:a.agents.map(x=>({id:x.id,enabled:x.enabled,model:x.id==='antigravity-cli'?'Auto (Gemini)':x.model,reasoning:x.reasoning})),daily_scheduler:{enabled:true,run_time_local:'23:40'}},runtime());
+const good=async()=>({markdown:markdown(),agent_id:'custom-fixture' as const,fallback_report:null});
+const scheduler=new DailySchedulerRuntime(db,runtime,{globalSummaryAgent:good});
+const bridge={getStatus:()=>scheduler.getStatus(),runNow:async(input:any)=>{revision++;return scheduler.runNow(input);}} as DailySchedulerRuntime;
+const identity={port:0,pid:process.pid,startedAt:new Date().toISOString()};const manifest=join(root,'runtime.json');
+const app=createServer(db,{dbPath,projectRoots:[],dailyScheduler:bridge,runtime:identity,runtimeManifestPath:manifest,additionalBrowserOrigins:['http://127.0.0.1:5177'],agentDetector:async()=>({checked_at:new Date().toISOString(),agents:[]}) as any});
+app.post('/fixture/midnight',async(_req,res)=>{db.prepare('DELETE FROM daily_scheduler_runs').run();const next=new Date(`${today}T16:04:00+00:00`);res.json(await scheduler.tick(next));});
+app.get('/fixture/state',(_req,res)=>res.json({revision,today,runs:db.prepare('SELECT date,status FROM daily_scheduler_runs ORDER BY date').all(),model:getSettings(db,runtime()).agents.find(a=>a.id==='antigravity-cli')!.model}));
+const server=app.listen(0,'127.0.0.1',()=>{const a=server.address();if(!a||typeof a==='string')throw Error('listen');identity.port=a.port;writeRuntimeManifest({path:manifest,host:'127.0.0.1',port:a.port,pid:process.pid,startedAt:identity.startedAt});process.stdout.write(JSON.stringify({url:`http://127.0.0.1:${a.port}`,root,manifest})+'\n');});

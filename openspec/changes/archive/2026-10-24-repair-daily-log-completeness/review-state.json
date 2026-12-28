@@ -1,0 +1,32 @@
+{
+  "openspec_level": "o2",
+  "focused_lenses": [
+    "logic-and-design",
+    "execution-order"
+  ],
+  "review_revision": "d571443712427138a5dd0470ef6cf597dced86d1",
+  "contract_matrix_path": "openspec/changes/repair-daily-log-completeness/contract-matrix.json",
+  "contract_matrix_root": ".",
+  "contract_matrix_digest": "b3defcd4ed91074c31c3c61d72815c949dafa4c16dce660027d62b1052807e45",
+  "initial_full_complete": true,
+  "initial_review_revision": "d571443712427138a5dd0470ef6cf597dced86d1",
+  "initial_contract_matrix_path": "openspec/changes/repair-daily-log-completeness/initial-contract-matrix.json",
+  "initial_contract_matrix_digest": "39f397f99836283047cfd738c6ad86cb0bc0c2dd3cdf6c3c14196a41c91714b2",
+  "initial_contract_matrix_root": ".",
+  "initial_review_receipt_path": "openspec/changes/repair-daily-log-completeness/initial-review-receipt.json",
+  "initial_review_receipt_digest": "b2e91809010807706e6742dea451fc205e77b4d138e68486fcc73ac59ba306ae",
+  "pending_finding_ids": [
+    "F1",
+    "F2",
+    "F3"
+  ],
+  "pending_concern_tags": [
+    "execution-order",
+    "design-contract"
+  ],
+  "author_fix_complete": true,
+  "author_fix_receipt_path": "openspec/changes/repair-daily-log-completeness/author-fix-receipt.json",
+  "author_fix_receipt_digest": "423ff4d751ca34995156e20ce380580da316a5410a63d65c7c8e8d3b07a46bd5",
+  "changed_artifact_digest": "cb3501e96381ee852e71bc9592935fc503a4b09d4cb8556e032c9a3fa48751c0",
+  "initial_contract_matrix_historical": true
+}

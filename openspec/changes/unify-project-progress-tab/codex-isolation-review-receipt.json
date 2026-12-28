@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "stage": "amendment",
+  "reviewer_id": "advisor-opus-codex-isolation",
+  "review_revision": "r8",
+  "matrix_digest": "fdd4a9368aeafcf4e1fddc5aaa4b18528e48ca40013125d24e2ef18d1be9131a",
+  "scope": "Codex isolation added after the r5 approval at the user request",
+  "verdict": "APPROVE",
+  "resolved_finding_ids": [
+    "B1"
+  ],
+  "evidence": "r7: REJECT with B1. r8: APPROVE, B1 resolved, no new findings. Owner probes with the real Codex were not repeated by the reviewer.",
+  "receipt_digest": "2fae362b3e60d33f6611bb9529a906a4f5c7a89f304c6fc3b91ed418461ca359"
+}

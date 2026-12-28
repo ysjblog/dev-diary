@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "stage": "initial",
+  "reviewer_id": "spec-review-sol-initial-carry-forward",
+  "matrix_digest": "d433a4a103304e6518710517d30dbb05d563697f9b03aa7a12c8bb3cfd7219a0",
+  "review_revision": "e2bea613cc7bfb44269a08a288c959961864376f",
+  "lens_results": {
+    "compatibility": "findings",
+    "rollout": "findings"
+  },
+  "original_matrix_digest": "944aa1b87c484312789fb35e4fb8b9984f5b1d3f02758fe468ab5c3a9194a228",
+  "scope": "Original O3 rejection retained after one consolidated spec fix; findings remain pending fresh final closer.",
+  "receipt_digest": "c1c7c922a38461b626a592d63bd882a5bd842fcbee3a44f24db85a9a058b3d28"
+}

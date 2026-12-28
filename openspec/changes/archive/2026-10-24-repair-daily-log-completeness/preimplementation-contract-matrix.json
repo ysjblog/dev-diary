@@ -1,0 +1,621 @@
+{
+  "schema_version": 2,
+  "generated_revision": "d571443712427138a5dd0470ef6cf597dced86d1",
+  "input_manifest_digest": "7284494b321e67ad82987b5b5dcee4608e878864150404a3071304d35e5715cf",
+  "artifact_inventory": [
+    {
+      "path": "core/src/services/dailyScheduler.ts",
+      "sha256": "3c383bc761671f2fdbf4364bfa2951ceaa5df29e36d182471fcc03d854745781"
+    },
+    {
+      "path": "core/src/services/projectWrites.ts",
+      "sha256": "7b18b38e5a356e71f11c92a45457ea823775555f4f2beb24b3515333c2a5efc5"
+    },
+    {
+      "path": "core/src/services/settings.ts",
+      "sha256": "525144baf599facdf43cc86fd55d5c9c9b7f27b03bc1a79cbdf2fb9b9daf4060"
+    },
+    {
+      "path": "openspec/changes/repair-daily-log-completeness/design.md",
+      "sha256": "b3ca138b0a08185792c59b74df6bda398e6e5eec15729941c5f02fc86018919b"
+    },
+    {
+      "path": "openspec/changes/repair-daily-log-completeness/proposal.md",
+      "sha256": "108ca143e7f13df6e1bc45dc9d0271640c68b459fab07d0d878d773b0b13f130"
+    },
+    {
+      "path": "openspec/changes/repair-daily-log-completeness/specs/dev-diary-macos-app/spec.md",
+      "sha256": "c74b79bb395f0b4abe3184f921d2b058728d729e78791fb15ec74940b3ed76ad"
+    },
+    {
+      "path": "openspec/changes/repair-daily-log-completeness/tasks.md",
+      "sha256": "82269727ec4357335b1d6e4e68370a1bd466369433b76bc1e105bab0929d0139"
+    },
+    {
+      "path": "openspec/specs/dev-diary-macos-app/spec.md",
+      "sha256": "443c53564216a63752249fe12f16b3edb1908f7a5c3eaf05317ee7b0377eba47"
+    }
+  ],
+  "inventory_scope": {
+    "change": [
+      "openspec/changes/repair-daily-log-completeness/design.md",
+      "openspec/changes/repair-daily-log-completeness/proposal.md",
+      "openspec/changes/repair-daily-log-completeness/specs/dev-diary-macos-app/spec.md",
+      "openspec/changes/repair-daily-log-completeness/tasks.md"
+    ],
+    "baseline": [
+      "core/src/services/dailyScheduler.ts",
+      "core/src/services/projectWrites.ts",
+      "core/src/services/settings.ts",
+      "openspec/specs/dev-diary-macos-app/spec.md"
+    ]
+  },
+  "invariants": [
+    {
+      "id": "lease",
+      "value": "lease",
+      "search_terms": [
+        "lease"
+      ],
+      "writers": [
+        "core/src/services/dailyScheduler.ts"
+      ],
+      "readers": [
+        "core/src/services/projectWrites.ts"
+      ],
+      "occurrences": [
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 119
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 120
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 166
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 418
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 419
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 442
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 443
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 444
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 472
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 475
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 476
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 478
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 496
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 497
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 498
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 502
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 662
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 665
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 669
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 703
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 704
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 707
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 708
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 727
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 759
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 761
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 764
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 791
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 794
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 796
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 799
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 803
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 805
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 814
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1363
+        },
+        {
+          "file": "openspec/changes/repair-daily-log-completeness/design.md",
+          "line": 20
+        },
+        {
+          "file": "openspec/changes/repair-daily-log-completeness/design.md",
+          "line": 22
+        },
+        {
+          "file": "openspec/changes/repair-daily-log-completeness/design.md",
+          "line": 29
+        },
+        {
+          "file": "openspec/changes/repair-daily-log-completeness/design.md",
+          "line": 32
+        },
+        {
+          "file": "openspec/changes/repair-daily-log-completeness/design.md",
+          "line": 35
+        },
+        {
+          "file": "openspec/changes/repair-daily-log-completeness/specs/dev-diary-macos-app/spec.md",
+          "line": 15
+        },
+        {
+          "file": "openspec/changes/repair-daily-log-completeness/specs/dev-diary-macos-app/spec.md",
+          "line": 16
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 9
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 131
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 169
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 179
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 181
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 184
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 297
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 299
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 313
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 330
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 332
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 334
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 336
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 337
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 339
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 349
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 351
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 352
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 442
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 451
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 453
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 471
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 503
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 509
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 510
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 512
+        }
+      ]
+    },
+    {
+      "id": "recovery",
+      "value": "recovery",
+      "search_terms": [
+        "recovery"
+      ],
+      "writers": [
+        "core/src/services/dailyScheduler.ts"
+      ],
+      "readers": [
+        "core/src/services/projectWrites.ts"
+      ],
+      "occurrences": [
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 417
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 442
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 545
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 560
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 579
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 580
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 628
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 787
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 793
+        },
+        {
+          "file": "core/src/services/settings.ts",
+          "line": 1299
+        },
+        {
+          "file": "openspec/changes/repair-daily-log-completeness/design.md",
+          "line": 23
+        },
+        {
+          "file": "openspec/changes/repair-daily-log-completeness/design.md",
+          "line": 38
+        },
+        {
+          "file": "openspec/changes/repair-daily-log-completeness/design.md",
+          "line": 41
+        },
+        {
+          "file": "openspec/changes/repair-daily-log-completeness/proposal.md",
+          "line": 13
+        },
+        {
+          "file": "openspec/changes/repair-daily-log-completeness/proposal.md",
+          "line": 29
+        },
+        {
+          "file": "openspec/changes/repair-daily-log-completeness/specs/dev-diary-macos-app/spec.md",
+          "line": 13
+        },
+        {
+          "file": "openspec/changes/repair-daily-log-completeness/tasks.md",
+          "line": 13
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 17
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 72
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 105
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 107
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 111
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 131
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 138
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 140
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 141
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 442
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 450
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 451
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 509
+        }
+      ]
+    },
+    {
+      "id": "confirmed",
+      "value": "confirmed",
+      "search_terms": [
+        "confirmed"
+      ],
+      "writers": [
+        "core/src/services/dailyScheduler.ts"
+      ],
+      "readers": [
+        "core/src/services/projectWrites.ts"
+      ],
+      "occurrences": [
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 84
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 101
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 322
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 337
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 341
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 342
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 391
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 551
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 553
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 566
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 568
+        },
+        {
+          "file": "core/src/services/dailyScheduler.ts",
+          "line": 572
+        },
+        {
+          "file": "core/src/services/projectWrites.ts",
+          "line": 70
+        },
+        {
+          "file": "core/src/services/projectWrites.ts",
+          "line": 72
+        },
+        {
+          "file": "core/src/services/projectWrites.ts",
+          "line": 82
+        },
+        {
+          "file": "core/src/services/projectWrites.ts",
+          "line": 87
+        },
+        {
+          "file": "core/src/services/projectWrites.ts",
+          "line": 90
+        },
+        {
+          "file": "core/src/services/projectWrites.ts",
+          "line": 91
+        },
+        {
+          "file": "core/src/services/projectWrites.ts",
+          "line": 103
+        },
+        {
+          "file": "core/src/services/projectWrites.ts",
+          "line": 306
+        },
+        {
+          "file": "openspec/changes/repair-daily-log-completeness/design.md",
+          "line": 10
+        },
+        {
+          "file": "openspec/changes/repair-daily-log-completeness/design.md",
+          "line": 19
+        },
+        {
+          "file": "openspec/changes/repair-daily-log-completeness/design.md",
+          "line": 22
+        },
+        {
+          "file": "openspec/changes/repair-daily-log-completeness/design.md",
+          "line": 35
+        },
+        {
+          "file": "openspec/changes/repair-daily-log-completeness/specs/dev-diary-macos-app/spec.md",
+          "line": 16
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 107
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 116
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 131
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 313
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 451
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 457
+        },
+        {
+          "file": "openspec/specs/dev-diary-macos-app/spec.md",
+          "line": 472
+        }
+      ]
+    }
+  ],
+  "matrix_digest": "6ff9b8018a99fa7a68f04db4d923323426eb6cad98d6f58a7073ed68bdc61115"
+}

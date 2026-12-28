@@ -1,0 +1,14 @@
+{
+  "schema": "codex.openspec-author-preflight/v1",
+  "change": "workspace-memo-markdown-edit",
+  "content_sha256": "f3b69b4be45f6671b20816a3c31e05e75f729b6f3078858ba6ae393b4115bdb7",
+  "tracked_files": [
+    "openspec/changes/workspace-memo-markdown-edit/design.md",
+    "openspec/changes/workspace-memo-markdown-edit/proposal.md",
+    "openspec/changes/workspace-memo-markdown-edit/specs/dev-diary-macos-app/spec.md",
+    "openspec/changes/workspace-memo-markdown-edit/tasks.md",
+    "openspec/specs/dev-diary-macos-app/spec.md"
+  ],
+  "checked_at": "2026-10-31T16:16:11.426861+00:00",
+  "status": "pass"
+}

@@ -1,0 +1,14 @@
+{
+  "schema": "codex.openspec-author-preflight/v1",
+  "change": "remove-dev-diary",
+  "content_sha256": "1c61fa63505e3061b2b31c974cde65e20243defd1b8f60ef6aacd80242a9a04b",
+  "tracked_files": [
+    "openspec/changes/remove-dev-diary/design.md",
+    "openspec/changes/remove-dev-diary/proposal.md",
+    "openspec/changes/remove-dev-diary/specs/dev-diary-macos-app/spec.md",
+    "openspec/changes/remove-dev-diary/tasks.md",
+    "openspec/specs/dev-diary-macos-app/spec.md"
+  ],
+  "checked_at": "2026-12-27T05:23:12.513231+00:00",
+  "status": "pass"
+}

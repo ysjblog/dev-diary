@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "stage": "initial",
+  "reviewer_id": "/root: carry-forward of /root/release_initial findings only",
+  "matrix_digest": "f41c7684424406b7523d89ad5f756a1eb748ca72966790e7bc0867e45b624cb2",
+  "review_revision": "release-v0-1-5-plan-2",
+  "lens_results": {
+    "integration_authority": "findings",
+    "failure_recovery": "findings",
+    "compatibility": "findings",
+    "rollout": "findings"
+  },
+  "original_receipt_digest": "56923464062f361eb2b417e6dcf74639c953bf7e7f66918c0de66b598ac3220e",
+  "original_matrix_digest": "2e1d7dbd85a3336287cd8d3c601ecb780a0cf038d742dce2a2c9423af12940a0",
+  "scope": "Original rejection retained verbatim separately; all findings pending fresh closer, no revised-content approval asserted",
+  "receipt_digest": "76849962149a65193651ab10d696f1979099491e4fea5b6bb8b42fe3ff27ac68"
+}

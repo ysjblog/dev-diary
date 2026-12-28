@@ -1,0 +1,14 @@
+{
+  "schema": "codex.openspec-author-preflight/v1",
+  "change": "resume-after-quota-registration",
+  "content_sha256": "d863f8040e0cc3604252bbdf00c697a828ecd3ba9d0864dafbe6cebde885a301",
+  "tracked_files": [
+    "openspec/changes/resume-after-quota-registration/design.md",
+    "openspec/changes/resume-after-quota-registration/proposal.md",
+    "openspec/changes/resume-after-quota-registration/specs/add-codex-desktop-auto-resume/spec.md",
+    "openspec/changes/resume-after-quota-registration/tasks.md",
+    "openspec/specs/add-codex-desktop-auto-resume/spec.md"
+  ],
+  "checked_at": "2026-11-02T22:54:15.834497+00:00",
+  "status": "pass"
+}

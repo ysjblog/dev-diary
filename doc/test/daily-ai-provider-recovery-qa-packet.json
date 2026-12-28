@@ -1,0 +1,44 @@
+{
+  "schema_version": "owner-workflow/v1",
+  "owner_id": "/root",
+  "worker_id": "recovery_qa",
+  "responsibility": "Independent black-box acceptance of local AI recovery",
+  "goal": "Validate isolated actual Core API/job and Gemini argv outcomes",
+  "accepted_scope": [
+    "http://127.0.0.1:59103 fixture endpoints only",
+    "http://127.0.0.1:5176 desktop UI optional"
+  ],
+  "write_allowlist": [
+    "doc/test/daily-ai-provider-recovery-qa-report.md"
+  ],
+  "prohibited_actions": [
+    "commit",
+    "spawn_worker",
+    "create_gui_task",
+    "archive_gui_task",
+    "merge",
+    "push",
+    "deploy",
+    "external_write",
+    "destructive_action",
+    "read real user DB or credentials",
+    "edit product code"
+  ],
+  "must_read": [
+    "~/.codex/skills/qa-black-box-verification/SKILL.md",
+    "doc/test/daily-ai-provider-recovery.md"
+  ],
+  "acceptance_criteria": [
+    "Quota result failed with safe diagnostic, no raw secret",
+    "Restart within three hours makes no additional child calls",
+    "Backlog date preserved and confirmed diary survives",
+    "Actual child generation uses discovered Gemini ID",
+    "Old success is not repeated"
+  ],
+  "evidence_manifest": [
+    "Record exact commands and observable output in QA report"
+  ],
+  "evidence_policy": "Fresh isolated fixture API only; do not read implementation or diff; no production provider calls",
+  "return_contract": "PASS/FAIL scenario list plus report path and residual gaps",
+  "transport": "subagent_direct"
+}

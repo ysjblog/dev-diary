@@ -1,0 +1,14 @@
+{
+  "schema": "codex.openspec-author-preflight/v1",
+  "change": "antigravity-auth-failure-latch",
+  "content_sha256": "86bb108bcb56b96900ec51ca9a0ce8e6eab165052eb03065decb502ce956f2a8",
+  "tracked_files": [
+    "openspec/changes/antigravity-auth-failure-latch/design.md",
+    "openspec/changes/antigravity-auth-failure-latch/proposal.md",
+    "openspec/changes/antigravity-auth-failure-latch/specs/dev-diary-macos-app/spec.md",
+    "openspec/changes/antigravity-auth-failure-latch/tasks.md",
+    "openspec/specs/dev-diary-macos-app/spec.md"
+  ],
+  "checked_at": "2026-10-18T08:04:40.684712+00:00",
+  "status": "pass"
+}

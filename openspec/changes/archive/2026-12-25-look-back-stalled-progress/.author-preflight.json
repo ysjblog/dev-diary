@@ -1,0 +1,13 @@
+{
+  "schema": "codex.openspec-author-preflight/v1",
+  "change": "look-back-stalled-progress",
+  "content_sha256": "4d942a6d47a360ca057eb2946d4dd91c3b5866ad7a99cfcf0f158814032afcaa",
+  "tracked_files": [
+    "openspec/changes/look-back-stalled-progress/design.md",
+    "openspec/changes/look-back-stalled-progress/proposal.md",
+    "openspec/changes/look-back-stalled-progress/specs/look-back-stalled-progress/spec.md",
+    "openspec/changes/look-back-stalled-progress/tasks.md"
+  ],
+  "checked_at": "2026-12-24T10:58:15.297340+00:00",
+  "status": "pass"
+}

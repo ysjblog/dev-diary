@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "stage": "author_fix",
+  "matrix_digest": "afbb354fa6824126766cb24dde2c31f6d9a6d4e4b0acdc9f12ba5432e221c06d",
+  "review_revision": "worktree-antigravity-auth-failure-latch-2",
+  "reviewed_finding_ids": [
+    "DDA-AUTH-01"
+  ],
+  "changed_artifact_digest": "64ea1a3486a1135c526154765a0aedb168491248be3bed2f79b511cde5a5bfa1",
+  "changed_artifacts": [
+    {
+      "path": "doc/test/antigravity-auth-failure-latch.md",
+      "sha256": "e1bccea2f18f1ab3c0069efae321f8313db06125a112e295bd751cc9b0d8d8a1"
+    },
+    {
+      "path": "openspec/changes/antigravity-auth-failure-latch/design.md",
+      "sha256": "41c1412b0574ac2a21c301e5077ca66dd8f159be72481c3435aff9d366daae8d"
+    },
+    {
+      "path": "openspec/changes/antigravity-auth-failure-latch/specs/dev-diary-macos-app/spec.md",
+      "sha256": "bc7e6edf9c0174e2b5b7113fd567502f491ac8262c6ff06bebd0e085ee8fde8e"
+    }
+  ],
+  "fixes": [
+    {
+      "finding_id": "DDA-AUTH-01",
+      "title": "Unify generic and Antigravity auth classification while preserving quota priority.",
+      "specSection": "ADDED Requirements",
+      "whatChanged": "Unify generic and Antigravity auth classification while preserving quota priority.",
+      "concernTags": [
+        "design-contract"
+      ],
+      "verifyStrings": [
+        {
+          "value": "not logged in",
+          "found": true
+        },
+        {
+          "value": "Quota markers MUST retain precedence",
+          "found": true
+        }
+      ]
+    }
+  ],
+  "landing_checks_passed": true,
+  "strict_validation_passed": true,
+  "author_preflight_receipt_digest": "a44c11fa8010e1cacaa6969e59aa354575a577bd26c4aa75eee00db194a0f717",
+  "author_preflight_content_digest": "94e9f35916cf60b304771e5b263364307325c59222089514062804535e58854f",
+  "verify_string_checks_passed": true,
+  "receipt_digest": "e60cac03f9c4fdf0dc273bb28612e2984189d732e9c6353030af64a2a3b2c470"
+}

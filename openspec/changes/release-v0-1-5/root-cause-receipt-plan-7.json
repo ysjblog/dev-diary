@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "stage": "root_cause",
+  "reviewer_id": "/root/devdiary_root_cause_retry",
+  "matrix_digest": "5bd09a7e9ef797128173b508a126dd8565868024fcf209fe53c7f234baed1e2b",
+  "review_revision": "release-v0-1-5-plan-7",
+  "source_final_receipt_digest": "eb5a65d5227b6fc3cc31e4c849a1506248503e336a8095be16cffda5bc104153",
+  "resolved_finding_ids": [
+    "O3-IA1",
+    "O3-FR1",
+    "O3-C1",
+    "O3-R1"
+  ],
+  "resolution_results": {
+    "O3-IA1": "resolved",
+    "O3-FR1": "resolved",
+    "O3-C1": "resolved",
+    "O3-R1": "resolved"
+  },
+  "evidence": [
+    {
+      "finding_id": "O3-IA1",
+      "paths": [
+        "openspec/changes/release-v0-1-5/design.md",
+        "openspec/changes/release-v0-1-5/specs/dev-diary-macos-app/spec.md",
+        "doc/test/release-v0-1-5.md"
+      ],
+      "summary": "Disposable-app-only scope and no-target/no-active-lease preflight are explicit."
+    },
+    {
+      "finding_id": "O3-FR1",
+      "paths": [
+        "core/src/db/index.ts",
+        "core/test/releaseV015Migration.test.ts"
+      ],
+      "summary": "Schema work, outcome backfills, legacy-settings handling, and version marker share one immediate transaction; interrupted rollback and retry are covered."
+    },
+    {
+      "finding_id": "O3-C1",
+      "paths": [
+        "core/test/fixtures/devdiary-v0.1.4-schema-v8.sql",
+        "core/test/releaseV015Migration.test.ts"
+      ],
+      "summary": "Fixture and assertions include sessions and all five table counts."
+    },
+    {
+      "finding_id": "O3-R1",
+      "paths": [
+        "openspec/changes/release-v0-1-5/final-contract-matrix-plan-6.json",
+        "openspec/specs/dev-diary-macos-app/spec.md"
+      ],
+      "summary": "Recomputed plan-6 baseline hash matches the matrix inventory."
+    }
+  ],
+  "receipt_digest": "3b73607d920a97f37f273da17ae56e28eea4cfd2a60345d6f1d9cb819f29bcdb"
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "stage": "author_fix",
+  "reviewer_id": "Owner",
+  "matrix_digest": "8951062798c88bd8f290cb3cac191219d477d3b746b9dbc785b88aa01c74c1fd",
+  "review_revision": "worktree-auth-timeout-final-20261018",
+  "reviewed_finding_ids": [
+    "AUTH-LATCH-001"
+  ],
+  "changed_artifact_digest": "db1eefaa9e5376711de3c4762d8cf9942186ba81f9f23d7a3dfbd78fc6a91a63",
+  "changed_artifacts": [
+    {
+      "path": "core/src/services/diaryAgent.ts",
+      "sha256": "2d1781fd21a557fce88ed9c0ebb48d9faf5e1cbebee85795c0b58b671fc914b2"
+    },
+    {
+      "path": "core/test/providerRecovery.test.ts",
+      "sha256": "64bea43647428ae4717e299875f5497e4850d2b214cac66243e6e9582d49d471"
+    },
+    {
+      "path": "core/test/support/providerRecoveryRuntime.ts",
+      "sha256": "88d6d6d81fe96a2d2e343f1429f45d4c95418d39629ad5bfeb138e35a9a7c3e6"
+    },
+    {
+      "path": "doc/test/antigravity-auth-failure-latch.md",
+      "sha256": "44f49f45c3fafd00f0a0d5352538609c523f8945cff298e478071617eb561721"
+    },
+    {
+      "path": "openspec/changes/antigravity-auth-failure-latch/specs/dev-diary-macos-app/spec.md",
+      "sha256": "00101781867dc0ac5542d8cfcac4ba358cc3c7c3d4cc45035a30a5d94b162f1d"
+    },
+    {
+      "path": "openspec/changes/antigravity-auth-failure-latch/tasks.md",
+      "sha256": "864adde9ebb64d043f477c406cd513263bbcd212a7ecd55b01d0572b1e10e003"
+    }
+  ],
+  "fixes": [
+    {
+      "finding_id": "AUTH-LATCH-001",
+      "title": "保留逾時前已捕獲的認證／quota 診斷並避免取消時誤鎖定",
+      "specSection": "ADDED/MODIFIED Requirements and Failure Recovery",
+      "whatChanged": "逾時時以已捕獲診斷分類，quota 保持優先，只有確定 auth 才觸發 latch；呼叫端取消保持 timeout；文件、測試與隔離 API fixture 補上對應證據。",
+      "concernTags": [
+        "design-contract",
+        "execution-order"
+      ],
+      "verifyStrings": [
+        {
+          "value": "antigravityTimeoutFailure",
+          "found": true
+        },
+        {
+          "value": "onAntigravityAuthFailure",
+          "found": true
+        },
+        {
+          "value": "does not open the auth latch when the caller aborts the child process",
+          "found": true
+        },
+        {
+          "value": "timeout-auth-after-health",
+          "found": true
+        }
+      ]
+    }
+  ],
+  "landing_checks_passed": true,
+  "strict_validation_passed": true,
+  "author_preflight_receipt_digest": "f2246e1ba2d47788fc0c05377a7e90fbdb735e1237f852e0446eb34dce797357",
+  "author_preflight_content_digest": "86bb108bcb56b96900ec51ca9a0ce8e6eab165052eb03065decb502ce956f2a8",
+  "verify_string_checks_passed": true,
+  "receipt_digest": "0082b489bbaf7c753e90327f4358772f28a8ccaccac1d12a2be55a8cbe8bfd80"
+}

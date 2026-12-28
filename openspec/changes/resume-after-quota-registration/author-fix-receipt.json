@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "matrix_digest": "62c8a23767b34a3a5b39774f99e9183cb4028dafddc3607d8d626be068537bd9",
+  "review_revision": "9739547ee46ac75a22905b7f3e8dd7a9e619da3f",
+  "reviewed_finding_ids": [
+    "manual_queue_unobservable",
+    "clock_boundary",
+    "incomplete_or_unknown_activity",
+    "old_worker_overlap",
+    "file_claim_race"
+  ],
+  "changed_artifact_digest": "02bb078128248eee05f3f5a7dc181a5ccd023f6bf84be589b1b3ec1eda36d0d6",
+  "landing_checks_passed": true,
+  "strict_validation_passed": true,
+  "author_preflight_receipt_digest": "41df7af984c478300ea81fd0cafe10ebcd5692037bc6cb0910e9243db9b70923",
+  "receipt_digest": "37b932e89af5267691cab5cb76c1bcd3f6d3735e71057b6650e73e7632bad45b"
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": "owner-workflow/v1",
+  "owner_id": "/root",
+  "worker_id": "/root/continuity_qa",
+  "responsibility": "independent black-box API and desktop workflow verification",
+  "goal": "Verify stored highlights, narrow settings preservation, manual refresh and missed-date recovery through isolated runtime",
+  "accepted_scope": [
+    "http://127.0.0.1:57251",
+    "http://127.0.0.1:5177"
+  ],
+  "write_allowlist": [
+    "doc/test/daily-summary-continuity-qa-report.md"
+  ],
+  "prohibited_actions": [
+    "commit",
+    "spawn_worker",
+    "create_gui_task",
+    "archive_gui_task",
+    "merge",
+    "push",
+    "deploy",
+    "external_write",
+    "destructive_action"
+  ],
+  "must_read": [
+    "doc/test/daily-summary-continuity.md",
+    "~/.codex/skills/qa-black-box-verification/SKILL.md"
+  ],
+  "acceptance_criteria": [
+    "GET /api/dashboard?range=24h returns 3 sectioned highlights",
+    "PATCH /api/settings agents id=antigravity-cli reasoning only preserves model Auto (Gemini), explicit model works; restore Auto after test",
+    "POST /fixture/midnight {} returns original today date recovery, summaries zero; regular API job cannot replay success unless manual forced",
+    "UI prefs Automation Run now updates synthetic completion number in dashboard without page reload; general Save keeps Auto; screenshot optional Owner captures"
+  ],
+  "evidence_manifest": [
+    "doc/test/daily-summary-continuity-qa-report.md"
+  ],
+  "evidence_policy": {
+    "reusable": [
+      "exact_revision_hermetic_static_pass"
+    ],
+    "earlier_only": [
+      "runtime",
+      "ui",
+      "external",
+      "production",
+      "independent_qa"
+    ]
+  },
+  "return_contract": "Report PASS/FAIL with actual API/UI results and residual limits, no product code reads or modifications",
+  "transport": "subagent_direct",
+  "runtime_notes": "Core synthetic temporary DB only. /fixture/state returns revision/today/model/runs. POST /fixture/midnight resets fixture run rows and ticks tomorrow00:04. Fake AI increments number on normal Run now. Do not touch real Core port4317 or provider. Browser session use a new named qa session. No bootstrap. All local fixture mutations authorized."
+}

@@ -1,0 +1,32 @@
+{
+  "openspec_level": "o3",
+  "routing_signals": [
+    "production_contract"
+  ],
+  "review_provider": "codex",
+  "contract_matrix_path": "openspec/changes/fix-daily-ai-provider-recovery/contract-matrix.json",
+  "contract_matrix_digest": "ebf6476cfe384dbc760a69ff646037017aa964a0fc3d839c88d144f63e8e1030",
+  "contract_matrix_root": ".",
+  "review_revision": "7108f17",
+  "initial_full_complete": true,
+  "initial_review_receipt_path": "openspec/changes/fix-daily-ai-provider-recovery/initial-review.json",
+  "initial_review_receipt_digest": "e200b90e9287652f95cf918f53a2571dbdc7ae8225f31b6df952262ea0e1170f",
+  "pending_concern_tags": [
+    "readers-writers",
+    "design-contract",
+    "execution-order"
+  ],
+  "pending_finding_ids": [
+    "COMPAT-01",
+    "COMPAT-02",
+    "ROLLOUT-01"
+  ],
+  "author_fix_receipt_path": "openspec/changes/fix-daily-ai-provider-recovery/author-fix.json",
+  "author_fix_receipt_digest": "4bac212686013ba2228670a01894605d0da5a552d1d5f9fbae12b94dc508d139",
+  "changed_artifact_digest": "8a80df421f98870dba939798e6c76ee6ea45270e752525b364d2984e41e8932f",
+  "final_full_used": true,
+  "converged": true,
+  "new_cross_file_findings": 0,
+  "final_review_receipt_path": "openspec/changes/fix-daily-ai-provider-recovery/final-review.json",
+  "final_review_receipt_digest": "0a89e48a4eb7ff5856acd7b6238bd16efe035ab635ef1966697f6e357b3d1d72"
+}
