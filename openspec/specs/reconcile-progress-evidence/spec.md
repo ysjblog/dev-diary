@@ -1,7 +1,26 @@
-# reconcile-progress-evidence Specification
+# Reconcile Progress Evidence Feature Spec
+
+## 中文摘要
+
+進度卡片把「已驗證完成」和「只是回報完成、還沒核實」分開；同一件工作跨 session 延續時合併成同一張卡，衝突時整批不寫入。
 
 ## Purpose
 Keep the project progress view honest: separate verified completion from unverified completion reports, and keep one card per piece of work across sessions.
+
+## Scope
+
+How completion evidence is judged and how work that continues across sessions stays on one card.
+
+## Non-Goals
+
+- No automatic merge based on session overlap alone.
+- AI wording never turns a report into verified completion.
+
+## Actors and Permissions
+
+- Core judges evidence and writes progress data.
+- The local user decision outranks automatic conclusions.
+
 ## Requirements
 ### Requirement: Completion evidence
 The system SHALL keep verified done and manual decisions separate from unverified reports. A finished claim must reference the latest turn and quote its reply. A grouped automatic pending card with that report, no recorded blocker, outstanding task, remaining or not-started claim, or unresolved failed test SHALL be labelled 回報完成，待核實 in overview, retain pending count and show missing checks. Other cards retain their actual status. Older edit records remain conservative. A standalone literal git -C directory status inspection with optional --short or --porcelain SHALL NOT count as an edit. No other new command forms qualify.
@@ -37,3 +56,25 @@ The system SHALL reuse an existing visible untouched provider item for a new pro
 - **WHEN** the occupied target has user events or conflicts with another supplied id
 - **THEN** no assignment is written and the batch reports a conflict.
 
+## Data Contracts
+
+Uses the app-owned `progress_*` tables described in the `project-progress` specification.
+
+## Error and Recovery Behavior
+
+Conflicting targets, stale revisions and protected destinations fail atomically with no partial write.
+
+## Security and Privacy
+
+Card text does not contain the identifiers of supplied turns; masking and consent follow `project-progress`.
+
+## Verification Mapping
+
+| Requirement | Automated test | Runtime / manual evidence |
+|---|---|---|
+| Completion evidence | `core/test/progressStatus.test.ts`, `core/test/progressEvidence.test.ts` | — |
+| Session continuity | `core/test/progressGrouping.test.ts`, `core/test/progressActions.test.ts` | — |
+
+## Open Questions
+
+Board lanes and the card layout are defined in `project-progress`; the read-only board offers no confirm action, so the "user can confirm it" wording in "Report without proof" refers to the Core action, not a board button.

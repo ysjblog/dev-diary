@@ -1,7 +1,26 @@
-# look-back-stalled-progress Specification
+# Look Back On Stalled Progress Feature Spec
+
+## 中文摘要
+
+每天首頁撮要成功寫完後，拿停住超過 7 天的進度卡片對照之後的對話；有原文為證才顯示完成，查不到就維持原狀，不需使用者操作。
 
 ## Purpose
 Show the real state of stopped progress cards by checking later conversations once a day, without asking the user to operate the cards.
+
+## Scope
+
+The daily check of stopped cards, its consent and masking rules, evidence requirements, second check and board display.
+
+## Non-Goals
+
+- No user confirmation or card operation, and no change to `user_status` or `auto_status`.
+- No check started by a recovery run, a manual run or a page request.
+
+## Actors and Permissions
+
+- The local user controls consent for AI organising.
+- Core selects cards, calls the consented provider and decides the conclusion; the provider cannot decide it alone.
+
 ## Requirements
 ### Requirement: Stopped cards are looked back on daily
 
@@ -177,3 +196,24 @@ Provider calls, file access and git SHALL NOT run inside a database transaction.
 - **WHEN** storing a result meets a locked database
 - **THEN** storing is retried up to 3 times without a new provider call, and the background service keeps running.
 
+## Data Contracts
+
+Look-back runs and results are stored in the app-owned tables `progress_look_back_runs` and `progress_look_backs` (schema 14).
+
+## Error and Recovery Behavior
+
+The check is fail-safe; see "Look-back is fail-safe".
+
+## Security and Privacy
+
+See "Look-back follows the consent and masking rules". Masking cannot guarantee that every sensitive value is removed.
+
+## Verification Mapping
+
+| Requirement | Automated test | Runtime / manual evidence |
+|---|---|---|
+| All requirements | `core/test/progressLookBack.test.ts`, `src/api/progressLanes.test.js` | installed app: the production database has look-back records (see MASTER) |
+
+## Open Questions
+
+None for the current contract.
